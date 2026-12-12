@@ -688,7 +688,7 @@ let NET=null,peerLib=null,netFx='';
 const isHost=()=>!!(NET&&NET.on&&NET.role==='host'),isGuest=()=>!!(NET&&NET.on&&NET.role==='guest');
 const SIG=ORDER.map(k=>DECKS[k].cards.length+'x'+DECKS[k].stats.length).join('.')+':1';
 const PEERCFG=store.get('fdPeer',null)||{};
-if(store.get('fdPeer',null))window.__dbg=()=>({S,net:!!NET,names:S?names():null});  // test hook, only with a test server configured
+if(store.get('fdPeer',null))window.__dbg=()=>({S,net:!!NET,NET,names:S?names():null});  // test hook, only with a test server configured
 function netSend(o){try{if(NET&&NET.conn&&NET.conn.open)NET.conn.send(o)}catch(e){}}
 function loadPeer(){return peerLib||(peerLib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/peerjs.min.js';s.onload=()=>window.Peer?ok():no();s.onerror=no;document.head.appendChild(s)}))}
 function netView(v,msg,code){
@@ -721,29 +721,63 @@ async function netStart(role,code){
   try{await loadPeer()}catch(e){peerLib=null;return netView('home','Online play couldn’t load. Check your internet connection, or open the game from its public web address.')}
   netStop();
   if(role==='host')code=Array.from({length:5},()=>'ABCDEFGHJKMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*31)]).join('');
-  let peer;try{peer=role==='host'?new Peer('wtfact-'+code,PEERCFG):new Peer(PEERCFG)}catch(e){return netView('home','Online play isn’t available in this browser.')}
-  const me=NET={role,peer,code,on:false,conn:null,name:name||(role==='host'?'Player 1':'Player 2'),opp:''};
+  const me=NET={role,peer:null,code,on:false,conn:null,name:name||(role==='host'?'Player 1':'Player 2'),opp:'',shown:false,tries:0,t0:Date.now()};
+  netPeer(me);
+}
+// (re)create this phone's link to the connection service. A host keeps the same room code for as long as the room is open,
+// even if the phone was in the background for a while (for example while sharing the invite in a chat app).
+function netPeer(me){
+  if(NET!==me)return;
+  let peer;try{peer=me.role==='host'?new Peer('wtfact-'+me.code,PEERCFG):new Peer(PEERCFG)}catch(e){return netFail('Online play isn’t available in this browser.')}
+  me.peer=peer;
+  const again=ms=>setTimeout(()=>{if(NET===me&&!me.on&&me.peer===peer){try{peer.destroy()}catch(e){}netPeer(me)}},ms);
   peer.on('error',e=>{
-    if(NET!==me)return;
-    if(e.type==='unavailable-id')return netStart('host');
-    if(e.type==='peer-unavailable')return netFail('No room found with code '+code+'. Check the code, or ask your friend to create a new room.');
-    if(!me.on)netFail('Couldn’t connect. Check your internet connection and try again.');
+    if(NET!==me||me.peer!==peer)return;
+    if(e.type==='peer-unavailable'){   // guest: the room isn't there (yet). The host may be in another app: keep trying for a while
+      if(me.on)return;
+      if(Date.now()-me.t0>60000)return netFail('No room found with code '+me.code+'. Ask your friend to open the game and keep it on screen, then try again.');
+      netView('wait','Looking for room '+me.code+'… Ask your friend to keep the game open on their screen.');
+      return setTimeout(()=>{if(NET===me&&!me.on&&me.peer===peer&&!peer.destroyed)netWire(peer.connect('wtfact-'+me.code,{reliable:true}))},2500);
+    }
+    if(me.on)return;   // already playing: the game runs phone to phone and no longer needs the service
+    if(e.type==='unavailable-id'){
+      if(!me.shown&&me.tries<1){me.tries++;me.code=Array.from({length:5},()=>'ABCDEFGHJKMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*31)]).join('')}
+      return again(2500);   // same code once it has been shown: the service is still letting go of the old link
+    }
+    if(e.type==='browser-incompatible')return netFail('Online play isn’t available in this browser.');
+    if(me.role==='host'){if(me.shown)netView('wait','Reconnecting your room… Give your friend the invite link or this code:',me.code);if(peer.destroyed)again(2500);return}
+    if(Date.now()-me.t0>60000)return netFail('Couldn’t connect. Check your internet connection and try again.');
+    if(peer.destroyed)again(2500);
   });
-  peer.on('disconnected',()=>{if(NET===me&&!peer.destroyed)try{peer.reconnect()}catch(e){}});
-  if(role==='host'){
-    peer.on('open',()=>{if(NET===me)netView('wait','Room ready. Send your friend the invite link, or give them this code:',code)});
-    peer.on('connection',c=>{if(NET!==me)return;if(me.conn){c.on('open',()=>{c.send({t:'full'});setTimeout(()=>c.close(),400)});return}netWire(c)});
+  peer.on('disconnected',()=>{if(NET===me&&me.peer===peer&&!peer.destroyed&&!me.on)setTimeout(()=>netBeat(),600)});
+  if(me.role==='host'){
+    peer.on('open',()=>{if(NET===me&&!me.on){me.shown=true;netView('wait','Room ready. Send your friend the invite link, or give them this code. Then come back and keep this screen open until they join.',me.code)}});
+    peer.on('connection',c=>{if(NET!==me)return;if(me.on){c.on('open',()=>{c.send({t:'full'});setTimeout(()=>c.close(),400)});return}netWire(c)});
   }else{
-    peer.on('open',()=>{if(NET!==me)return;netView('wait','Joining room '+code+'…');netWire(peer.connect('wtfact-'+code,{reliable:true}));
-      setTimeout(()=>{if(NET===me&&!me.on)netFail('Couldn’t reach room '+code+'. Ask your friend to keep the game open, then try again.')},20000)});
+    peer.on('open',()=>{if(NET!==me||me.on)return;netView('wait','Joining room '+me.code+'…');netWire(peer.connect('wtfact-'+me.code,{reliable:true}))});
   }
 }
+// keep the link to the connection service alive while waiting for the other phone
+function netBeat(){
+  const me=NET;if(!me||me.on||!me.peer)return;
+  if(me.peer.destroyed){netPeer(me);return}
+  if(me.peer.disconnected){try{me.peer.reconnect()}catch(e){}return}
+  // guest: the host's phone may be asleep or in another app, so a join attempt can hang. Try again every few seconds
+  if(me.role==='guest'&&me.peer.open&&me.lastTry&&Date.now()-me.lastTry>8000){
+    if(Date.now()-me.t0>75000)return netFail('Couldn’t reach room '+me.code+'. Ask your friend to open the game and keep it on screen, then try again.');
+    netView('wait','Still trying to reach room '+me.code+'… Ask your friend to keep the game open on their screen.');
+    netWire(me.peer.connect('wtfact-'+me.code,{reliable:true}));
+  }
+}
+setInterval(netBeat,3000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)netBeat()});
+window.addEventListener('online',netBeat);
 function netWire(c){
-  const me=NET;me.conn=c;
-  c.on('open',()=>c.send({t:'hello',name:me.name,sig:SIG}));
-  c.on('data',m=>{if(NET===me&&m&&typeof m==='object')netMsg(m)});
-  c.on('close',()=>{if(NET===me)netLost()});
-  c.on('error',()=>{if(NET===me)netLost()});
+  const me=NET,old=me.conn;me.conn=c;me.lastTry=Date.now();if(old&&old!==c)try{old.close()}catch(e){}
+  c.on('open',()=>{if(NET===me&&me.conn===c)c.send({t:'hello',name:me.name,sig:SIG})});
+  c.on('data',m=>{if(NET===me&&me.conn===c&&m&&typeof m==='object')netMsg(m)});
+  c.on('close',()=>{if(NET===me&&me.conn===c&&me.on)netLost()});
+  c.on('error',()=>{if(NET===me&&me.conn===c&&me.on)netLost()});
 }
 function netMsg(m){
   if(m.t==='bye')return netLost();
