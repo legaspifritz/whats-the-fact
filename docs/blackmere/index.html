@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Lantern at Blackmere</title>
+<meta name="claude:search" content="A Gothic story game set on a Yorkshire moor in 1847. You are sent to value a dead man's library, and by the light of one candle you choose what to read, whom to question and whether to go out into the storm. Letters and margins hold the clues: tap a phrase to remember it, and it opens new choices. Eight endings, an illustrated night scene of a house with one lit window. Like a choose-your-own-adventure or interactive fiction in the style of Victorian Gothic novels.">
+<meta name="theme-color" content="#1a1614">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a1614;--ink:#ece3d6;--dim:#b9ad9e;--line:#3a322d;--wax:#d0463f;--waxd:#9b2c27;--paper:#ebe5da;--iron:#26314a;--btn:#26201c;--glow:#ffd98a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 'EB Garamond',Garamond,Georgia,serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+h1,h2,h3{font-family:'IM Fell English',Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+
+/* scene */
+.scene{position:relative;width:100%;height:clamp(200px,40vh,440px);overflow:hidden;background:#11100f}
+.scene svg{display:block;width:100%;height:100%}
+#title .scene{flex:1;height:auto}
+svg .ext,svg .int,svg .room-f{display:none}
+svg[data-k=ext] .ext,svg[data-k=int] .int{display:inline}
+svg[data-room=library] .f-library,svg[data-room=kitchen] .f-kitchen,svg[data-room=room] .f-room,svg[data-room=sitting] .f-sitting,svg[data-room=farm] .f-farm{display:inline}
+svg .lit,svg .walker,svg .ans,svg .two,svg .sky-d,svg .moon{display:none}
+svg[data-lit="1"] .lit,svg[data-walk="1"] .walker,svg[data-ans="1"] .ans,svg[data-two="1"] .two,svg[data-dawn="1"] .sky-d{display:inline}
+svg:not([data-dawn="1"]) .moon{display:inline}
+svg[data-dawn="1"] .rain,svg[data-dawn="1"] .ans{display:none}
+svg[data-dawn="1"]{--far:#7d7480;--mid:#5c5560;--near:#3e3840;--house:#2a2428;--roof:#332c31;--pane:#c9bcae}
+svg{--far:#2d2b35;--mid:#211f26;--near:#151317;--house:#0e0c0d;--roof:#141113;--pane:#0f1016}
+svg[data-dark="1"] .int .wall{fill:#0a0908}svg[data-dark="1"] .int .room-f,svg[data-dark="1"] .int .win{opacity:.12}
+.rain line{stroke:#9aa3b5;stroke-width:1.2;opacity:.35}
+.rain{animation:rain .55s linear infinite}
+@keyframes rain{from{transform:translate(0,-40px)}to{transform:translate(-14px,0)}}
+.ans .dot{animation:blink 6s infinite}
+@keyframes blink{0%,8%,16%,24%{opacity:1}4%,12%,20%,30%,100%{opacity:0}}
+.flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick 2.2s ease-in-out infinite alternate}
+@keyframes flick{0%{transform:scale(1,1)}40%{transform:scale(.92,1.08)}70%{transform:scale(1.05,.95)}100%{transform:scale(.97,1.04)}}
+@media (prefers-reduced-motion:reduce){.rain,.ans .dot,.flame,.pass{animation:none!important}}
+
+/* title */
+#title{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end}
+#title .over{position:relative;margin-top:-70px;padding:70px max(5vw,16px) max(4vh,24px);background:linear-gradient(to top,#0e0c0b 72%,rgba(14,12,11,0))}
+#title h1{font-size:clamp(40px,7vw,72px);max-width:12ch}
+#title p{margin:12px 0 20px;max-width:46ch;color:var(--dim)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.big{min-height:50px;padding:0 26px;border-radius:4px;border:1px solid #5a4d45;background:var(--btn);font-size:18px}
+.big.pri{background:var(--wax);border-color:var(--wax);color:#fff}
+.big.pri:hover{background:var(--waxd)}
+.small{color:var(--dim);font-size:16px}
+
+/* game */
+#game{display:none;min-height:100%}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:6px max(5vw,16px);background:rgba(20,17,15,.94);border-bottom:1px solid var(--line)}
+header h2{font-size:20px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hb{min-height:44px;padding:0 14px;border-radius:4px;border:1px solid var(--line);background:transparent;font-size:16px;white-space:nowrap}
+.hb b{color:var(--wax);font-weight:600}
+#cm{position:absolute;left:max(5vw,16px);bottom:14px;display:flex;align-items:flex-end;gap:10px;padding:8px 14px 8px 10px;background:rgba(14,12,11,.78);border-radius:4px;font-size:16px}
+#gScene[data-k=ext] #cm{left:auto;right:max(5vw,16px)}
+#cm svg{width:22px;height:64px}
+#cm span{line-height:1.25}
+#cm small{display:block;color:var(--dim);font-size:14px}
+main{max-width:720px;margin:0 auto;padding:28px max(5vw,16px) 64px}
+.pass{animation:fade .6s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.pass p{margin:0 0 1em}
+.where+p::first-letter{font-family:'IM Fell English',serif;font-size:3.1em;float:left;line-height:.8;padding:6px 8px 0 0;color:var(--glow)}
+.where{font-family:'IM Fell English',serif;font-style:italic;color:var(--dim);font-size:17px;margin-bottom:10px}
+.ch{display:grid;gap:10px;margin-top:26px;padding:0;list-style:none}
+.ch button{width:100%;text-align:left;min-height:52px;padding:12px 16px;border-radius:4px;border:1px solid #4a3f38;background:var(--btn);display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:18px;line-height:1.35}
+.ch button:hover{border-color:var(--glow);background:#2e2722}
+.ch .cost{flex:none;font-size:15px;color:var(--dim);white-space:nowrap}
+.ch .cost.risk{color:var(--wax)}
+.ch .new{border-color:#7b4b45}
+.ending{margin-top:28px;padding:22px 20px;border-top:1px solid var(--wax);border-bottom:1px solid var(--line)}
+.ending h3{font-size:clamp(30px,5vw,42px);color:var(--glow)}
+.ending p{color:var(--dim);margin:8px 0 18px}
+
+/* overlays */
+.ov{position:fixed;inset:0;z-index:20;display:none;background:rgba(8,7,6,.78);overflow:auto;padding:24px 16px}
+.ov.on{display:block}
+.sheet{max-width:640px;margin:0 auto 40px;position:relative}
+.paper{background:var(--paper);color:var(--iron);padding:30px clamp(20px,5vw,44px) 30px;border-radius:2px;box-shadow:0 18px 40px rgba(0,0,0,.5);font:italic 20px/1.65 'IM Fell English',Georgia,serif;background-image:linear-gradient(transparent 0,transparent 31px,rgba(38,49,74,.08) 32px);background-size:100% 33px}
+.paper h3{font-style:normal;font-size:15px;letter-spacing:0;color:#6b5f55;margin-bottom:18px;line-height:1.3}
+.paper p{margin:0 0 .85em}
+.paper .m{font:inherit;color:inherit;background:none;border:0;padding:0 1px;cursor:pointer;text-decoration:underline dotted rgba(155,44,39,.8) 2px;text-underline-offset:4px}
+.paper .m.got{background:rgba(208,70,63,.16);text-decoration:underline solid var(--waxd) 2px;color:#5a1714}
+.paper .sc{font-style:normal;letter-spacing:.02em;text-align:center}
+.paper .sc .m{font-style:normal}
+.seal{position:absolute;right:20px;bottom:-18px;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#e0605a,var(--waxd) 70%);box-shadow:0 3px 6px rgba(0,0,0,.4)}
+.hint{margin:16px 0 0;color:var(--ink);font-size:16px;background:#2a221e;padding:10px 14px;border-left:3px solid var(--wax)}
+.close{position:sticky;top:0;float:right;margin:-12px -8px 8px 0;min-height:44px;padding:0 16px;border-radius:4px;border:1px solid #5a4d45;background:var(--btn);font-size:16px;z-index:2}
+.paper svg{width:100%;height:auto;display:block;margin:4px 0 14px}
+.jr{background:#201b18;border:1px solid var(--line);border-radius:4px;padding:22px clamp(16px,4vw,30px)}
+.jr h3{font-size:30px;margin-bottom:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 18px}
+.tabs button{min-height:44px;padding:0 14px;border-radius:4px;border:1px solid var(--line);background:transparent;font-size:16px}
+.tabs button[aria-selected=true]{background:var(--wax);border-color:var(--wax);color:#fff}
+.jr ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.jr li button{width:100%;text-align:left;min-height:48px;padding:10px 14px;border-radius:4px;border:1px solid #4a3f38;background:var(--btn);font-size:17px}
+.jr li.note{padding:10px 14px;border-left:3px solid var(--wax);background:#2a221e}
+.jr li.end{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.jr li.end.no{color:#6f645b}
+.jr .empty{color:var(--dim)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:30;max-width:min(92vw,520px);background:#2a221e;border:1px solid var(--wax);color:var(--ink);padding:10px 16px;border-radius:4px;font-size:16px;opacity:0;pointer-events:none;transition:opacity .3s}
+#toast.on{opacity:1}
+@media(max-width:600px){body{font-size:17px}.scene{height:clamp(190px,34vh,300px)}#cm{bottom:10px;padding:6px 10px 6px 8px}#cm svg{height:48px}.paper{font-size:18px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14171f"/><stop offset="1" stop-color="#363341"/></linearGradient>
+  <linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d96a3"/><stop offset="1" stop-color="#e3cfb8"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/><stop offset=".4" stop-color="#ffb85c" stop-opacity=".25"/><stop offset="1" stop-color="#ffb85c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="moonGlow"><stop offset="0" stop-color="#d9d6cf" stop-opacity=".35"/><stop offset="1" stop-color="#d9d6cf" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fire"><stop offset="0" stop-color="#ff9a4a" stop-opacity=".8"/><stop offset="1" stop-color="#c4441e" stop-opacity="0"/></radialGradient>
+  <linearGradient id="brass" x1="0" x2="1"><stop offset="0" stop-color="#8a6a32"/><stop offset="1" stop-color="#d3ab5d"/></linearGradient>
+ </defs>
+</svg>
+
+<template id="sceneTpl">
+<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
+ <!-- exterior: the moor -->
+ <g class="ext">
+  <rect width="800" height="400" fill="url(#skyN)"/>
+  <rect class="sky-d" width="800" height="400" fill="url(#skyD)"/>
+  <g class="moon"><circle cx="618" cy="78" r="56" fill="url(#moonGlow)"/><circle cx="618" cy="78" r="17" fill="#cfcbc2" opacity=".55"/></g>
+  <path d="M-20 70 C60 40 150 60 210 52 S330 30 400 58 S520 42 560 66 L560 90 L-20 96Z" fill="#232530" opacity=".85"/>
+  <path d="M480 120 C540 96 620 104 680 96 S780 104 820 112 L820 140 L480 142Z" fill="#262733" opacity=".8"/>
+  <path d="M0 246 C110 222 220 238 330 226 S560 204 800 230 V400 H0Z" fill="var(--far)"/>
+  <g class="ans"><circle cx="566" cy="218" r="22" fill="url(#glow)" class="dot"/><circle cx="566" cy="218" r="2.6" fill="#fff1c6" class="dot"/></g>
+  <path d="M0 282 C150 260 300 278 430 268 S650 252 800 272 V400H0Z" fill="var(--mid)"/>
+  <ellipse cx="540" cy="298" rx="128" ry="14" fill="#55613f" opacity=".55"/>
+  <ellipse cx="540" cy="298" rx="88" ry="8" fill="#8794a0" opacity=".38"/>
+  <path d="M292 300 L360 296 L430 300 L500 292 L560 284 L640 280 L720 276 L800 274" fill="none" stroke="#3b342e" stroke-width="5" stroke-dasharray="7 2"/>
+  <path d="M292 297 L360 293 L430 297 L500 289 L560 281 L640 277 L720 273 L800 271" fill="none" stroke="#5b5048" stroke-width="1"/>
+  <!-- house -->
+  <g>
+   <rect x="96" y="228" width="200" height="80" fill="var(--house)"/>
+   <rect x="96" y="228" width="200" height="4" fill="#2c2729"/>
+   <polygon points="88,231 136,194 256,194 304,231" fill="var(--roof)"/>
+   <polyline points="88,231 136,194 256,194" fill="none" stroke="#3b3640" stroke-width="2"/>
+   <rect x="146" y="176" width="14" height="22" fill="var(--roof)"/><rect x="236" y="176" width="14" height="22" fill="var(--roof)"/>
+   <rect x="276" y="250" width="14" height="20" fill="var(--pane)"/><rect x="232" y="250" width="14" height="20" fill="var(--pane)"/>
+   <rect x="188" y="250" width="14" height="20" fill="var(--pane)"/><rect x="152" y="276" width="14" height="20" fill="var(--pane)"/>
+   <rect x="190" y="282" width="18" height="26" fill="#1c1719"/>
+   <rect x="112" y="246" width="16" height="24" fill="var(--pane)"/>
+   <g class="lit"><circle cx="120" cy="258" r="60" fill="url(#glow)"/><rect x="112" y="246" width="16" height="24" fill="#ffd98a"/><line x1="120" y1="246" x2="120" y2="270" stroke="#7a5a2a" stroke-width="1.5"/></g>
+  </g>
+  <path d="M0 330 C200 308 380 340 560 320 S760 316 800 322 V400H0Z" fill="var(--near)"/>
+  <g stroke="#2c2530" stroke-width="2" fill="none" opacity=".9">
+   <path d="M40 340 l6 -12 M48 342 l-2 -14 M56 340 l-7 -10 M160 328 l5 -12 M168 330 l-3 -13 M330 334 l6 -11 M338 336 l-2 -13 M612 322 l5 -12 M620 324 l-3 -13 M700 326 l7 -11 M708 327 l-2 -12"/>
+  </g>
+  <g class="walker">
+   <circle cx="438" cy="312" r="26" fill="url(#glow)"/>
+   <path d="M418 334 C420 312 424 300 428 294 C431 290 437 290 440 294 C444 300 446 316 448 334Z" fill="#0b0a0b"/>
+   <circle cx="434" cy="286" r="6" fill="#0b0a0b"/>
+   <line x1="445" y1="308" x2="451" y2="314" stroke="#0b0a0b" stroke-width="2"/>
+   <rect x="448" y="313" width="7" height="9" rx="1" fill="#ffd98a"/>
+  </g>
+  <g class="two"><circle cx="470" cy="316" r="28" fill="url(#glow)"/><rect x="467" y="311" width="7" height="9" rx="1" fill="#ffd98a"/><circle cx="430" cy="320" r="22" fill="url(#glow)"/><rect x="427" y="316" width="6" height="8" rx="1" fill="#ffe7b0"/></g>
+  <g class="rain"></g>
+ </g>
+
+ <!-- interior -->
+ <g class="int">
+  <rect class="wall" width="800" height="400" fill="#2b221e"/>
+  <rect y="300" width="800" height="100" fill="#1b1512"/>
+  <rect y="296" width="800" height="6" fill="#3d322b"/>
+  <g class="win">
+   <rect x="560" y="58" width="164" height="206" fill="#120e0d"/>
+   <rect x="570" y="68" width="144" height="186" fill="url(#skyN)"/>
+   <rect class="sky-d" x="570" y="68" width="144" height="186" fill="url(#skyD)"/>
+   <path d="M570 206 C610 196 650 202 714 192 V254 H570Z" fill="var(--far)"/>
+   <g class="ans"><circle cx="668" cy="200" r="16" fill="url(#glow)" class="dot"/><circle cx="668" cy="200" r="2.2" fill="#fff1c6" class="dot"/></g>
+   <g class="rain"></g>
+   <rect x="639" y="68" width="6" height="186" fill="#120e0d"/><rect x="570" y="158" width="144" height="5" fill="#120e0d"/>
+   <rect x="552" y="262" width="180" height="10" fill="#4a3b31"/><rect x="552" y="262" width="180" height="2" fill="#6b5847"/>
+  </g>
+  <g class="lit">
+   <circle cx="604" cy="236" r="90" fill="url(#glow)"/>
+   <rect x="592" y="218" width="24" height="44" rx="2" fill="#ffe3a0"/>
+   <rect x="589" y="212" width="30" height="7" rx="2" fill="url(#brass)"/>
+   <rect x="589" y="258" width="30" height="5" fill="url(#brass)"/>
+   <path d="M598 212 Q604 196 610 212" fill="none" stroke="url(#brass)" stroke-width="2.5"/>
+   <path class="flame" d="M604 228 C599 238 600 248 604 250 C608 248 609 238 604 228Z" fill="#fff4d0"/>
+  </g>
+
+  <g class="room-f f-library">
+   <rect x="28" y="30" width="480" height="270" fill="#1d1512"/>
+   <g class="books"></g>
+   <rect x="250" y="276" width="230" height="16" fill="#4d3627"/><rect x="250" y="276" width="230" height="3" fill="#7a5a40"/>
+   <rect x="262" y="292" width="20" height="80" fill="#3a2a1f"/><rect x="448" y="292" width="20" height="80" fill="#3a2a1f"/>
+   <rect x="296" y="292" width="140" height="34" fill="#3f2d21"/><circle cx="366" cy="309" r="3" fill="#c9a25d"/>
+   <rect x="300" y="262" width="60" height="14" fill="#e6ddcc" transform="rotate(-4 330 269)"/>
+   <rect x="404" y="244" width="8" height="32" fill="#efe6d3"/><path class="flame" d="M408 232 C404 238 404 244 408 246 C412 244 412 238 408 232Z" fill="#ffe8a8"/>
+   <circle cx="408" cy="244" r="60" fill="url(#glow)"/>
+  </g>
+
+  <g class="room-f f-kitchen">
+   <rect x="60" y="120" width="300" height="178" fill="#1a1716"/>
+   <rect x="80" y="160" width="250" height="138" fill="#141212"/><rect x="80" y="160" width="250" height="4" fill="#3c3735"/>
+   <rect x="120" y="214" width="70" height="44" fill="#2a0f08"/><circle cx="155" cy="240" r="60" fill="url(#fire)"/><rect x="126" y="232" width="58" height="22" fill="#ff8a3d" opacity=".75"/>
+   <path d="M232 150 C232 128 280 128 280 150Z" fill="#2e2a28"/><rect x="230" y="148" width="52" height="12" fill="#2e2a28"/><path d="M280 146 l18 -8" stroke="#2e2a28" stroke-width="5"/>
+   <path d="M410 360 C406 300 420 262 446 248 C470 236 498 250 506 290 L512 360Z" fill="#0e0c0b"/>
+   <circle cx="460" cy="232" r="22" fill="#0e0c0b"/><path d="M436 228 C440 206 482 204 486 228Z" fill="#d8d0c2"/>
+   <path d="M470 300 L520 282" stroke="#bfb5a6" stroke-width="2"/>
+   <rect x="380" y="352" width="160" height="10" fill="#2a201a"/>
+  </g>
+
+  <g class="room-f f-room">
+   <rect x="40" y="40" width="470" height="258" fill="#2f2621"/>
+   <rect x="112" y="84" width="140" height="110" fill="#5a4636"/><rect x="120" y="92" width="124" height="94" fill="#e3dccd"/>
+   <g stroke="#a3302b" stroke-width="2.4"><path d="M134 108 h40 M182 108 h44 M140 124 h86 M134 140 h56 M198 140 h28 M146 156 h72 M160 172 h46"/></g>
+   <rect x="60" y="250" width="290" height="62" fill="#c9c0b0"/><rect x="60" y="250" width="290" height="8" fill="#e2d9c8"/>
+   <rect x="48" y="210" width="18" height="110" fill="#3b2c22"/><rect x="344" y="236" width="14" height="84" fill="#3b2c22"/>
+   <rect x="72" y="234" width="76" height="22" rx="8" fill="#e8e0d0"/>
+   <rect x="392" y="196" width="80" height="102" fill="#3a2c22"/><rect x="392" y="196" width="80" height="3" fill="#5e4a3a"/>
+   <rect x="412" y="180" width="40" height="16" rx="3" fill="#6b5442"/><rect x="420" y="170" width="24" height="10" fill="#1a1412"/>
+  </g>
+
+  <g class="room-f f-sitting">
+   <rect x="60" y="130" width="240" height="170" fill="#3d3029"/><rect x="50" y="122" width="260" height="14" fill="#55443a"/>
+   <rect x="100" y="176" width="160" height="122" fill="#120d0b"/><circle cx="180" cy="290" r="70" fill="url(#fire)" opacity=".6"/><rect x="120" y="282" width="120" height="12" fill="#a8401c" opacity=".7"/>
+   <path d="M340 380 L338 240 C338 200 350 186 378 186 L440 186 C468 186 480 200 480 240 L478 380Z" fill="#1a1013"/>
+   <path d="M326 300 C326 280 340 274 352 280 L352 380 L326 380Z M466 280 C478 274 492 280 492 300 L492 380 L466 380Z" fill="#241519"/>
+   <circle cx="410" cy="232" r="20" fill="#0c0a0a"/><path d="M376 330 C378 280 390 258 410 254 C430 258 442 280 444 330Z" fill="#0c0a0a"/>
+   <rect x="392" y="300" width="36" height="22" fill="#2a2320"/>
+  </g>
+
+  <g class="room-f f-farm">
+   <rect class="wall2" width="550" height="298" fill="#4a4038"/>
+   <path d="M0 40 L550 30 M0 120 L550 128 M0 210 L550 204" stroke="#3c332d" stroke-width="3"/>
+   <rect x="40" y="150" width="190" height="148" fill="#2b2420"/><circle cx="135" cy="270" r="80" fill="url(#fire)"/><rect x="70" y="250" width="130" height="30" fill="#e0782f" opacity=".7"/>
+   <path d="M330 380 C326 320 336 286 362 272 C388 262 410 280 414 320 L418 380Z" fill="#0f0c0b"/>
+   <circle cx="374" cy="252" r="17" fill="#0f0c0b"/><path d="M357 248 C356 232 392 230 392 250Z" fill="#0f0c0b"/>
+   <rect x="420" y="300" width="18" height="24" fill="#8b8c8c"/><rect x="424" y="306" width="10" height="12" fill="#2a2a2a"/>
+  </g>
+ </g>
+</svg>
+</template>
+
+<!-- title screen -->
+<section id="title">
+ <div class="scene" id="tScene"></div>
+ <div class="over">
+  <h1>The Lantern at Blackmere</h1>
+  <p>West Riding, November 1847. You are sent to value a dead man’s library before the house is sold at noon. You have one candle, one night, and a lantern in the west window that you are told not to touch.</p>
+  <div class="row">
+   <button class="big pri" id="bBegin">Begin</button>
+   <button class="big" id="bCont" hidden>Continue</button>
+   <span class="small" id="tEnds"></span>
+  </div>
+ </div>
+</section>
+
+<!-- game -->
+<section id="game">
+ <header>
+  <h2>The Lantern at Blackmere</h2>
+  <button class="hb" id="bJr">Journal <b id="jrN"></b></button>
+  <button class="hb" id="bMenu">Menu</button>
+ </header>
+ <div class="scene" id="gScene">
+  <div id="cm" aria-live="polite"></div>
+ </div>
+ <main id="story"></main>
+</section>
+
+<div class="ov" id="ovDoc" role="dialog" aria-modal="true" aria-label="Document"><div class="sheet"><button class="close" data-x>Close</button><div style="clear:both"></div><div class="paper" id="docBody"></div><div class="seal"></div><div id="docHint"></div></div></div>
+<div class="ov" id="ovJr" role="dialog" aria-modal="true" aria-label="Journal"><div class="sheet"><button class="close" data-x>Close</button><div class="jr" id="jrBody"></div></div></div>
+<div class="ov" id="ovMenu" role="dialog" aria-modal="true" aria-label="Menu"><div class="sheet"><button class="close" data-x>Close</button><div class="jr"><h3>Menu</h3><p class="small">Your place is kept in this browser.</p><div class="row"><button class="big" id="bTitle">Title screen</button><button class="big" id="bRestart">Start the night again</button></div></div></div></div>
+<div id="toast"></div>
+
+<script>
+{
+const MAXC=9;
+const ENDS={
+ home:'The lantern home', two:'Two for come', law:'An inheritance', xmas:'Perhaps at Christmas',
+ ash:'Ash in the grate', mere:'The bright grass', cat:'A fair catalogue', dark:'The candle gutters'};
+const NOTES={
+ curlew:'Edmund kept his desk key at the curlew’s page in Bewick.',
+ alive:'Rosamund Varley did not drown.',
+ lantern:'Rosamund asked her father to set the lantern in the west window if she might come home.',
+ crook:'She is at Crook Farm, under Hollin Clough, with Ann Garside.',
+ wall:'On the moor, keep the wall on your left hand. Never the bright grass.',
+ three:'Three flashes mean “I am here.” Two mean “come.” One means “goodnight.”',
+ answer:'Something out on the moor answers the lantern, three flashes at a time.'};
+
+const DOCS={
+ margins:{t:'Bewick’s History of British Birds, the margins, in Edmund Varley’s hand',b:`
+<p>Beside the lapwing. Nov. 1839. The coffin was light. Hartley the joiner said nothing. I paid him for his silence and he took it.</p>
+<p>Beside the fieldfare. March 1840. A letter from Liverpool, in her hand. Alive. I have told the county she is drowned and the county has wept for her. I cannot now unsay it. I will not.</p>
+<p>Beside the wren. 1843. Her fourth letter. She teaches mill girls their letters. She asks nothing but my blessing. I have put it with the others, in the sermons, where H. will never look.</p>
+<p>Beside the curlew. I keep the key of my desk here, because the curlew cries on the moor like a lost child and I am owed the reminder. [[curlew|The key sleeps with the curlew.]]</p>
+<p>Beside the barn owl. Sept. 1847. Tonight I carried the lantern to the west window and could not set it down. Pride is a kind of stone. I have sat on it eight years.</p>
+<p>Beside the snipe. Oct. 3rd. Ann Garside writes that she has come north. An hour’s walk. I am too ill to walk it. I have done what I can with ink. God forgive me, [[alive|she did not drown]].</p>`},
+ letter:{t:'The eleventh letter, found in a hollowed book of sermons',b:`
+<p>Ancoats, Manchester. 14th March 1846.</p>
+<p>Dear Father,</p>
+<p>This is my eleventh letter, and I think it must be the last, because I cannot keep writing into silence and calling it hope.</p>
+<p>I am well. I have forty girls from the mills in my schoolroom. Some of them can write their names now, and one writes poems which are better than mine ever were. You would not approve of her spelling.</p>
+<p>I do not ask to be forgiven for refusing Mr. Cawthorne. I would refuse him again. I ask only to know whether I may come home.</p>
+<p>When I was small and lost on the moor you set the lantern in the west window and I walked toward it. If ever you would have me back, [[lantern|set the lantern in the west window again]], and I will know, wherever I am, because Ann Garside will write and tell me.</p>
+<p>Your daughter, [[alive|who did not drown]],<br>Rosamund</p>`},
+ map:{t:'A map of Blackmere parish, pencilled over, folded into the Gazetteer',svg:true,b:`
+<p>A line runs west from the Hall along a field wall to a farm under Hollin Clough. Beside the farm, in Edmund’s hand: [[crook|A.G. Crook Farm. She is there.]]</p>
+<p>Along the line, pressed hard: [[wall|Keep the wall on your left hand. Never the bright grass.]]</p>
+<p>Over the hollow called Blackmere, the mere itself, someone has shaded the paper dark until the pencil went through.</p>`},
+ sampler:{t:'A sampler in red wool, “R.V. aged 9 years, 1831”',b:`
+<p class="sc">WHEN LOST UPON THE MOOR<br>[[wall|KEEP THE WALL ON YOUR LEFT HAND]]<br>NEVER THE BRIGHT GRASS<br>LOOK FOR THE LIGHT<br>[[three|THREE FOR I AM HERE]]</p>
+<p>Underneath, smaller, in a man’s hand, inked onto the linen: Two for come. One for goodnight. Papa.</p>`},
+ will:{t:'Found in the locked drawer of Edmund Varley’s desk',b:`
+<p>This is the last will of me, Edmund Varley of Blackmere, made the 2nd day of October 1847. I revoke all former wills.</p>
+<p>I leave Blackmere Hall, its lands and all it contains, to my daughter [[alive|Rosamund Varley, who is living]], and who was never drowned, whatever the stone in Blackmere churchyard says.</p>
+<p>To my sister Honora, the use of the house for her lifetime, two hundred pounds a year, and my apology, which she will not understand until she has read this.</p>
+<p>Witnessed: Thos. Hartley, joiner. Ann Garside, widow.</p>`}
+};
+const MAPSVG=`<svg viewBox="0 0 400 200" aria-label="Pencil map: the Hall, a wall running west to Crook Farm, and the mere shaded dark below it"><g fill="none" stroke="#3a3f52" stroke-width="1.6"><rect x="318" y="96" width="44" height="22"/><path d="M318 104 L250 100 L180 92 L110 86 L64 78" stroke-dasharray="5 3" stroke-width="2.4"/><path d="M40 60 l18 0 0 18 -18 0Z"/><path d="M60 30 C90 10 130 18 150 40" /></g><ellipse cx="190" cy="140" rx="64" ry="20" fill="#3a3f52" opacity=".55"/><ellipse cx="190" cy="140" rx="84" ry="30" fill="none" stroke="#3a3f52" stroke-dasharray="2 3"/><g font-family="IM Fell English,serif" font-size="14" fill="#2a3047" font-style="italic"><text x="322" y="134">the Hall</text><text x="12" y="96">Crook</text><text x="70" y="26">Hollin Clough</text><text x="160" y="178">Blackmere</text><text x="186" y="84">wall</text></g></svg>`;
+
+/* ---------- state ---------- */
+const fresh=()=>({p:'arrive',c:6,docs:[],notes:[],f:{},v:{}});
+let S=fresh();
+const has=n=>S.notes.includes(n), hd=d=>S.docs.includes(d), F=k=>!!S.f[k], V=k=>!!S.v[k];
+let ended=[];
+try{ended=JSON.parse(localStorage.getItem('blackmere-endings')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('blackmere-save',JSON.stringify(S));localStorage.setItem('blackmere-endings',JSON.stringify(ended))}catch(e){}};
+const P1=(s)=>s.trim().split(/\n\s*\n/).map(x=>`<p>${x.trim()}</p>`).join('');
+
+/* ---------- story ---------- */
+const P={
+arrive:{sc:{k:'ext',lit:1},w:'The gate of Blackmere Hall, at dusk',t:()=>`
+The trap from Skelderby sets you down at the gate as the light goes. Rain has been walking toward you across the moor all afternoon, and now it arrives, sideways, smelling of peat.
+
+Blackmere Hall sits low in the heather with its back to the wind, like something that has been struck before and expects to be struck again. Every window is dark but one. High on the west side, a lantern burns behind the glass, steady as a held breath.
+
+You came to value a dead man’s books. That is all. You lift the knocker.`,
+ch:()=>[{t:'Knock',to:'honora1'}]},
+
+honora1:{sc:{k:'int',room:'library',lit:1},w:'The library',t:()=>`
+Miss Honora Varley opens the door herself. She is past sixty, in mourning silk gone brown at the seams, and she looks at your satchel of pencils and ledgers as though it carried an infection.
+
+‘Mr. Rawe’s clerk. You’re late.’ She leads you up a stair that smells of wax and damp. ‘My brother’s library. Mr. Cawthorne buys the house and everything in it at noon tomorrow, and he wants a figure for the books. You will have one for him by morning.’
+
+At the library door she stops. Across the long room, in the west window, the lantern burns.
+
+‘You will not touch that,’ she says. ‘It is not yours to touch.’
+
+Then she is gone, and you have a single candle, a hand’s width of wax, and the rain.`,
+ch:()=>[{t:'Light your candle and look about you',to:'library'}]},
+
+library:{sc:{k:'int',room:'library',lit:1},w:'The library',t:()=>{
+ const first=S.first;
+ let a=first?`The library is long and cold and lined to the ceiling. Your candle makes a small room of light inside the large dark one. Beyond it: the shelves, a desk with a locked drawer, the west window with the lantern in it, the door to the stair.
+
+Somewhere below, a kettle. Somewhere above, a door that someone keeps shut.
+
+Your candle will not last the night. Choose what to spend it on.`
+ :`You come back to the library. The lantern burns in the west window and the rain goes on against the glass. ${S.docs.length>=2?'The house has begun to feel like a sentence with a word missing.':'The books wait, patient as stones.'}`;
+ if(S.c<=2&&S.c>0)a+=`\n\nThe candle is a stub now. Its flame leans and gutters whenever the house breathes.`;
+ if(S.c<=0)a+=`\n\nThe candle is out. You have only the lantern in the window to see by, and you promised not to touch it.`;
+ return a},
+ch:()=>[
+ {t:'Search the shelves',to:'shelves',if:()=>!(hd('margins')&&hd('letter')&&hd('map'))},
+ {t:'Try the locked desk',to:'desk',c:1,if:()=>!hd('will')},
+ {t:'Stand at the west window and watch',to:'window',c:1,if:()=>!V('window')},
+ {t:'Go down to the kitchen, where the kettle is',to:'kitchen',c:1,if:()=>!V('kitchen')},
+ {t:'Go back down to Mrs. Pell. You know what she will not say.',to:'pellAgain',c:1,if:()=>V('kitchen')&&has('alive')&&!F('confessed')},
+ {t:'Climb to the shut door at the head of the stair',to:'room',c:2,if:()=>!V('room')},
+ {t:'Knock at Miss Varley’s sitting room',to:'honora2',c:1},
+ {t:'Go out onto the moor, toward the light that answers',to:'moorOut',if:()=>has('answer')||has('crook')},
+ {t:'Finish the catalogue and wait for morning',to:'endCat'}]},
+
+shelves:{sc:{k:'int',room:'library',lit:1},w:'The shelves',t:()=>`
+Most of the books are what any squire’s library holds: sermons, sporting calendars, agricultural reports bound in calf and never opened. Three are different. They are worn and out of order, as if someone took them down every night and put them back in a hurry.`,
+ch:()=>[
+ {t:'Bewick’s History of British Birds, two volumes, much handled',to:'bewick',c:1,if:()=>!hd('margins')},
+ {t:'A volume of sermons, far too heavy for its size',to:'sermons',c:1,if:()=>!hd('letter')},
+ {t:'A Gazetteer of the West Riding, swollen with damp',to:'gazetteer',c:1,if:()=>!hd('map')},
+ {t:'Leave the shelves',to:'library'}]},
+
+bewick:{sc:{k:'int',room:'library',lit:1},w:'Bewick’s Birds',doc:'margins',t:()=>`
+Two volumes of Bewick, the engravings small and exact: a wren on a twig, a heron in the reeds. The margins are full. The hand is a man’s, steady in the early pages and ragged at the end, with dates beside the birds, years of them, as though he could say these things nowhere else.`,
+ch:()=>[{t:'Put Bewick back on the shelf',to:'shelves'}]},
+
+sermons:{sc:{k:'int',room:'library',lit:1},w:'Sermons on Several Occasions, volume the third',doc:'letter',t:()=>`
+When you open it, there are no sermons. The pages have been cut away inside to make a box, and in the box are letters. Eleven of them, tied with black thread. Every seal is broken. Every page is soft from being folded and unfolded and folded again.
+
+The newest lies on top.`,
+ch:()=>[{t:'Close the box of letters',to:'shelves'}]},
+
+gazetteer:{sc:{k:'int',room:'library',lit:1},w:'A Gazetteer of the West Riding',doc:'map',t:()=>`
+The Gazetteer is dull and damp, but a folded map of the parish has been tucked inside the back board and worked over in pencil, again and again, by someone who did not trust himself to remember the way.`,
+ch:()=>[{t:'Fold the map back into the Gazetteer',to:'shelves'}]},
+
+desk:{sc:{k:'int',room:'library',lit:1},w:'The desk',t:()=>`
+The desk is oak, ink-stained, and its drawer has a good Sheffield lock. Through the gap at the top you can see folded paper and a ribbon of red wax.${V('deskFail')?'\n\nThe scratch from your paper knife is still bright on the brass.':''}`,
+on:()=>{S.v.desk=1},
+ch:()=>[
+ {t:'Turn to the curlew in Bewick',to:'deskOpen',if:()=>has('curlew')},
+ {t:'Prise the drawer with the paper knife',to:'deskFail',if:()=>!V('deskFail')},
+ {t:'Leave the desk',to:'library'}]},
+
+deskFail:{sc:{k:'int',room:'library',lit:1},w:'The desk',on:()=>{S.v.deskFail=1},t:()=>`
+The knife bends. The lock does not. Somewhere below, a door closes, and you stand very still until the house is quiet again.`,
+ch:()=>[{t:'Leave the desk',to:'library'}]},
+
+deskOpen:{sc:{k:'int',room:'library',lit:1},w:'The desk',doc:'will',t:()=>`
+The key is where he said it would be, pressed flat on the engraving of the curlew, the long bill curving down like a question.
+
+The drawer opens without a sound. Under the ribbon of wax lies a single folded document, witnessed and sealed, dated a week before Edmund Varley died.`,
+ch:()=>[{t:'Close the drawer',to:'library'}]},
+
+window:{sc:{k:'int',room:'library',lit:1,ans:1},w:'The west window',note:['answer'],on:()=>{S.v.window=1},t:()=>`
+The lantern is old brass, its glass smoked on one side. The oil is fresh. Someone fills it every day.
+
+Beyond the glass there is nothing: rain, and the moor, and the dark.
+
+Then, far out and low down, a light. It shows, and hides, and shows, and hides, and shows. Three times. Then nothing.${has('three')?'\n\nThree for I am here.':''}
+
+You wait a long while. It does not come again.`,
+ch:()=>[{t:'Turn from the window',to:'library'}]},
+
+kitchen:{sc:{k:'int',room:'kitchen'},w:'The kitchen',t:()=>{
+ return S.first?`The kitchen is the only warm room in the house. Mrs. Pell, the housekeeper, sits by the range darning a stocking she does not seem to be looking at. She is very old and very small, and she watches you the way the moor watches the house.
+
+‘You’ll be wanting more light,’ she says before you can ask, and puts a candle-end in your hand. ‘Don’t tell her I gave you it.’`
+ :`Mrs. Pell’s needle goes in and out. The range ticks as it cools.`},
+on:()=>{if(!V('kitchen')){S.v.kitchen=1;S.c+=3;toast('Mrs. Pell gives you a candle-end: three more inches of light.')}},
+ch:()=>[
+ {t:'Ask her about the lantern',to:'pellLantern',if:()=>!V('pellLantern')},
+ {t:'Ask her about the family',to:'pellRos',if:()=>!V('pellRos')},
+ {t:'Ask her about the locked desk',to:'pellDesk',if:()=>!V('pellDesk')&&!hd('will')},
+ {t:'Tell her you know Rosamund did not drown',to:'pellConfess',if:()=>has('alive')&&!F('confessed')},
+ {t:'Go back up to the library',to:'library'}]},
+
+pellAgain:{sc:{k:'int',room:'kitchen'},w:'The kitchen',t:()=>`
+Mrs. Pell has not moved. She looks up when you come in, and sees something in your face, and lays the stocking down.`,
+ch:()=>[{t:'Tell her you know Rosamund did not drown',to:'pellConfess'},{t:'Lose your nerve and go back up',to:'library'}]},
+
+pellLantern:{sc:{k:'int',room:'kitchen'},w:'The kitchen',on:()=>{S.v.pellLantern=1},t:()=>`
+‘Miss Honora’s lit that since the master died. Thirty-one nights. He’d not have it lit while he lived. Said there’d be no lights for the dead in his house.’ She bites off the thread.
+
+‘Is it for the dead, then?’ you ask.
+
+Mrs. Pell does not answer.`,
+ch:()=>[{t:'Let it be',to:'kitchen'}]},
+
+pellRos:{sc:{k:'int',room:'kitchen'},w:'The kitchen',on:()=>{S.v.pellRos=1},t:()=>`
+‘There was the master, and Miss Honora, and Miss Rosamund, his girl. Miss Rosamund drowned in the mere,’ says Mrs. Pell, ‘eight year since, in the November storms.’
+
+She says it quickly and smoothly, like a thing said many times. She does not look up from the stocking. Her needle has stopped.`,
+ch:()=>[{t:'Let it be',to:'kitchen'}]},
+
+pellDesk:{sc:{k:'int',room:'kitchen'},w:'The kitchen',on:()=>{S.v.pellDesk=1},t:()=>`
+‘The master kept his keys among his birds,’ she says. ‘He liked birds better than people. Most do, as get old enough.’`,
+ch:()=>[{t:'Thank her',to:'kitchen'}]},
+
+pellConfess:{sc:{k:'int',room:'kitchen'},w:'The kitchen',note:['crook'],on:()=>{S.f.confessed=1},t:()=>`
+You tell her what you have read. Mrs. Pell listens without moving. When you have finished she sits a long time, holding the stocking in both hands.
+
+‘I drove her to the Skelderby coach,’ she says. ‘Eight year ago, in the storm. She was to be married to Ralph Cawthorne on the Thursday. The master told the county she’d gone in the mere, and by the time I knew what he’d done there was a coffin in the churchyard and I’d have hanged for my part.’
+
+She looks at you at last.
+
+‘She’s at my sister’s. Ann Garside, at Crook Farm, under Hollin Clough. She came when she heard he was dying. She’s watched that lantern every night since, and every night she answers it, and every night nobody comes.’`,
+ch:()=>[{t:'Go back up to the library',to:'library'}]},
+
+room:{sc:{k:'int',room:'room'},w:'The shut room',doc:'sampler',on:()=>{S.v.room=1},t:()=>`
+The door at the head of the stair is not locked. It is only shut, the way a mouth is shut.
+
+A girl’s room, kept as it was: a narrow bed, a shelf of schoolbooks, a hairbrush with dark hair still in it. Everything dusted. Someone comes here.
+
+Over the bed hangs a sampler, worked in red wool by a child who was not good at it and did it anyway.`,
+ch:()=>[{t:'Close the door gently behind you',to:'library'}]},
+
+honora2:{sc:{k:'int',room:'sitting'},w:'Miss Varley’s sitting room',t:()=>!S.first?`Miss Varley has not moved from beside the fire. ‘Well?’`:`
+Miss Varley’s sitting room is lit by a fire nobody has fed for an hour. She sits beside it, upright, awake, with a Bible in her lap that she is not reading.
+
+‘Well?’ she says. ‘Have you a figure?’`,
+ch:()=>[
+ {t:'Ask her about the lantern',to:'honoraLantern',if:()=>!V('honoraLantern')},
+ {t:'Show her Rosamund’s letter',to:'honoraLetter',if:()=>hd('letter')},
+ {t:'Give her the will from the desk',to:'endAsh',if:()=>hd('will')},
+ {t:'Say goodnight and go',to:'library'}]},
+
+honoraLantern:{sc:{k:'int',room:'sitting'},w:'Miss Varley’s sitting room',on:()=>{S.v.honoraLantern=1},t:()=>`
+‘When she was a child she was lost on the moor in a fog,’ says Miss Varley. ‘Seven years old. My brother set that lantern in the window and she walked home to it, soaked to the waist, with her shoes in her hand.’
+
+She looks at the fire.
+
+‘When she went into the mere he would not have it lit. Not once, in eight years. The night we buried him I filled it myself.’ A pause. ‘It is foolish. I know it is foolish. One light, for a girl who cannot see it.’`,
+ch:()=>[{t:'Say nothing',to:'honora2'}]},
+
+honoraLetter:{sc:{k:'int',room:'sitting',ans:1},w:'Miss Varley’s sitting room',t:()=>`
+She reads it standing, by the dying fire. You watch her come to the date, 1846, and read it again, and again, as if the numbers might rearrange themselves into something she can bear.
+
+‘He knew,’ she says. ‘Eight years. He let me lay flowers on an empty box.’
+
+Then she does something you do not expect. She goes to the window that faces west and pulls back the curtain. Far out on the moor, low down, a small light shows, and hides, and shows, and hides, and shows.
+
+‘Three,’ says Honora Varley. ‘She always did three.’`,
+ch:()=>[{t:'Go with her',to:'endTwo'}]},
+
+moorOut:{sc:{k:'ext',lit:1,ans:1},w:'The door of Blackmere Hall',t:()=>`
+You go down through the sleeping house and draw the bolt. The wind takes the door out of your hand.
+
+Out there, somewhere, is the light that answers. Between you and it lie a mile of heather, a field wall, and Blackmere, the mere that gave the house its name.`,
+ch:()=>[
+ {t:'Go back up and take the lantern from the west window, though she forbade it',to:'moorLantern'},
+ {t:'Go as you are, shielding your candle',to:'moorCandle'},
+ {t:'Bolt the door and go back to the library',to:'library'}]},
+
+moorLantern:{sc:{k:'ext',lit:0,walk:1,ans:1},w:'The moor',on:()=>{S.f.took=1},t:()=>`
+The lantern is heavy and its light is good, a steady yellow circle the rain cannot get into. Behind you, the west window of Blackmere goes dark for the first time in thirty-one nights.
+
+You walk. ${has('wall')?'You keep the wall on your left hand, as you were told, and the bright grass stays on your right, flat and green and lying.':'The lantern shows you a field wall and you follow it, because it is the only straight thing in the world, and you never learn how close the bright grass came.'}
+
+After an hour a farm comes up out of the dark, with one window lit.`,
+ch:()=>[{t:'Knock at the farm door',to:'farm'}]},
+
+moorCandle:{sc:{k:'ext',lit:1,ans:0},w:'The moor',t:()=>`
+The wind finds your candle before you are past the gate. One breath, and the world is gone.
+
+${has('wall')?'But you know what to do. You put out your left hand and find the wet stones of the wall, and you walk with your fingers on them the whole long mile, past the soft hiss of the mere on your right, until a farm window shows ahead, lit.':'You walk on, because turning back would mean finding the gate again in the dark. The heather drags at you. The ground begins, very gently, to go soft.'}`,
+ch:()=>has('wall')?[{t:'Knock at the farm door',to:'farm'}]:[{t:'Keep walking',to:'lost'}]},
+
+lost:{sc:{k:'ext',lit:1},w:'Somewhere on the moor',t:()=>`
+The dark is complete. The rain is the only thing that tells you which way is down. Ahead, the ground goes flat and smooth and pale: a sweet green lawn of grass in the middle of the moor, almost glowing.
+
+Behind you, the lantern in the west window is too far off to matter. Ahead there is nothing at all.`,
+ch:()=>[
+ {t:'Walk out onto the bright, flat grass. At least it is level.',to:'endMere'},
+ {t:'Stand still in the heather and wait for the other light',to:'lostWait'}]},
+
+lostWait:{sc:{k:'ext',lit:1,ans:1},w:'Somewhere on the moor',t:()=>`
+You stand in the heather with the rain running down your collar, and you wait. A long time. Long enough to be sure you were a fool to come.
+
+Then, ahead and to the right, a light. It shows, and hides, and shows, and hides, and shows.
+
+You walk toward it with your arms out. Twice the ground sucks at your boots, and twice you pull free. When you reach the farm, its door is already open.`,
+ch:()=>[{t:'Go in',to:'farm'}]},
+
+farm:{sc:{k:'int',room:'farm'},w:'Crook Farm, under Hollin Clough',t:()=>`
+Crook Farm is one long room with a fire at the end of it. A widow with a lamp, Ann Garside she must be, lets you in without a word, as if strangers come out of the storm every night.
+
+By the window sits a young woman of five-and-twenty, dark hair cut short like a schoolmistress’s, ink on her second finger. She has a tin lantern in her lap with a shutter on it, and she has been watching the moor.
+
+${F('took')?'‘The light went out,’ she says, without turning. ‘Half an hour since. So it wasn’t for me after all.’ Then she sees what you are carrying, and goes white.':'‘Still burning,’ she says, without turning. ‘Every night since he died. I don’t know who lights it. I don’t know who it’s for.’'}
+
+‘You’ve come from the Hall,’ says Rosamund Varley. ‘Why?’`,
+ch:()=>[
+ {t:'Tell her what her father wrote beside the birds',to:'endHome',if:()=>hd('margins')},
+ {t:'Give her the will from the desk',to:'endLaw',if:()=>hd('will')},
+ {t:'Tell her the lantern is lit for her',to:'endXmas'}]},
+
+/* ---------- endings ---------- */
+endHome:{end:'home',sc:{k:'ext',dawn:1,lit:0},w:'Dawn',t:()=>`
+You tell her about the lapwing and the fieldfare, the wren and the barn owl. About a man who carried a lantern to a window and could not set it down. She does not cry. She asks you to tell the barn owl again, and you do.
+
+At first light you walk back across the moor together, the wall on your left hand. Blackmere comes up out of the heather, grey and ordinary in the morning.
+
+Miss Honora Varley is standing at the open door. She has not slept. She looks at her niece for a long time, the way you look at a word you thought you had forgotten.
+
+‘You’re soaked to the waist,’ she says at last. ‘You always were.’
+
+Mr. Cawthorne’s carriage arrives at noon. Nobody lets him in.`},
+
+endTwo:{end:'two',sc:{k:'ext',lit:0,two:1,ans:1},w:'The moor, past midnight',t:()=>`
+Honora Varley does not wait for her cloak. She takes the lantern from the west window herself, her hands quite steady, and you go after her into the storm.
+
+She knows the moor better than you know your own handwriting. She keeps the wall on her left without seeming to think of it, and once, near the mere, she puts out an arm and stops you, and you hear the bright grass whispering ahead.
+
+Out on the moor the small light shows again, three times. Honora lifts her lantern and covers it with her hand, and uncovers it. Twice.
+
+Two for come.
+
+By the time you reach Crook Farm the door is open and someone is running toward you through the heather. You hang back, and look at the sky, and let them have the moment to themselves.
+
+The catalogue is never finished. Nobody asks for it.`},
+
+endLaw:{end:'law',sc:{k:'int',room:'farm'},w:'Crook Farm, and after',t:()=>`
+Rosamund reads the will by Ann Garside’s fire, once, without expression. Then she folds it and puts it inside her dress.
+
+‘So he could write it to a lawyer,’ she says, ‘but not to me.’
+
+She thanks you. She is very civil. In the morning she walks to Skelderby with the will, and Mr. Rawe does what lawyers do, and by Christmas Mr. Cawthorne’s purchase is void and Blackmere Hall belongs to a schoolmistress from Ancoats.
+
+She lets her aunt live there. She sends money for the lantern oil. She does not come home.
+
+Some doors are opened by law, and stay open, and nobody walks through them.`},
+
+endXmas:{end:'xmas',sc:{k:'ext',lit:1,ans:1},w:'The road to Skelderby',t:()=>`
+‘It’s lit for you,’ you say. ‘Every night since he died.’
+
+‘By whom?’
+
+${V('honoraLantern')?'You tell her: by her aunt, who believes she is lying in Blackmere churchyard. Rosamund goes very still. ‘Then she’s lighting it for a grave,’ she says. ‘Not for me. She doesn’t know.’':'You find you cannot tell her. You never asked Miss Varley why she lights it. You only know you were forbidden to touch it.'}
+
+She thanks you for coming so far in the rain. She says she will think on it. She says perhaps at Christmas.
+
+You walk back at dawn alone. At noon Mr. Cawthorne’s men begin carrying out the books, and your catalogue goes with them, every volume priced and correct.
+
+In the west window the lantern is still burning. Perhaps at Christmas.`},
+
+endAsh:{end:'ash',sc:{k:'int',room:'sitting'},w:'Miss Varley’s sitting room',t:()=>`
+Miss Varley reads the will by the fire. You watch her come to the words <i>who is living</i>, and stop.
+
+‘My brother was not in his right mind at the end,’ she says. ‘He saw her everywhere. He talked to her.’ Her voice is perfectly level. ‘This is the paper of a sick old man, and I will not have her name made a joke of in Skelderby.’
+
+She puts it on the fire and holds it down with the poker until it is gone.${hd('letter')?'\n\nThe letter from Ancoats is still in your satchel. You think of it too late, the way one always thinks of the right word on the stairs.':''}
+
+At noon Mr. Cawthorne buys the house and everything in it. That night, for the first time in thirty-one nights, nobody lights the lantern. Out on the moor a small light shows three times, and waits, and waits, and goes out.`},
+
+endMere:{end:'mere',sc:{k:'ext',lit:1},w:'Blackmere',t:()=>`
+The bright grass takes your first step kindly, and your second. On the third it opens like a mouth.
+
+Blackmere is not deep, the shepherds say. It does not need to be.
+
+In March, when the water drops, they find your satchel in the reeds, and in it a catalogue of the Blackmere library, the ink run to blue clouds.${S.docs.length?' Folded inside it are papers nobody in Skelderby can make sense of, and Mr. Rawe burns them, to be tidy.':''}`},
+
+endCat:{end:'cat',sc:{k:'ext',dawn:1,lit:1},w:'Morning',t:()=>`
+You spend what is left of the night on the catalogue. Sermons, sporting calendars, agricultural reports, Bewick’s Birds in two volumes, a Gazetteer of the West Riding, swollen. You price them fairly. It is what you were sent to do.
+
+At noon Mr. Cawthorne buys the house and everything in it, and you ride back to Skelderby in the trap with the ledger on your knees.${S.docs.length?'\n\nYou never tell anyone what you found between the pages. It was not yours to touch.':''}
+
+Behind you, in the west window, the lantern is still burning. Far out on the moor, something answers it three times, and nobody sees.`},
+
+endDark:{end:'dark',sc:{k:'int',room:'library',lit:1,dark:1},w:'The library, in the dark',t:()=>`
+The candle drowns in its own wax with a small, final sound, and the dark of Blackmere comes in from every side at once.
+
+You reach for the door and find a shelf. You reach for the shelf and find the floor. You sit with your back to the books and listen to the house breathe until, at some hour without a number, a light comes up the stair: Mrs. Pell, with a lamp, in her nightcap.
+
+She looks at you, and at what you have in your hands, and says nothing at all. In the morning she gives you breakfast and sees you to the trap.
+
+At noon Mr. Cawthorne buys the house and everything in it.`}
+};
+
+/* ---------- scenes ---------- */
+const tpl=document.getElementById('sceneTpl');
+function mkScene(host){
+ host.insertBefore(tpl.content.firstElementChild.cloneNode(true),host.firstChild);
+ const svg=host.querySelector('svg');
+ const NS='http://www.w3.org/2000/svg';
+ svg.querySelectorAll('.rain').forEach((g,gi)=>{
+  for(let i=0;i<(gi?18:70);i++){const l=document.createElementNS(NS,'line');const x=gi?570+Math.random()*150:Math.random()*840,y=gi?60+Math.random()*190:Math.random()*420;l.setAttribute('x1',x);l.setAttribute('y1',y);l.setAttribute('x2',x-5);l.setAttribute('y2',y+16);g.appendChild(l)}});
+ const bk=svg.querySelector('.books');
+ if(bk){const cols=['#5b2a26','#3d4a33','#5a4330','#3a3f4a','#6b5a3a','#442a2e','#2f3a3a'];let h='';
+  for(let r=0;r<4;r++){let x=40;const y=44+r*62;h+=`<rect x="36" y="${y+52}" width="464" height="6" fill="#3a2a1f"/>`;
+   while(x<490){const w=8+Math.random()*12|0,ht=38+Math.random()*14|0,c=cols[Math.random()*cols.length|0];if(x+w>494)break;
+    h+=`<rect x="${x}" y="${y+52-ht}" width="${w}" height="${ht}" fill="${c}"/><rect x="${x}" y="${y+52-ht}" width="2" height="${ht}" fill="#ffffff" opacity=".08"/><rect x="${x+1}" y="${y+58-ht}" width="${w-2}" height="2" fill="#c9a25d" opacity=".35"/>`;x+=w+1}}
+  bk.innerHTML=h}
+ return svg}
+function setScene(svg,sc,label){
+ const d={k:'ext',room:'',lit:0,walk:0,ans:0,two:0,dawn:0,dark:0,...sc};
+ if(d.k==='int'&&has('answer')&&!d.dawn)d.ans=1;
+ if(d.k==='int'&&d.room!=='library'&&d.room!=='sitting')d.lit=0;
+ if(d.room==='sitting')d.lit=0;
+ for(const k in d)svg.dataset[k]=d[k];
+ svg.parentNode.dataset.k=d.k;
+ svg.setAttribute('aria-label',label||'');
+}
+const tSvg=mkScene(document.getElementById('tScene'));
+tSvg.setAttribute('preserveAspectRatio','xMinYMid slice');
+setScene(tSvg,{k:'ext',lit:1,ans:1},'Blackmere Hall at night in the rain, one lantern lit in a west window, a faint light answering far out on the moor');
+const gSvg=mkScene(document.getElementById('gScene'));
+gSvg.setAttribute('preserveAspectRatio','xMinYMid slice');
+
+/* ---------- rendering ---------- */
+const $=id=>document.getElementById(id);
+const story=$('story');
+let tt;
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2800)}
+function candle(){
+ const c=Math.max(0,S.c),h=Math.round(56*Math.min(c,MAXC)/MAXC);
+ $('cm').innerHTML=`<svg viewBox="0 0 22 80" aria-hidden="true"><rect x="5" y="${74-h}" width="12" height="${h}" rx="1.5" fill="#efe6d3"/><rect x="5" y="${74-h}" width="3" height="${h}" fill="#fff" opacity=".5"/>${c?`<circle cx="11" cy="${66-h}" r="10" fill="url(#glow)"/><path class="flame" d="M11 ${58-h} C7 ${64-h} 8 ${70-h} 11 ${72-h} C14 ${70-h} 15 ${64-h} 11 ${58-h}Z" fill="#ffe8a8"/>`:''}<rect x="1" y="74" width="20" height="5" rx="2" fill="url(#brass)"/></svg><span>${c?`${c} inch${c>1?'es':''} of candle`:'Your candle is out'}<small>Each place you search burns some</small></span>`;
+}
+function render(){
+ const p=P[S.p];if(!p){S.p='library';return render()}
+ setScene(gSvg,p.sc,p.w);
+ candle();
+ $('jrN').textContent=S.docs.length+S.notes.length?`${S.docs.length+S.notes.length}`:'';
+ let h=`<div class="pass"><div class="where">${p.w}</div>${P1(p.t())}`;
+ if(p.end){
+  const n=Object.keys(ENDS).indexOf(p.end)+1;
+  h+=`<div class="ending"><h3>${ENDS[p.end]}</h3><p>Ending ${n} of 8. You have found ${ended.length} of the 8 endings.</p><div class="row"><button class="big pri" id="bAgain">Begin the night again</button><button class="big" id="bJr2">Journal</button></div></div>`;
+ }else{
+  const cs=(p.ch?p.ch():[]).filter(c=>!c.if||c.if());
+  h+=`<ul class="ch">${cs.map((c,i)=>{const k=c.c||0,risk=k>S.c;return `<li><button data-i="${i}">${c.t}${k?`<span class="cost${risk?' risk':''}">${risk?'the candle won’t last':`${k} inch${k>1?'es':''}`}</span>`:''}</button></li>`}).join('')}</ul>`;
+  story._cs=cs;
+ }
+ h+='</div>';
+ story.innerHTML=h;
+ save();
+}
+function go(id){
+ const p=P[id];S.p=id;
+ S.first=!S.v['@'+id];S.v['@'+id]=1;
+ if(p.on)p.on();
+ (p.note||[]).forEach(n=>addNote(n));
+ if(p.end&&!ended.includes(p.end))ended.push(p.end);
+ render();
+ window.scrollTo({top:0,behavior:'instant'});
+ if(p.doc&&!hd(p.doc)){S.docs.push(p.doc);save();render();setTimeout(()=>openDoc(p.doc),350)}
+}
+function addNote(n){if(has(n))return false;S.notes.push(n);toast('Remembered: '+NOTES[n]);return true}
+story.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='bAgain'){S=fresh();go('arrive');return}
+ if(b.id==='bJr2'){openJr('ends');return}
+ const c=story._cs&&story._cs[+b.dataset.i];if(!c)return;
+ const k=c.c||0;
+ if(k>S.c){S.c=0;go('endDark');return}
+ S.c-=k;go(c.to);
+});
+
+/* documents */
+let curDoc=null;
+function docHTML(id){
+ const d=DOCS[id];
+ const b=d.b.replace(/\[\[(\w+)\|([^\]]+)\]\]/g,(m,n,t)=>`<span role="button" tabindex="0" class="m${has(n)?' got':''}" data-n="${n}">${t}</span>`);
+ return `<h3>${d.t}</h3>${d.svg?MAPSVG:''}${b}`;
+}
+function openDoc(id){
+ curDoc=id;$('docBody').innerHTML=docHTML(id);
+ const first=!V('hinted');
+ $('docHint').innerHTML=first?`<p class="hint">Underlined phrases can be remembered. Tap one, and what you remember may open new choices.</p>`:'';
+ S.v.hinted=1;save();
+ show('ovDoc');
+}
+const mark=e=>{
+ const m=e.target.closest('.m');if(!m)return;
+ if(e.type==='keydown'){if(e.key!=='Enter'&&e.key!==' ')return;e.preventDefault()}
+ if(addNote(m.dataset.n)){m.classList.add('got');render()}else toast('Already remembered.');
+};
+$('docBody').addEventListener('click',mark);$('docBody').addEventListener('keydown',mark);
+
+/* journal */
+let jrTab='papers';
+function openJr(tab){jrTab=tab||jrTab;drawJr();show('ovJr')}
+function drawJr(){
+ const tabs=[['papers','Papers'],['notes','What you know'],['ends','Endings']];
+ let h=`<h3>Journal</h3><div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button role="tab" data-t="${k}" aria-selected="${jrTab===k}">${l}</button>`).join('')}</div>`;
+ if(jrTab==='papers')h+=S.docs.length?`<ul>${S.docs.map(d=>`<li><button data-d="${d}">${DOCS[d].t}</button></li>`).join('')}</ul>`:`<p class="empty">You have found no papers yet.</p>`;
+ if(jrTab==='notes')h+=S.notes.length?`<ul>${S.notes.map(n=>`<li class="note">${NOTES[n]}</li>`).join('')}</ul>`:`<p class="empty">Nothing yet. Tap underlined phrases in the papers you find.</p>`;
+ if(jrTab==='ends')h+=`<ul>${Object.entries(ENDS).map(([k,l],i)=>ended.includes(k)?`<li class="end"><span>${l}</span><span>${i+1}</span></li>`:`<li class="end no"><span>Not yet found</span><span>${i+1}</span></li>`).join('')}</ul>`;
+ $('jrBody').innerHTML=h;
+}
+$('jrBody').addEventListener('click',e=>{
+ const t=e.target.closest('[data-t]');if(t){jrTab=t.dataset.t;drawJr();return}
+ const d=e.target.closest('[data-d]');if(d){hide('ovJr');openDoc(d.dataset.d)}
+});
+
+/* overlays */
+let lastFocus;
+function show(id){lastFocus=document.activeElement;$(id).classList.add('on');$(id).querySelector('[data-x]').focus()}
+function hide(id){$(id).classList.remove('on');if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+document.querySelectorAll('.ov').forEach(o=>{
+ o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-x]'))hide(o.id)})});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.ov.on').forEach(o=>hide(o.id))});
+$('bJr').onclick=()=>openJr();
+$('bMenu').onclick=()=>show('ovMenu');
+$('bTitle').onclick=()=>{hide('ovMenu');toTitle()};
+$('bRestart').onclick=()=>{hide('ovMenu');S=fresh();go('arrive')};
+
+/* title */
+function toTitle(){
+ $('game').style.display='none';$('title').style.display='flex';
+ $('bCont').hidden=!(S.p&&S.p!=='arrive'&&!(P[S.p]&&P[S.p].end));
+ $('tEnds').textContent=ended.length?`Endings found: ${ended.length} of 8`:'Eight endings. One candle.';
+}
+function toGame(){$('title').style.display='none';$('game').style.display='block'}
+$('bBegin').onclick=()=>{S=fresh();toGame();go('arrive')};
+$('bCont').onclick=()=>{toGame();render()};
+
+function start(data){
+ if(data&&data.S){S=data.S;ended=data.ended||ended;if(data.inGame){toGame();render();return}}
+ else{try{const s=JSON.parse(localStorage.getItem('blackmere-save')||'null');if(s&&s.p)S=s}catch(e){}}
+ toTitle();
+}
+window.claude?.hot?.snapshot?.(()=>({S,ended,inGame:$('game').style.display==='block'}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
