@@ -1,0 +1,329 @@
+{
+ "name": "Hollywood",
+ "color": "#d6457f",
+ "stats": [
+  {
+   "k": "Year of birth",
+   "u": ""
+  },
+  {
+   "k": "Film credits",
+   "u": ""
+  },
+  {
+   "k": "Net worth (est.)",
+   "u": "$"
+  },
+  {
+   "k": "Letters in birth name",
+   "u": ""
+  },
+  {
+   "k": "Years in showbiz",
+   "u": "yrs"
+  }
+ ],
+ "note": "From each star’s English Wikipedia page as of 2026. Film credits are the rows in their Wikipedia filmography (acting, voice and producing), so treat them as approximate. Letters count the full birth name without spaces. Net worth is a rough public estimate (from sources like Forbes and Celebrity Net Worth): real figures are private.",
+ "cards": [
+  [
+   "Tom Hanks",
+   "Tom Hanks",
+   1956,
+   93,
+   400000000,
+   18,
+   49,
+   "Won back-to-back Best Actor Oscars, for Philadelphia and Forrest Gump."
+  ],
+  [
+   "Meryl Streep",
+   "Meryl Streep",
+   1949,
+   89,
+   160000000,
+   16,
+   51,
+   "Holds the record for the most Oscar acting nominations."
+  ],
+  [
+   "Leonardo DiCaprio",
+   "Leonardo DiCaprio",
+   1974,
+   37,
+   300000000,
+   23,
+   37,
+   "Won his first acting Oscar for The Revenant in 2016."
+  ],
+  [
+   "Denzel Washington",
+   "Denzel Washington",
+   1954,
+   57,
+   280000000,
+   23,
+   51,
+   "Has won two Oscars, for Glory and Training Day."
+  ],
+  [
+   "Julia Roberts",
+   "Julia Roberts",
+   1967,
+   57,
+   250000000,
+   17,
+   39,
+   "Won the Best Actress Oscar for Erin Brockovich."
+  ],
+  [
+   "Brad Pitt",
+   "Brad Pitt",
+   1963,
+   128,
+   400000000,
+   18,
+   39,
+   "Won an acting Oscar for Once Upon a Time in Hollywood."
+  ],
+  [
+   "Angelina Jolie",
+   "Angelina Jolie",
+   1975,
+   51,
+   120000000,
+   19,
+   44,
+   "Won an Oscar for Girl, Interrupted and is known for humanitarian work."
+  ],
+  [
+   "Tom Cruise",
+   "Tom Cruise",
+   1962,
+   52,
+   600000000,
+   22,
+   45,
+   "Famous for doing his own stunts, like climbing the Burj Khalifa."
+  ],
+  [
+   "Nicole Kidman",
+   "Nicole Kidman",
+   1967,
+   79,
+   250000000,
+   16,
+   43,
+   "Won the Best Actress Oscar for playing Virginia Woolf in The Hours."
+  ],
+  [
+   "Scarlett Johansson",
+   "Scarlett Johansson",
+   1984,
+   72,
+   165000000,
+   23,
+   32,
+   "Played Black Widow across the Marvel films."
+  ],
+  [
+   "Keanu Reeves",
+   "Keanu Reeves",
+   1964,
+   90,
+   380000000,
+   18,
+   42,
+   "Starred as Neo in The Matrix and as John Wick."
+  ],
+  [
+   "Jennifer Lopez",
+   "Jennifer Lopez",
+   1969,
+   44,
+   400000000,
+   17,
+   37,
+   "A singer and actor who co-headlined the 2020 Super Bowl halftime show."
+  ],
+  [
+   "Morgan Freeman",
+   "Morgan Freeman",
+   1937,
+   102,
+   250000000,
+   13,
+   63,
+   "Won an Oscar for Million Dollar Baby and is famous for his narrating voice."
+  ],
+  [
+   "Samuel L. Jackson",
+   "Samuel L. Jackson",
+   1948,
+   155,
+   250000000,
+   18,
+   54,
+   "One of the highest-grossing film actors of all time."
+  ],
+  [
+   "Dwayne Johnson",
+   "Dwayne Johnson",
+   1972,
+   56,
+   800000000,
+   20,
+   30,
+   "Was a pro wrestler known as The Rock before acting."
+  ],
+  [
+   "Sandra Bullock",
+   "Sandra Bullock",
+   1964,
+   54,
+   250000000,
+   20,
+   39,
+   "Won the Best Actress Oscar for The Blind Side."
+  ],
+  [
+   "Robert De Niro",
+   "Robert De Niro",
+   1943,
+   113,
+   500000000,
+   19,
+   63,
+   "Won Oscars for The Godfather Part II and Raging Bull."
+  ],
+  [
+   "Harrison Ford",
+   "Harrison Ford",
+   1942,
+   62,
+   300000000,
+   12,
+   62,
+   "Played both Han Solo and Indiana Jones."
+  ],
+  [
+   "Halle Berry",
+   "Halle Berry",
+   1966,
+   48,
+   90000000,
+   15,
+   37,
+   "The first Black woman to win the Best Actress Oscar, for Monster’s Ball."
+  ],
+  [
+   "Jackie Chan",
+   "Jackie Chan",
+   1954,
+   192,
+   400000000,
+   12,
+   67,
+   "Known for doing his own death-defying stunts in action comedies."
+  ],
+  [
+   "Kate Winslet",
+   "Kate Winslet",
+   1975,
+   58,
+   65000000,
+   20,
+   35,
+   "Starred in Titanic and won an Oscar for The Reader."
+  ],
+  [
+   "Jennifer Aniston",
+   "Jennifer Aniston",
+   1969,
+   49,
+   320000000,
+   21,
+   39,
+   "Played Rachel Green in the sitcom Friends."
+  ],
+  [
+   "George Clooney",
+   "George Clooney",
+   1961,
+   56,
+   500000000,
+   20,
+   48,
+   "Won an acting Oscar for Syriana."
+  ],
+  [
+   "Arnold Schwarzenegger",
+   "Arnold Schwarzenegger",
+   1947,
+   56,
+   1100000000,
+   25,
+   56,
+   "A bodybuilding champion who became Governor of California."
+  ],
+  [
+   "Michelle Yeoh",
+   "Michelle Yeoh",
+   1962,
+   60,
+   40000000,
+   21,
+   43,
+   "The first Asian woman to win the Best Actress Oscar, for Everything Everywhere All at Once."
+  ],
+  [
+   "Ryan Reynolds",
+   "Ryan Reynolds",
+   1976,
+   71,
+   350000000,
+   18,
+   35,
+   "Plays the wisecracking antihero Deadpool."
+  ],
+  [
+   "Margot Robbie",
+   "Margot Robbie",
+   1990,
+   39,
+   60000000,
+   17,
+   18,
+   "Starred as Barbie in the 2023 hit film."
+  ],
+  [
+   "Zendaya",
+   "Zendaya",
+   1996,
+   18,
+   25000000,
+   27,
+   22,
+   "Started on Disney Channel before Euphoria and Dune."
+  ],
+  [
+   "Will Smith",
+   "Will Smith",
+   1968,
+   50,
+   350000000,
+   21,
+   41,
+   "Started as a rapper and starred in The Fresh Prince of Bel-Air."
+  ],
+  [
+   "Viola Davis",
+   "Viola Davis",
+   1965,
+   54,
+   25000000,
+   10,
+   38,
+   "Has won an Emmy, an Oscar, a Tony and a Grammy."
+  ]
+ ]
+}

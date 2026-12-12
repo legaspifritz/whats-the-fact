@@ -1,0 +1,2096 @@
+{
+ "Cheetah": {
+  "img": "img/cheetah.jpg",
+  "artist": "AfricanConservation",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+ },
+ "African bush elephant": {
+  "img": "img/african-bush-elephant.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "Giraffe": {
+  "img": "img/giraffe.jpg",
+  "artist": "Muhammad Mahdi Karim Facebook\n\n\n\n\n\nThe making of this document was sup",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg"
+ },
+ "Lion": {
+  "img": "img/lion.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "Tiger": {
+  "img": "img/tiger.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+ },
+ "Polar bear": {
+  "img": "img/polar-bear.jpg",
+  "artist": "Alan Wilson",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Alaska_(cropped).jpg"
+ },
+ "Wolf": {
+  "img": "img/wolf.jpg",
+  "artist": "User:Mas3cf",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+ },
+ "Red kangaroo": {
+  "img": "img/red-kangaroo.jpg",
+  "artist": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Canon 70-200mm f/2",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_kangaroo_-_melbourne_zoo.jpg"
+ },
+ "Plains zebra": {
+  "img": "img/plains-zebra.jpg",
+  "artist": "Yathin S Krishnappa",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha,_2014.jpg"
+ },
+ "Hippopotamus": {
+  "img": "img/hippopotamus.jpg",
+  "artist": "Muhammad Mahdi Karim",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg"
+ },
+ "White rhinoceros": {
+  "img": "img/white-rhinoceros.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg"
+ },
+ "Western gorilla": {
+  "img": "img/western-gorilla.jpg",
+  "artist": "Brocken Inaglory",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_gorilla_in_SF_zoo.jpg"
+ },
+ "Chimpanzee": {
+  "img": "img/chimpanzee.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ "Blue whale": {
+  "img": "img/blue-whale.jpg",
+  "artist": "NOAA Photo Library",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+ },
+ "Orca": {
+  "img": "img/orca.jpg",
+  "artist": "Robert Pittman",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+ },
+ "Common bottlenose dolphin": {
+  "img": "img/common-bottlenose-dolphin.jpg",
+  "artist": "NASA",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg"
+ },
+ "Great white shark": {
+  "img": "img/great-white-shark.jpg",
+  "artist": "Pterantula (Terry Goss) at en.wikipedia",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
+ },
+ "Saltwater crocodile": {
+  "img": "img/saltwater-crocodile.jpg",
+  "artist": "Obtained from Molly Ebersold of the St. Augustine Alligator Farm",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:SaltwaterCrocodile(%27Maximo%27).jpg"
+ },
+ "Komodo dragon": {
+  "img": "img/komodo-dragon.jpg",
+  "artist": "James Jolokia (james1203)",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"
+ },
+ "Green sea turtle": {
+  "img": "img/green-sea-turtle.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+ },
+ "King cobra": {
+  "img": "img/king-cobra.jpg",
+  "artist": "Michael Allen Smith from Seattle, USA",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg"
+ },
+ "Black mamba": {
+  "img": "img/black-mamba.jpg",
+  "artist": "TimVickers",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Dendroaspis_polylepis_(14).jpg"
+ },
+ "Common ostrich": {
+  "img": "img/common-ostrich.jpg",
+  "artist": "Yathin S Krishnappa",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg"
+ },
+ "Peregrine falcon": {
+  "img": "img/peregrine-falcon.jpg",
+  "artist": "Mykola Swarnyk",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+ },
+ "Bald eagle": {
+  "img": "img/bald-eagle.jpg",
+  "artist": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+ },
+ "Emperor penguin": {
+  "img": "img/emperor-penguin.jpg",
+  "artist": "Ian Duffy from UK",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+ },
+ "Snowy owl": {
+  "img": "img/snowy-owl.jpg",
+  "artist": "Chuck Homler d/b/a Focus On Wildlife",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg"
+ },
+ "Red fox": {
+  "img": "img/red-fox.jpg",
+  "artist": "ClaudiaTen",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg"
+ },
+ "Brown bear": {
+  "img": "img/brown-bear.jpg",
+  "artist": "Yathin S Krishnappa",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg"
+ },
+ "Giant panda": {
+  "img": "img/giant-panda.jpg",
+  "artist": "J. Patrick Fischer",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
+ },
+ "Moose": {
+  "img": "img/moose.jpg",
+  "artist": "Paxson Woelber",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg"
+ },
+ "Jaguar": {
+  "img": "img/jaguar.jpg",
+  "artist": "USFWS",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+ },
+ "Snow leopard": {
+  "img": "img/snow-leopard.jpg",
+  "artist": "Irbis1983",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+ },
+ "Spotted hyena": {
+  "img": "img/spotted-hyena.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta).jpg"
+ },
+ "African wild dog": {
+  "img": "img/african-wild-dog.jpg",
+  "artist": "AfricanConservation",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_at_Working_with_Wildlife.jpg"
+ },
+ "Dromedary": {
+  "img": "img/dromedary.jpg",
+  "artist": "Florian Prischl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg"
+ },
+ "Horse": {
+  "img": "img/horse.jpg",
+  "artist": "Nokota_Horses.jpg: Fran\u00e7ois Marchal\nderivative work: Dana boomer (talk",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg"
+ },
+ "Pronghorn": {
+  "img": "img/pronghorn.jpg",
+  "artist": "www.naturespicsonline.com",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antilocapra_americana.jpg"
+ },
+ "Capybara": {
+  "img": "img/capybara.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg"
+ },
+ "Brown-throated sloth": {
+  "img": "img/brown-throated-sloth.jpg",
+  "artist": "Daniella Maraschiello",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg"
+ },
+ "Ruby-throated hummingbird": {
+  "img": "img/ruby-throated-hummingbird.jpg",
+  "artist": "jeffreyw",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Archilochus_colubris_-flying_-male-8.jpg"
+ },
+ "Green anaconda": {
+  "img": "img/green-anaconda.jpg",
+  "artist": "MKAMPIS",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg"
+ },
+ "Walrus": {
+  "img": "img/walrus.jpg",
+  "artist": "Nixette",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+ },
+ "Sailfish": {
+  "img": "img/sailfish.jpg",
+  "artist": "Kawahara Keiga",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.194_-_Istiophorus_platypterus_(Shaw_and_Nodder)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_new_version.jpeg"
+ },
+ "Bugatti Chiron": {
+  "img": "img/bugatti-chiron.jpg",
+  "artist": "Calreyn88",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg"
+ },
+ "Bugatti Veyron": {
+  "img": "img/bugatti-veyron.jpg",
+  "artist": "M 93",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg"
+ },
+ "Rimac Nevera": {
+  "img": "img/rimac-nevera.jpg",
+  "artist": "MrWalkr",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rimac_Nevera.jpg"
+ },
+ "McLaren F1": {
+  "img": "img/mclaren-f1.jpg",
+  "artist": "Chelsea Jay",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg"
+ },
+ "LaFerrari": {
+  "img": "img/laferrari.jpg",
+  "artist": "Axion23",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LaFerrari_in_Beverly_Hills_(14563979888).jpg"
+ },
+ "Porsche 918 Spyder": {
+  "img": "img/porsche-918-spyder.jpg",
+  "artist": "MrWalkr",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2015_Porsche_918_Spyder_Platinum_Silver_Metallic_SCD_24.jpg"
+ },
+ "Lamborghini Aventador": {
+  "img": "img/lamborghini-aventador.jpg",
+  "artist": "Calreyn88",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_(44554).jpg"
+ },
+ "Tesla Model S": {
+  "img": "img/tesla-model-s.jpg",
+  "artist": "Peteratkins",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg"
+ },
+ "Ford GT": {
+  "img": "img/ford-gt.jpg",
+  "artist": "Ji\u0159\u00ed Sedl\u00e1\u010dek",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_(cropped).jpg"
+ },
+ "Nissan GT-R": {
+  "img": "img/nissan-gt-r.jpg",
+  "artist": "OSX",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+ },
+ "Chevrolet Corvette (C8)": {
+  "img": "img/chevrolet-corvette-c8.jpg",
+  "artist": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg"
+ },
+ "Toyota Supra": {
+  "img": "img/toyota-supra.jpg",
+  "artist": "Gold Pony",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_(United_States).png"
+ },
+ "Mazda MX-5": {
+  "img": "img/mazda-mx-5.jpg",
+  "artist": "\u6839\u5ddd\u5927\u6a4b (Negawa Ohashi)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg"
+ },
+ "Volkswagen Golf GTI": {
+  "img": "img/volkswagen-golf-gti.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+ },
+ "Fiat 500 (2007)": {
+  "img": "img/fiat-500-2007.jpg",
+  "artist": "Ad Meskens",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fiat_500_(2007)_02.JPG"
+ },
+ "Koenigsegg Agera": {
+  "img": "img/koenigsegg-agera.jpg",
+  "artist": "MrWalkr",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Agera_RST_Koenigsegg.jpg"
+ },
+ "Land Rover Defender": {
+  "img": "img/land-rover-defender.jpg",
+  "artist": "OSX",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg"
+ },
+ "Concorde": {
+  "img": "img/concorde.jpg",
+  "artist": "Eduard Marmet",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+ },
+ "Boeing 747": {
+  "img": "img/boeing-747.jpg",
+  "artist": "Iberia Airlines",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:B-747_Iberia.jpg"
+ },
+ "Airbus A380": {
+  "img": "img/airbus-a380.jpg",
+  "artist": "Maarten Visser from Capelle aan den IJssel, Nederland",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg"
+ },
+ "Boeing 787 Dreamliner": {
+  "img": "img/boeing-787-dreamliner.jpg",
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_Boeing_787-9_JA867J_after_departing_Runway_33L_Boston_Feb_2025_3.jpg"
+ },
+ "Lockheed SR-71 Blackbird": {
+  "img": "img/lockheed-sr-71-blackbird.jpg",
+  "artist": "USAF / Judson Brohmer",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71_Blackbird.jpg"
+ },
+ "Lockheed Martin F-22 Raptor": {
+  "img": "img/lockheed-martin-f-22-raptor.jpg",
+  "artist": "F-22_Raptor.JPG: Master Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped).jpg"
+ },
+ "Lockheed Martin F-35 Lightning II": {
+  "img": "img/lockheed-martin-f-35-lightning-ii.jpg",
+  "artist": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg"
+ },
+ "General Dynamics F-16 Fighting Falcon": {
+  "img": "img/general-dynamics-f-16-fighting-falcon.jpg",
+  "artist": "Master Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg"
+ },
+ "Eurofighter Typhoon": {
+  "img": "img/eurofighter-typhoon.jpg",
+  "artist": "Chris Lofting",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg"
+ },
+ "Mikoyan-Gurevich MiG-25": {
+  "img": "img/mikoyan-gurevich-mig-25.jpg",
+  "artist": "Leonid Faerberg (transport-photo.com)",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_MiG-25.jpg"
+ },
+ "North American X-15": {
+  "img": "img/north-american-x-15.jpg",
+  "artist": "U.S. Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:X-15_flying.jpg"
+ },
+ "Antonov An-225 Mriya": {
+  "img": "img/antonov-an-225-mriya.jpg",
+  "artist": "Myroslav Kaplun",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antonov_Design_Bureau_Antonov_An-225_Mriya_at_Leipzig_Halle_(EDDP-LEJ).jpg"
+ },
+ "Northrop B-2 Spirit": {
+  "img": "img/northrop-b-2-spirit.jpg",
+  "artist": "Royal Air Force",
+  "license": "OGL v1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg"
+ },
+ "Lockheed C-130 Hercules": {
+  "img": "img/lockheed-c-130-hercules.jpg",
+  "artist": "U.S. Air Force photo by Tech. Sgt. Howard Blair",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg"
+ },
+ "Supermarine Spitfire": {
+  "img": "img/supermarine-spitfire.jpg",
+  "artist": "Airwolfhound",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spitfire_-_Season_Premiere_Airshow_2018_(cropped).jpg"
+ },
+ "Wright Flyer": {
+  "img": "img/wright-flyer.jpg",
+  "artist": "John T. Daniels",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+ },
+ "Cessna 172": {
+  "img": "img/cessna-172.jpg",
+  "artist": "Peter Bakema",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Cessna_172S_Skyhawk_SP,_Private_JP6817606.jpg"
+ },
+ "Gulfstream G650": {
+  "img": "img/gulfstream-g650.jpg",
+  "artist": "Rob Hodgkins",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:G-ULFS_Gulfstream_G650_CVT_05-05-16_(27046023031)_(cropped).jpg"
+ },
+ "Hydrogen": {
+  "img": "img/hydrogen.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Hydrogen_discharge_tube.jpg"
+ },
+ "Helium": {
+  "img": "img/helium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Helium_discharge_tube.jpg"
+ },
+ "Lithium": {
+  "img": "img/lithium.jpg",
+  "artist": "AdvancedTinkering",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon,_dark_background.png"
+ },
+ "Carbon": {
+  "img": "img/carbon.jpg",
+  "artist": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Graphite-and-diamond-with-scale.jpg"
+ },
+ "Nitrogen": {
+  "img": "img/nitrogen.jpg",
+  "artist": "Robin M\u00fcller",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fluessiger_Stickstoff.jpg"
+ },
+ "Oxygen": {
+  "img": "img/oxygen.jpg",
+  "artist": "Staff Sgt. Nika Glover, U.S. Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_beaker_(cropped_and_retouched).jpg"
+ },
+ "Neon": {
+  "img": "img/neon.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Neon_discharge_tube.jpg"
+ },
+ "Sodium": {
+  "img": "img/sodium.jpg",
+  "artist": "The original uploader was Dnn87 at English Wikipedia.",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Na_(Sodium).jpg"
+ },
+ "Magnesium": {
+  "img": "img/magnesium.jpg",
+  "artist": "Mark Fergus, CSIRO",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2893_Crystalised_magnesium.jpg"
+ },
+ "Aluminium": {
+  "img": "img/aluminium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aluminium-4.jpg"
+ },
+ "Silicon": {
+  "img": "img/silicon.jpg",
+  "artist": "Rasiel Suarez on behalf of Luciteria LLC",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_piece_of_zone_refined_silicon.JPG"
+ },
+ "Sulfur": {
+  "img": "img/sulfur.jpg",
+  "artist": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine,_San_Pablo_de_Napa,_Daniel_Campos_Province,_Potos%C3%AD,_Bolivia.jpg"
+ },
+ "Chlorine": {
+  "img": "img/chlorine.jpg",
+  "artist": "W. Oelen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chlorine_in_bottle.jpg"
+ },
+ "Potassium": {
+  "img": "img/potassium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Potassium-2.jpg"
+ },
+ "Calcium": {
+  "img": "img/calcium.jpg",
+  "artist": "Original upload by \u8303\u7693\u7a0b",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Calcium_crystals_in_ampoule_cropped.jpg"
+ },
+ "Titanium": {
+  "img": "img/titanium.jpg",
+  "artist": "Alchemist-hp (pse-mendelejew.de)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG"
+ },
+ "Iron": {
+  "img": "img/iron.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Iron_electrolytic_and_1cm3_cube.jpg"
+ },
+ "Copper": {
+  "img": "img/copper.jpg",
+  "artist": "Native_Copper_Macro_Digon3.jpg: \u201cJonathan Zander (Digon3)\"\nderivative ",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg"
+ },
+ "Silver": {
+  "img": "img/silver.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg"
+ },
+ "Tin": {
+  "img": "img/tin.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Sn-Alpha-Beta.jpg"
+ },
+ "Iodine": {
+  "img": "img/iodine.jpg",
+  "artist": "LHcheM",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sample_of_iodine.jpg"
+ },
+ "Tungsten": {
+  "img": "img/tungsten.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Wolfram_evaporated_crystals_and_1cm3_cube.jpg"
+ },
+ "Osmium": {
+  "img": "img/osmium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Osmium_crystals.jpg"
+ },
+ "Platinum": {
+  "img": "img/platinum.jpg",
+  "artist": "Periodictableru",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg"
+ },
+ "Gold": {
+  "img": "img/gold.jpg",
+  "artist": "Alchemist-hp (talk) www.pse-mendelejew.de",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg"
+ },
+ "Mercury (element)": {
+  "img": "img/mercury-element.jpg",
+  "artist": "Bionerd",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg"
+ },
+ "Lead": {
+  "img": "img/lead.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Lead_electrolytic_and_1cm3_cube.jpg"
+ },
+ "Uranium": {
+  "img": "img/uranium.jpg",
+  "artist": "Unspecified",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:HEUraniumC.jpg"
+ },
+ "Sun": {
+  "img": "img/sun.jpg",
+  "artist": "Mat\u00fa\u0161 Motlo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+ },
+ "Mercury (planet)": {
+  "img": "img/mercury-planet.jpg",
+  "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
+ },
+ "Venus": {
+  "img": "img/venus.jpg",
+  "artist": "NASA/JPL-Caltech",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg"
+ },
+ "Earth": {
+  "img": "img/earth.jpg",
+  "artist": "EUMETSAT",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg"
+ },
+ "Moon": {
+  "img": "img/moon.jpg",
+  "artist": "Gregory H. Revera",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
+ },
+ "Mars": {
+  "img": "img/mars.jpg",
+  "artist": "Kevin Gill from Los Angeles, CA, United States",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
+ },
+ "Jupiter": {
+  "img": "img/jupiter.jpg",
+  "artist": "NASA/STSCI (S.T.A.R.S)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+ },
+ "Saturn": {
+  "img": "img/saturn.jpg",
+  "artist": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+ },
+ "Uranus": {
+  "img": "img/uranus.jpg",
+  "artist": "Ardenau4",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+ },
+ "Neptune": {
+  "img": "img/neptune.jpg",
+  "artist": "NASA / Voyager 2 / PDS / OPUS / Ardenau4",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png"
+ },
+ "Pluto": {
+  "img": "img/pluto.jpg",
+  "artist": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Res",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png"
+ },
+ "Ceres (dwarf planet)": {
+  "img": "img/ceres-dwarf-planet.jpg",
+  "artist": "Justin Cowart",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ceres_-_RC3_-_Haulani_Crater_(22381131691)_(cropped).jpg"
+ },
+ "Titan (moon)": {
+  "img": "img/titan-moon.jpg",
+  "artist": "NASA/JPL-Caltech/SSI/Kevin M. Gill",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg"
+ },
+ "Ganymede (moon)": {
+  "img": "img/ganymede-moon.jpg",
+  "artist": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.png"
+ },
+ "Io (moon)": {
+  "img": "img/io-moon.jpg",
+  "artist": "NASA",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_natural_color.png"
+ },
+ "Halley's Comet": {
+  "img": "img/halley-s-comet.jpg",
+  "artist": "NASA/W. Liller",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg"
+ },
+ "Sirius": {
+  "img": "img/sirius.jpg",
+  "artist": "NASA, ESA, H. Bond (STScI), and M. Barstow (University of Leicester)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sirius_A_and_B_Hubble_photo.jpg"
+ },
+ "Betelgeuse": {
+  "img": "img/betelgeuse.jpg",
+  "artist": "ALMA (ESO/NAOJ/NRAO)/E. O\u2019Gorman/P. Kervella",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg"
+ },
+ "Proxima Centauri": {
+  "img": "img/proxima-centauri.jpg",
+  "artist": "ESA/Hubble & NASA",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour.jpg"
+ },
+ "Polaris": {
+  "img": "img/polaris.jpg",
+  "artist": "NASA/HST",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Polaris_alpha_ursae_minoris.jpg"
+ },
+ "Vega": {
+  "img": "img/vega.jpg",
+  "artist": "Courtesy NASA/JPL-Caltech/University of Arizona",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Vega_Spitzer.jpg"
+ },
+ "Orion Nebula": {
+  "img": "img/orion-nebula.jpg",
+  "artist": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg"
+ },
+ "Milky Way": {
+  "img": "img/milky-way.jpg",
+  "artist": "ESO/Y. Beletsky",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg"
+ },
+ "Andromeda Galaxy": {
+  "img": "img/andromeda-galaxy.jpg",
+  "artist": "Lviatour",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:M31-Andromede-16-09-2023-Hamois.jpg"
+ },
+ "Formula One car": {
+  "img": "img/formula-one-car.jpg",
+  "artist": "EJ Mina",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferrari_F1-75_in_Melbourne.jpg"
+ },
+ "Tom Hanks": {
+  "img": "img/tom-hanks.jpg",
+  "artist": "Raph_PH",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg"
+ },
+ "Meryl Streep": {
+  "img": "img/meryl-streep.jpg",
+  "artist": "Ministry of culture, sports and Tourism- Lee Jeong-woo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg"
+ },
+ "Leonardo DiCaprio": {
+  "img": "img/leonardo-dicaprio.jpg",
+  "artist": "Raph_PH",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg"
+ },
+ "Denzel Washington": {
+  "img": "img/denzel-washington.jpg",
+  "artist": "Gabriel Hutchinson",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg"
+ },
+ "Julia Roberts": {
+  "img": "img/julia-roberts.jpg",
+  "artist": "Colleen Sturtevant",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg"
+ },
+ "Brad Pitt": {
+  "img": "img/brad-pitt.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg"
+ },
+ "Angelina Jolie": {
+  "img": "img/angelina-jolie.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_(cropped).jpg"
+ },
+ "Tom Cruise": {
+  "img": "img/tom-cruise.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg"
+ },
+ "Nicole Kidman": {
+  "img": "img/nicole-kidman.jpg",
+  "artist": "Martin Kraft",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg"
+ },
+ "Scarlett Johansson": {
+  "img": "img/scarlett-johansson.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg"
+ },
+ "Keanu Reeves": {
+  "img": "img/keanu-reeves.jpg",
+  "artist": "Gabriel Hutchinson",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg"
+ },
+ "Jennifer Lopez": {
+  "img": "img/jennifer-lopez.jpg",
+  "artist": "Everwest",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_(cropped_3).jpg"
+ },
+ "Morgan Freeman": {
+  "img": "img/morgan-freeman.jpg",
+  "artist": "U.S. Secretary of Defense",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg"
+ },
+ "Samuel L. Jackson": {
+  "img": "img/samuel-l-jackson.jpg",
+  "artist": "Philip Romano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg"
+ },
+ "Dwayne Johnson": {
+  "img": "img/dwayne-johnson.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg"
+ },
+ "Sandra Bullock": {
+  "img": "img/sandra-bullock.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg"
+ },
+ "Robert De Niro": {
+  "img": "img/robert-de-niro.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_(3x4_cropped).jpg"
+ },
+ "Harrison Ford": {
+  "img": "img/harrison-ford.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg"
+ },
+ "Halle Berry": {
+  "img": "img/halle-berry.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Halle_Berry-1910.jpg"
+ },
+ "Jackie Chan": {
+  "img": "img/jackie-chan.jpg",
+  "artist": "Segolene Liger",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg"
+ },
+ "Kate Winslet": {
+  "img": "img/kate-winslet.jpg",
+  "artist": "Colleen Sturtevant",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KateWinslet_(cropped).jpg"
+ },
+ "Jennifer Aniston": {
+  "img": "img/jennifer-aniston.jpg",
+  "artist": "Angela George",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JenniferAnistonHWoFFeb2012.jpg"
+ },
+ "George Clooney": {
+  "img": "img/george-clooney.jpg",
+  "artist": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Clooney_Jay_Kelly-19_(cropped).jpg"
+ },
+ "Arnold Schwarzenegger": {
+  "img": "img/arnold-schwarzenegger.jpg",
+  "artist": "Bernhard Holub",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg"
+ },
+ "Michelle Yeoh": {
+  "img": "img/michelle-yeoh.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh-2268.jpg"
+ },
+ "Ryan Reynolds": {
+  "img": "img/ryan-reynolds.jpg",
+  "artist": "Dick Thomas Johnson from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg"
+ },
+ "Margot Robbie": {
+  "img": "img/margot-robbie.jpg",
+  "artist": "Ondine Goat",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg"
+ },
+ "Zendaya": {
+  "img": "img/zendaya.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg"
+ },
+ "Will Smith": {
+  "img": "img/will-smith.jpg",
+  "artist": "TechCrunch",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg"
+ },
+ "Viola Davis": {
+  "img": "img/viola-davis.jpg",
+  "artist": "Maryland GovPics",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Viola_Davis_2026_(cropped).jpg"
+ },
+ "Naruto Uzumaki": {
+  "img": "img/naruto-naruto-uzumaki.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Naruto_Part_II.png"
+ },
+ "Sasuke Uchiha": {
+  "img": "img/naruto-sasuke-uchiha.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Sasuke_Part_2.png"
+ },
+ "Sakura Haruno": {
+  "img": "img/naruto-sakura-haruno.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Sakurap2.png"
+ },
+ "Kakashi Hatake": {
+  "img": "img/naruto-kakashi-hatake.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kakashi_Hatake.png"
+ },
+ "Itachi Uchiha": {
+  "img": "img/naruto-itachi-uchiha.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Itachi.png"
+ },
+ "Gaara": {
+  "img": "img/naruto-gaara.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Gaara_Part_II.png"
+ },
+ "Rock Lee": {
+  "img": "img/naruto-rock-lee.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Lee_timeskip.png"
+ },
+ "Neji Hy\u016bga": {
+  "img": "img/naruto-neji-hyuga.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Neji_Part_II.png"
+ },
+ "Hinata Hy\u016bga": {
+  "img": "img/naruto-hinata-hyuga.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Hinata_Part_II.png"
+ },
+ "Shikamaru Nara": {
+  "img": "img/naruto-shikamaru-nara.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Shikamaru_Nara.png"
+ },
+ "Might Guy": {
+  "img": "img/naruto-might-guy.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Might_Guy.png"
+ },
+ "Jiraiya": {
+  "img": "img/naruto-jiraiya.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Profile_Jiraiya.PNG"
+ },
+ "Tsunade": {
+  "img": "img/naruto-tsunade.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Tsunade_infobox2.png"
+ },
+ "Orochimaru": {
+  "img": "img/naruto-orochimaru.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Orochimaru_Infobox.png"
+ },
+ "Kisame Hoshigaki": {
+  "img": "img/naruto-kisame-hoshigaki.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kisame.png"
+ },
+ "Deidara": {
+  "img": "img/naruto-deidara.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Deidara.png"
+ },
+ "Sasori": {
+  "img": "img/naruto-sasori.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Sasori.png"
+ },
+ "Zabuza Momochi": {
+  "img": "img/naruto-zabuza-momochi.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Zabuza_Momochi.png"
+ },
+ "Kiba Inuzuka": {
+  "img": "img/naruto-kiba-inuzuka.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kiba_Part_2.png"
+ },
+ "Shino Aburame": {
+  "img": "img/naruto-shino-aburame.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Shino_Aburame_P2.png"
+ },
+ "Tenten": {
+  "img": "img/naruto-tenten.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Tenten_Part_II.png"
+ },
+ "Temari": {
+  "img": "img/naruto-temari.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Temari_newshot.png"
+ },
+ "Kankur\u014d": {
+  "img": "img/naruto-kankuro.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kankuro_Part_II.png"
+ },
+ "Kabuto Yakushi": {
+  "img": "img/naruto-kabuto-yakushi.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kabuto_Part_II.png"
+ },
+ "Yamato": {
+  "img": "img/naruto-yamato.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Yamato_newshot.png"
+ },
+ "Asuma Sarutobi": {
+  "img": "img/naruto-asuma-sarutobi.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Asuma.png"
+ },
+ "Ch\u014dji Akimichi": {
+  "img": "img/naruto-choji-akimichi.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Ch%C5%8Dji_Part_II.png"
+ },
+ "Ino Yamanaka": {
+  "img": "img/naruto-ino-yamanaka.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Ino2.png"
+ },
+ "Kurenai Y\u016bhi": {
+  "img": "img/naruto-kurenai-yuhi.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kurenai_Part_I.png"
+ },
+ "Iruka Umino": {
+  "img": "img/naruto-iruka-umino.jpg",
+  "artist": "Narutopedia",
+  "license": "\u00a9 Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Iruka.png"
+ },
+ "Leopard": {
+  "img": "img/leopard.jpg",
+  "artist": "Sumeet Moghe",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+ },
+ "Cougar": {
+  "img": "img/cougar.jpg",
+  "artist": "National Park Service",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg"
+ },
+ "American bison": {
+  "img": "img/american-bison.jpg",
+  "artist": "Jack Dykinga",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg"
+ },
+ "Reindeer": {
+  "img": "img/reindeer.jpg",
+  "artist": "Are G Nilsen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg"
+ },
+ "Emu": {
+  "img": "img/emu.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+ },
+ "Cat": {
+  "img": "img/cat.jpg",
+  "artist": "Karin Langner-Bahmann, upload von Martin Bahmann",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+ },
+ "Golden eagle": {
+  "img": "img/golden-eagle.jpg",
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg"
+ },
+ "Shortfin mako shark": {
+  "img": "img/shortfin-mako-shark.jpg",
+  "artist": "F\u00e1bio Olmos",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shortfin_mako_(Isurus_oxyrinchus).jpg"
+ },
+ "Sperm whale": {
+  "img": "img/sperm-whale.jpg",
+  "artist": "Gabriel Barathieu",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg"
+ },
+ "Humpback whale": {
+  "img": "img/humpback-whale.jpg",
+  "artist": "Juan Cruzado Cort\u00e9s",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+ },
+ "Gal\u00e1pagos tortoise": {
+  "img": "img/gal-pagos-tortoise.jpg",
+  "artist": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Galapagos_giant_tortoise_Geochelone_elephantopus.jpg"
+ },
+ "Nile crocodile": {
+  "img": "img/nile-crocodile.jpg",
+  "artist": "Dewet",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg"
+ },
+ "American alligator": {
+  "img": "img/american-alligator.jpg",
+  "artist": "User:Postdlf",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:American_Alligator.jpg"
+ },
+ "Blue wildebeest": {
+  "img": "img/blue-wildebeest.jpg",
+  "artist": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Wildebeest,_Ngorongoro.jpg"
+ },
+ "Thomson's gazelle": {
+  "img": "img/thomson-s-gazelle.jpg",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gacela_de_Thomson_(Eudorcas_thomsonii),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_11.jpg"
+ },
+ "Common warthog": {
+  "img": "img/common-warthog.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Southern_warthog_(Phacochoerus_africanus_sundevallii)_male.jpg"
+ },
+ "Asian elephant": {
+  "img": "img/asian-elephant.jpg",
+  "artist": "Yathin S Krishnappa",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg"
+ },
+ "Bactrian camel": {
+  "img": "img/bactrian-camel.jpg",
+  "artist": "Christian Ursilva from Copenhagen, Denmark",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camelus_bactrianus_(55026866188).jpg"
+ },
+ "Llama": {
+  "img": "img/llama.jpg",
+  "artist": "Andrija12345678",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Llamas,_Vernagt-Stausee,_Italy.jpg"
+ },
+ "American black bear": {
+  "img": "img/american-black-bear.jpg",
+  "artist": "Diginatur",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:01_Schwarzb%C3%A4r.jpg"
+ },
+ "Giant anteater": {
+  "img": "img/giant-anteater.jpg",
+  "artist": "Malene Thyssen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg"
+ },
+ "Wild boar": {
+  "img": "img/wild-boar.jpg",
+  "artist": "Valentin Panzirsch",
+  "license": "CC BY-SA 3.0 at",
+  "page": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg"
+ },
+ "Cattle": {
+  "img": "img/cattle.jpg",
+  "artist": "Kim Hansen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg"
+ },
+ "United States": {
+  "img": "img/flag-united-states.jpg",
+  "artist": "Vector file created by Dbenbenn, Zscout370, Jacobolus, Indolences, and",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg"
+ },
+ "Canada": {
+  "img": "img/flag-canada.jpg",
+  "artist": "Original: George F. G. Stanley\n\nModified by: The original uploader was",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+ },
+ "Mexico": {
+  "img": "img/flag-mexico.jpg",
+  "artist": "Omar Alejandro Covarrubias Neri, 9 April 2006. Based on the 1968 arms ",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+ },
+ "Brazil": {
+  "img": "img/flag-brazil.jpg",
+  "artist": "Raimundo Teixeira Mendes",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+ },
+ "Argentina": {
+  "img": "img/flag-argentina.jpg",
+  "artist": "Manuel Belgrano",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+ },
+ "United Kingdom": {
+  "img": "img/flag-united-kingdom.jpg",
+  "artist": "Original: Acts of Union 1800\u2002Vector:  Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg"
+ },
+ "France": {
+  "img": "img/flag-france.jpg",
+  "artist": "Original: Unknown\u2002Vector:  SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg"
+ },
+ "Germany": {
+  "img": "img/flag-germany.jpg",
+  "artist": "User:SKopp, User:Madden, and other users",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg"
+ },
+ "Italy": {
+  "img": "img/flag-italy.jpg",
+  "artist": "See below.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg"
+ },
+ "Spain": {
+  "img": "img/flag-spain.jpg",
+  "artist": "Antonio Vald\u00e9s y Fern\u00e1ndez Baz\u00e1n",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Kingdom_of_Spain.svg"
+ },
+ "Russia": {
+  "img": "img/flag-russia.jpg",
+  "artist": "Peter the Great",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg"
+ },
+ "Switzerland": {
+  "img": "img/flag-switzerland.jpg",
+  "artist": "Unknown  Vector graphics: Flag_of_Switzerland.svg: User:Marc Mongenet\n",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland_(Pantone).svg"
+ },
+ "Norway": {
+  "img": "img/flag-norway.jpg",
+  "artist": "Original: Fredrik Meltzer\u2002Vector:  Gutten p\u00e5 Hemsen",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+ },
+ "Greece": {
+  "img": "img/flag-greece.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+ },
+ "Iceland": {
+  "img": "img/flag-iceland.jpg",
+  "artist": "Original: Matth\u00edas \u00de\u00f3r\u00f0arson\u2002Vector:  \u00c1rni Dagur and Magasjukur2",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+ },
+ "Turkey": {
+  "img": "img/flag-turkey.jpg",
+  "artist": "David Benbennick (original author)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg"
+ },
+ "China": {
+  "img": "img/flag-china.jpg",
+  "artist": "Zeng Liansong",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg"
+ },
+ "Japan": {
+  "img": "img/flag-japan.jpg",
+  "artist": "Various",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+ },
+ "India": {
+  "img": "img/flag-india.jpg",
+  "artist": "Government of India",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg"
+ },
+ "South Korea": {
+  "img": "img/flag-south-korea.jpg",
+  "artist": "Original: Government of the Republic of Korea\u2002Vector:  Great Brightsta",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+ },
+ "Indonesia": {
+  "img": "img/flag-indonesia.jpg",
+  "artist": "Jayakatwang",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg"
+ },
+ "Philippines": {
+  "img": "img/flag-philippines.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg"
+ },
+ "Singapore": {
+  "img": "img/flag-singapore.jpg",
+  "artist": "Original: Government of Singapore\u2002Vector:  Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg"
+ },
+ "Saudi Arabia": {
+  "img": "img/flag-saudi-arabia.jpg",
+  "artist": "The Shura Council",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg"
+ },
+ "Egypt": {
+  "img": "img/flag-egypt.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg"
+ },
+ "Nigeria": {
+  "img": "img/flag-nigeria.jpg",
+  "artist": "Jon Harald S\u00f8by.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg"
+ },
+ "South Africa": {
+  "img": "img/flag-south-africa.jpg",
+  "artist": "Flag design by Frederick Brownell, image by Wikimedia Commons users",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+ },
+ "Kenya": {
+  "img": "img/flag-kenya.jpg",
+  "artist": "User:Pumbaa80",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+ },
+ "Australia": {
+  "img": "img/flag-australia.jpg",
+  "artist": "Unknown  (Vector graphics image by Ian Fieggen) (only minor code chang",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+ },
+ "New Zealand": {
+  "img": "img/flag-new-zealand.jpg",
+  "artist": "Original: Albert Hastings Markham\u2002Vector:  Zscout370, Hugh Jass, s. Fi",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+ },
+ "Ferrari F40": {
+  "img": "img/ferrari-f40.jpg",
+  "artist": "Will ainsworth",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg"
+ },
+ "Porsche Carrera GT": {
+  "img": "img/porsche-carrera-gt.jpg",
+  "artist": "Brian Snelson from Hockley, Essex, England",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_-_Goodwood_Breakfast_Club_(July_2008).jpg"
+ },
+ "Lamborghini Countach": {
+  "img": "img/lamborghini-countach.jpg",
+  "artist": "Brian Snelson from Hockley, Essex, England",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg"
+ },
+ "Lamborghini Hurac\u00e1n": {
+  "img": "img/lamborghini-hurac-n.jpg",
+  "artist": "MrWalkr",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg"
+ },
+ "McLaren P1": {
+  "img": "img/mclaren-p1.jpg",
+  "artist": "Axion23 (original)\nTony Patt (cropped)",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:McLaren_P1.jpg"
+ },
+ "Ferrari Enzo": {
+  "img": "img/ferrari-enzo.jpg",
+  "artist": "Axion23",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg"
+ },
+ "Pagani Huayra": {
+  "img": "img/pagani-huayra.jpg",
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pagani,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0023).jpg"
+ },
+ "Aston Martin DB5": {
+  "img": "img/aston-martin-db5.jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg"
+ },
+ "Jaguar E-Type": {
+  "img": "img/jaguar-e-type.jpg",
+  "artist": "DeFacto",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg"
+ },
+ "Tesla Roadster (first generation)": {
+  "img": "img/tesla-roadster-first-generation.jpg",
+  "artist": "Tesla Motors Inc.",
+  "license": "Copyrighted free use",
+  "page": "https://commons.wikimedia.org/wiki/File:Roadster_San_Diego.jpg"
+ },
+ "Dodge Viper": {
+  "img": "img/dodge-viper.jpg",
+  "artist": "Patrick Corcoran",
+  "license": "CC BY 2.0 it",
+  "page": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg"
+ },
+ "Hennessey Venom GT": {
+  "img": "img/hennessey-venom-gt.jpg",
+  "artist": "Axion23",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hennessey_Venom_GT_(16040233465)_(cropped).jpg"
+ },
+ "Koenigsegg Regera": {
+  "img": "img/koenigsegg-regera.jpg",
+  "artist": "Aab254",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Regera_(light_gradient).png"
+ },
+ "Audi R8": {
+  "img": "img/audi-r8.jpg",
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Front.jpg"
+ },
+ "Boeing 737": {
+  "img": "img/boeing-737.jpg",
+  "artist": "File:South African Airlink Boeing 737-200 Smith.jpg: Montague Smith\nde",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:South_African_Airlink_Boeing_737-200_Advanced_Smith.jpg"
+ },
+ "Airbus A320 family": {
+  "img": "img/airbus-a320-family.jpg",
+  "artist": "Pedro Arag\u00e3o",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214,_Airbus_Industrie_JP7617615.jpg"
+ },
+ "Boeing 777": {
+  "img": "img/boeing-777.jpg",
+  "artist": "Aero Icarus from Z\u00fcrich, Switzerland",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Boeing_777-200;_B-HNL@HKG.jpg"
+ },
+ "Airbus A350": {
+  "img": "img/airbus-a350.jpg",
+  "artist": "Steve Lynes",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:EGLF_-_Airbus_A350-941_-_F-WZNW.jpg"
+ },
+ "Douglas DC-3": {
+  "img": "img/douglas-dc-3.jpg",
+  "artist": "Towpilot",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3,_SE-CFP.jpg"
+ },
+ "Boeing B-52 Stratofortress": {
+  "img": "img/boeing-b-52-stratofortress.jpg",
+  "artist": "Airman 1st Class Victor J. Caputo",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:B-52_Stratofortress_assigned_to_the_307th_Bomb_Wing_(cropped).jpg"
+ },
+ "Boeing B-17 Flying Fortress": {
+  "img": "img/boeing-b-17-flying-fortress.jpg",
+  "artist": "Airwolfhound",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:B17_-_Chino_Airshow_2014_(framed).jpg"
+ },
+ "North American P-51 Mustang": {
+  "img": "img/north-american-p-51-mustang.jpg",
+  "artist": "USAAF/361st FG Association (via Al Richards)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:P-51-361.jpg"
+ },
+ "Messerschmitt Bf 109": {
+  "img": "img/messerschmitt-bf-109.jpg",
+  "artist": "Hebenstreit",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-662-6659-37,_Flugzeug_Messerschmitt_Me_109.jpg"
+ },
+ "Mitsubishi A6M Zero": {
+  "img": "img/mitsubishi-a6m-zero.jpg",
+  "artist": "Kogo",
+  "license": "GFDL",
+  "page": "https://commons.wikimedia.org/wiki/File:A6M3_Zero_N712Z_1.jpg"
+ },
+ "McDonnell Douglas F-15 Eagle": {
+  "img": "img/mcdonnell-douglas-f-15-eagle.jpg",
+  "artist": "Airman 1st Class Matthew Seefeldt",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15,_2019.jpg"
+ },
+ "Grumman F-14 Tomcat": {
+  "img": "img/grumman-f-14-tomcat.jpg",
+  "artist": "U.S. Navy photo",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_051105-F-5480T-005_An_F-14D_Tomcat_conducts_a_mission_over_the_Persian_Gulf-region.jpg"
+ },
+ "McDonnell Douglas F/A-18 Hornet": {
+  "img": "img/mcdonnell-douglas-f-a-18-hornet.jpg",
+  "artist": "US Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:FA-18C_desert_refueling.jpg"
+ },
+ "Sukhoi Su-27": {
+  "img": "img/sukhoi-su-27.jpg",
+  "artist": "Dmitriy Pichugin",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-27SKM_at_MAKS-2005_airshow.jpg"
+ },
+ "Nickel": {
+  "img": "img/nickel.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Nickel_electrolytic_and_1cm3_cube.jpg"
+ },
+ "Zinc": {
+  "img": "img/zinc.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Zinc_fragment_sublimed_and_1cm3_cube.jpg"
+ },
+ "Xenon": {
+  "img": "img/xenon.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Xenon_discharge_tube.jpg"
+ },
+ "Plutonium": {
+  "img": "img/plutonium.jpg",
+  "artist": "Los Alamos National Laboratory",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:Plutonium_ring.jpg"
+ },
+ "Europa (moon)": {
+  "img": "img/europa-moon.jpg",
+  "artist": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Europa_-_Perijove_45_(cropped).png"
+ },
+ "Eris (dwarf planet)": {
+  "img": "img/eris-dwarf-planet.jpg",
+  "artist": "NASA/ESA/CSA JWST NIRCam; Ana Carolina de Souza Feliciano et al. & Mel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eris_and_moon_Dysnomia_JWST_NIRCam.jpg"
+ },
+ "67P/Churyumov\u2013Gerasimenko": {
+  "img": "img/67p-churyumov-gerasimenko.jpg",
+  "artist": "ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Comet_67P_True_color.jpg"
+ },
+ "Rigel": {
+  "img": "img/rigel.jpg",
+  "artist": "Orion_constellation_map.png: Torsten Bronger\nderivative work: Kxx (tal",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orion_constellation_map.svg"
+ },
+ "Antares": {
+  "img": "img/antares.jpg",
+  "artist": "Scorpius_constellation_map.png: Torsten Bronger\nderivative work: Kxx (",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Scorpius_constellation_map.svg"
+ },
+ "Alpha Centauri": {
+  "img": "img/alpha-centauri.jpg",
+  "artist": "Digitized Sky Survey 2. Acknowledgement: Davide De Martin/Mahdi Zamani",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_sky_around_Alpha_Centauri_and_Proxima_Centauri_(eso1629i).jpg"
+ },
+ "Crab Nebula": {
+  "img": "img/crab-nebula.jpg",
+  "artist": "NASA, ESA, J. Hester and A. Loll (Arizona State University)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg"
+ },
+ "TRAPPIST-1": {
+  "img": "img/trappist-1.jpg",
+  "artist": "Processing and color compositing by Nrco0e; original images by Sloan D",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TRAPPIST-1_SDSS_2009-09-28_square_crop.png"
+ },
+ "Ramesses II": {
+  "img": "img/ramesses-ii.jpg",
+  "artist": "Pbuergler",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ramses_II_British_Museum.jpg"
+ },
+ "Tutankhamun": {
+  "img": "img/tutankhamun.jpg",
+  "artist": "Roland Unger",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+ },
+ "Confucius": {
+  "img": "img/confucius.jpg",
+  "artist": "Anonymous Chinese painter of the Western Han period",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg"
+ },
+ "Socrates": {
+  "img": "img/socrates.jpg",
+  "artist": "Copy of Lysippos (?)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
+ },
+ "Aristotle": {
+  "img": "img/aristotle.jpg",
+  "artist": "After Lysippos",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
+ },
+ "Alexander the Great": {
+  "img": "img/alexander-the-great.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg"
+ },
+ "Qin Shi Huang": {
+  "img": "img/qin-shi-huang.jpg",
+  "artist": "Unknown (18??\u201318??)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg"
+ },
+ "Julius Caesar": {
+  "img": "img/julius-caesar.jpg",
+  "artist": "\u00c1ngel M. Felic\u00edsimo from M\u00e9rida, Espa\u00f1a",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg"
+ },
+ "Cleopatra": {
+  "img": "img/cleopatra.jpg",
+  "artist": "Louis le Grand",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg"
+ },
+ "Charlemagne": {
+  "img": "img/charlemagne.jpg",
+  "artist": "Charlemagne. Autorit\u00e9 \u00e9mettrice de monnaie\n\nind\u00e9termin\u00e9. Atelier mon\u00e9t",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg"
+ },
+ "Saladin": {
+  "img": "img/saladin.jpg",
+  "artist": "Classical Numismatic Group (CNG)",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Al-Nasir_I_Salah_al-Din_Yusuf_(Saladin)._AH_564-589_(1169-1193_CE)_%C3%86_Dirham_(30.1mm,_13.28_g,_6h)._Without_mint-name._Dated_AH_586_(AD_1190-91)._Sultan_sitting_facing,_cross-legged,_on_high-backed_throne_(obverse).jpg"
+ },
+ "Genghis Khan": {
+  "img": "img/genghis-khan.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg"
+ },
+ "Marco Polo": {
+  "img": "img/marco-polo.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png"
+ },
+ "Mansa Musa": {
+  "img": "img/mansa-musa.jpg",
+  "artist": "attributed to Abraham Cresques",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg"
+ },
+ "Joan of Arc": {
+  "img": "img/joan-of-arc.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Joan_of_Arc_miniature_graded.jpg"
+ },
+ "Leonardo da Vinci": {
+  "img": "img/leonardo-da-vinci.jpg",
+  "artist": "Attributed to Francesco Melzi",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png"
+ },
+ "Ferdinand Magellan": {
+  "img": "img/ferdinand-magellan.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg"
+ },
+ "Elizabeth I": {
+  "img": "img/elizabeth-i.jpg",
+  "artist": "Unidentified painter",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg"
+ },
+ "William Shakespeare": {
+  "img": "img/william-shakespeare.jpg",
+  "artist": "Attributed to John Taylor",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg"
+ },
+ "Galileo Galilei": {
+  "img": "img/galileo-galilei.jpg",
+  "artist": "Justus Sustermans",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff"
+ },
+ "Isaac Newton": {
+  "img": "img/isaac-newton.jpg",
+  "artist": "Godfrey Kneller",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg"
+ },
+ "George Washington": {
+  "img": "img/george-washington.jpg",
+  "artist": "Gilbert Stuart",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+ },
+ "Wolfgang Amadeus Mozart": {
+  "img": "img/wolfgang-amadeus-mozart.jpg",
+  "artist": "Johann Nepomuk della Croce",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
+ },
+ "Napoleon": {
+  "img": "img/napoleon.jpg",
+  "artist": "Jacques-Louis David",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+ },
+ "Abraham Lincoln": {
+  "img": "img/abraham-lincoln.jpg",
+  "artist": "Alexander Gardner",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+ },
+ "Charles Darwin": {
+  "img": "img/charles-darwin.jpg",
+  "artist": "Charles_Darwin_seated.jpg: Henry Maull (1829\u20131914) and John Fox (1832\u2013",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg"
+ },
+ "Jos\u00e9 Rizal": {
+  "img": "img/jos-rizal.jpg",
+  "artist": "unknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg"
+ },
+ "Marie Curie": {
+  "img": "img/marie-curie.jpg",
+  "artist": "Henri Manuel",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+ },
+ "Mahatma Gandhi": {
+  "img": "img/mahatma-gandhi.jpg",
+  "artist": "Elliott & Fry",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+ },
+ "Albert Einstein": {
+  "img": "img/albert-einstein.jpg",
+  "artist": "Oren Jack Turner",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+ },
+ "Nelson Mandela": {
+  "img": "img/nelson-mandela.jpg",
+  "artist": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+ },
+ "Martin Luther King Jr.": {
+  "img": "img/martin-luther-king-jr.jpg",
+  "artist": "Hugo van Gelderen / Anefo",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Martin_luther_king_2_cropped.jpg"
+ },
+ "HP: Harry Potter": {
+  "img": "img/hp-harry-potter.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Harry%20Potter%20DHF1.jpg"
+ },
+ "HP: Hermione Granger": {
+  "img": "img/hp-hermione-granger.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Hermione%20Granger.jpg"
+ },
+ "HP: Ronald Weasley": {
+  "img": "img/hp-ron-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Ronald%20Weasley%20DHF1.jpg"
+ },
+ "HP: Albus Dumbledore": {
+  "img": "img/hp-albus-dumbledore.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Albus%20Dumbledore%20-%20Richard%20Harris%20profile.jpg"
+ },
+ "HP: Severus Snape": {
+  "img": "img/hp-severus-snape.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Severus%20Snape.jpg"
+ },
+ "HP: Tom Riddle": {
+  "img": "img/hp-lord-voldemort.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Voldemort%20Headshot%20DHF1.png"
+ },
+ "HP: Rubeus Hagrid": {
+  "img": "img/hp-rubeus-hagrid.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Rubeus%20Hagrid.png"
+ },
+ "HP: Minerva McGonagall": {
+  "img": "img/hp-minerva-mcgonagall.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:ProfessorMcGonagall-HBP.jpg"
+ },
+ "HP: Sirius Black": {
+  "img": "img/hp-sirius-black.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:OOTP%20promo%20front%20closeup%20Sirius%20Black.jpg"
+ },
+ "HP: Remus Lupin": {
+  "img": "img/hp-remus-lupin.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Remus%20Lupin%20Deathly%20Hallows%20promo%20image.jpg"
+ },
+ "HP: Draco Malfoy": {
+  "img": "img/hp-draco-malfoy.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Draco%20Malfoy%20TDH.png"
+ },
+ "HP: Neville Longbottom": {
+  "img": "img/hp-neville-longbottom.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Neville%20Longbottom%20DHF2%20promo%202.jpg"
+ },
+ "HP: Luna Lovegood": {
+  "img": "img/hp-luna-lovegood.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Luna%20Lovegood.jpg"
+ },
+ "HP: Ginevra Weasley": {
+  "img": "img/hp-ginny-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Ginny%20Weasley%20hbp%20promo.jpg"
+ },
+ "HP: Fred Weasley": {
+  "img": "img/hp-fred-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Fred%20HS%20TDH%20promo.jpg"
+ },
+ "HP: George Weasley": {
+  "img": "img/hp-george-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:DH%20promo%20front%20closeup%20George%20Weasley.jpg"
+ },
+ "HP: Bellatrix Lestrange": {
+  "img": "img/hp-bellatrix-lestrange.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:BellatrixLestrange.png"
+ },
+ "HP: Lucius Malfoy": {
+  "img": "img/hp-lucius-malfoy.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Lucius%20Malfoy%20BoH.png"
+ },
+ "HP: Nymphadora Tonks": {
+  "img": "img/hp-tonks.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Nymphadora%20Tonks%20DH%20promo%20headshot%20.jpg"
+ },
+ "HP: Cedric Diggory": {
+  "img": "img/hp-cedric-diggory.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Cedric%20Diggory%20Profile.png"
+ },
+ "HP: Fleur Delacour": {
+  "img": "img/hp-fleur-delacour.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Fleur%20Delacour.jpg"
+ },
+ "HP: Viktor Krum": {
+  "img": "img/hp-viktor-krum.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Viktor%20Krum%20promo%20Yule%20Ball.png"
+ },
+ "HP: Molly Weasley": {
+  "img": "img/hp-molly-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Molly%20Weasley%20Deathly%20Hallows.jpg"
+ },
+ "HP: Arthur Weasley": {
+  "img": "img/hp-arthur-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Arthur%20Weasley%20profile.jpg"
+ },
+ "HP: Gilderoy Lockhart": {
+  "img": "img/hp-gilderoy-lockhart.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Kenneth%20Branagh%20as%20Gilderoy-Lockhart%20%286%29.jpg"
+ },
+ "HP: James Potter I": {
+  "img": "img/hp-james-potter.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:James%20Potter%20I%20Deathly%20Hallows.jpg"
+ },
+ "HP: Lily J. Potter": {
+  "img": "img/hp-lily-potter.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Lily%20Potter%20%28I%29%20DHF2.jpg"
+ },
+ "HP: Newton Scamander": {
+  "img": "img/hp-newt-scamander.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Newton%20Scamander%20Profile%20crop.png"
+ },
+ "HP: Narcissa Malfoy": {
+  "img": "img/hp-narcissa-malfoy.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Narcissa%20Malfoy.png"
+ },
+ "HP: Percy Weasley": {
+  "img": "img/hp-percy-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Percy%20WeasleyDH.jpg"
+ },
+ "HP: William Weasley": {
+  "img": "img/hp-bill-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:BillWeasleyDH2.png"
+ },
+ "HP: Charles Weasley": {
+  "img": "img/hp-charlie-weasley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Charlie%20PM.jpg"
+ }
+}

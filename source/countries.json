@@ -1,0 +1,329 @@
+{
+ "name": "Countries",
+ "color": "#2f8f8a",
+ "stats": [
+  {
+   "k": "Population",
+   "u": ""
+  },
+  {
+   "k": "Area",
+   "u": "km²"
+  },
+  {
+   "k": "Income per person",
+   "u": "$"
+  },
+  {
+   "k": "Development score",
+   "u": ""
+  },
+  {
+   "k": "People per km²",
+   "u": ""
+  }
+ ],
+ "note": "From each country’s English Wikipedia page as of 2026. Income per person is GDP per person in US dollars (IMF estimate). Development score is the UN Human Development Index, from 0 to 1, which combines health, education and income.",
+ "cards": [
+  [
+   "United States",
+   "United States",
+   341784857,
+   9833520,
+   95212,
+   0.94,
+   34.8,
+   "Has 50 states and the world’s largest economy."
+  ],
+  [
+   "Canada",
+   "Canada",
+   41798407,
+   9984670,
+   60105,
+   0.938,
+   4.2,
+   "Has the longest coastline of any country."
+  ],
+  [
+   "Mexico",
+   "Mexico",
+   130911314,
+   1972550,
+   16191,
+   0.802,
+   66.4,
+   "Home to the ancient Maya and Aztec civilisations."
+  ],
+  [
+   "Brazil",
+   "Brazil",
+   214211951,
+   8510346,
+   12397,
+   0.798,
+   25.2,
+   "Contains most of the Amazon rainforest."
+  ],
+  [
+   "Argentina",
+   "Argentina",
+   46735004,
+   2780085,
+   16021,
+   0.861,
+   16.8,
+   "Its name comes from the Latin word for silver."
+  ],
+  [
+   "United Kingdom",
+   "United Kingdom",
+   69281437,
+   244376,
+   61108,
+   0.946,
+   284.0,
+   "Made up of England, Scotland, Wales and Northern Ireland."
+  ],
+  [
+   "France",
+   "France",
+   69081996,
+   632702,
+   51448,
+   0.924,
+   109.0,
+   "The most visited country in the world."
+  ],
+  [
+   "Germany",
+   "Germany",
+   83467117,
+   357022,
+   65699,
+   0.963,
+   234.0,
+   "Reunited in 1990 after 41 years as two countries."
+  ],
+  [
+   "Italy",
+   "Italy",
+   58934336,
+   301340,
+   45886,
+   0.921,
+   196.0,
+   "Has more UNESCO World Heritage Sites than almost any other country."
+  ],
+  [
+   "Spain",
+   "Spain",
+   49935642,
+   506030,
+   41563,
+   0.926,
+   98.7,
+   "Spanish is spoken by about 500 million people worldwide."
+  ],
+  [
+   "Russia",
+   "Russia",
+   146028325,
+   17098246,
+   19953,
+   0.853,
+   8.5,
+   "The largest country, spanning 11 time zones."
+  ],
+  [
+   "Switzerland",
+   "Switzerland",
+   9154242,
+   41291,
+   124478,
+   0.971,
+   222.0,
+   "Has four national languages."
+  ],
+  [
+   "Norway",
+   "Norway",
+   5633770,
+   385207,
+   115188,
+   0.973,
+   14.6,
+   "Famous for its fjords and the midnight sun."
+  ],
+  [
+   "Greece",
+   "Greece",
+   10372335,
+   131957,
+   29413,
+   0.917,
+   78.6,
+   "The birthplace of democracy and the Olympic Games."
+  ],
+  [
+   "Iceland",
+   "Iceland",
+   394324,
+   103125,
+   90280,
+   0.975,
+   3.8,
+   "Runs almost entirely on renewable energy."
+  ],
+  [
+   "Turkey",
+   "Turkey",
+   86092168,
+   783562,
+   21079,
+   0.864,
+   110.0,
+   "Its largest city, Istanbul, sits on two continents."
+  ],
+  [
+   "China",
+   "China",
+   1404890000,
+   9596961,
+   15371,
+   0.813,
+   146.0,
+   "Its Great Wall is over 21,000 km long."
+  ],
+  [
+   "Japan",
+   "Japan",
+   122950000,
+   377975,
+   35400,
+   0.93,
+   325.0,
+   "Made up of more than 14,000 islands."
+  ],
+  [
+   "India",
+   "India",
+   1480000000,
+   3287263,
+   2750,
+   0.7,
+   450.0,
+   "The most populous country in the world."
+  ],
+  [
+   "South Korea",
+   "South Korea",
+   51106229,
+   100472,
+   43512,
+   0.948,
+   509.0,
+   "Home of K-pop and some of the fastest internet."
+  ],
+  [
+   "Indonesia",
+   "Indonesia",
+   290125073,
+   1904569,
+   5153,
+   0.756,
+   152.0,
+   "The largest island country, with over 17,000 islands."
+  ],
+  [
+   "Philippines",
+   "Philippines",
+   114849400,
+   300000,
+   4360,
+   0.723,
+   383.0,
+   "An archipelago of more than 7,600 islands."
+  ],
+  [
+   "Singapore",
+   "Singapore",
+   6110200,
+   744,
+   109117,
+   0.949,
+   8209.0,
+   "A city, an island and a country all at once."
+  ],
+  [
+   "Saudi Arabia",
+   "Saudi Arabia",
+   35325004,
+   2149690,
+   36577,
+   0.922,
+   16.4,
+   "The largest country with no permanent rivers."
+  ],
+  [
+   "Egypt",
+   "Egypt",
+   120101175,
+   1010408,
+   4024,
+   0.741,
+   119.0,
+   "Home of the pyramids of Giza."
+  ],
+  [
+   "Nigeria",
+   "Nigeria",
+   242747130,
+   923769,
+   1594,
+   0.56,
+   263.0,
+   "The most populous country in Africa."
+  ],
+  [
+   "South Africa",
+   "South Africa",
+   63015904,
+   1221037,
+   7659,
+   0.727,
+   51.6,
+   "Has three capital cities."
+  ],
+  [
+   "Kenya",
+   "Kenya",
+   54227015,
+   580367,
+   2790,
+   0.628,
+   93.4,
+   "Famous for safaris and long-distance runners."
+  ],
+  [
+   "Australia",
+   "Australia",
+   27801023,
+   7688287,
+   75172,
+   0.961,
+   3.6,
+   "Both a country and a continent."
+  ],
+  [
+   "New Zealand",
+   "New Zealand",
+   5330000,
+   263310,
+   51043,
+   0.938,
+   20.2,
+   "The first country to give women the vote, in 1893."
+  ]
+ ]
+}

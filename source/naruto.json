@@ -1,0 +1,452 @@
+{
+ "name": "Naruto",
+ "color": "#f08a24",
+ "src": "https://naruto.fandom.com/wiki/",
+ "stats": [
+  {
+   "k": "Jutsu known",
+   "u": ""
+  },
+  {
+   "k": "Missions completed",
+   "u": ""
+  },
+  {
+   "k": "Power level",
+   "u": "/40"
+  },
+  {
+   "k": "Age",
+   "u": "yrs"
+  },
+  {
+   "k": "Height",
+   "u": "cm"
+  }
+ ],
+ "note": "Stats and pictures come from Narutopedia (fan wiki). Jutsu known counts every jutsu Narutopedia lists for the character, anime ones included. Missions completed and Power level come from the official databooks: Power level adds the eight databook scores (ninjutsu, taijutsu, genjutsu, intelligence, strength, speed, stamina, hand seals), each out of 5. Age is the oldest age given before Boruto. Pictures are © Masashi Kishimoto / Shueisha, used here for a private fan game.",
+ "badge": {
+  "Naruto Uzumaki": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Sasuke Uchiha": [
+   "Rogue ninja",
+   "#6b5a8e"
+  ],
+  "Sakura Haruno": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Kakashi Hatake": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Itachi Uchiha": [
+   "Akatsuki",
+   "#b5302f"
+  ],
+  "Gaara": [
+   "Hidden Sand",
+   "#b8873a"
+  ],
+  "Rock Lee": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Neji Hyūga": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Hinata Hyūga": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Shikamaru Nara": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Might Guy": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Jiraiya": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Tsunade": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Orochimaru": [
+   "Rogue ninja",
+   "#6b5a8e"
+  ],
+  "Kisame Hoshigaki": [
+   "Akatsuki",
+   "#b5302f"
+  ],
+  "Deidara": [
+   "Akatsuki",
+   "#b5302f"
+  ],
+  "Sasori": [
+   "Akatsuki",
+   "#b5302f"
+  ],
+  "Zabuza Momochi": [
+   "Hidden Mist",
+   "#3f74a8"
+  ],
+  "Kiba Inuzuka": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Shino Aburame": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Tenten": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Temari": [
+   "Hidden Sand",
+   "#b8873a"
+  ],
+  "Kankurō": [
+   "Hidden Sand",
+   "#b8873a"
+  ],
+  "Kabuto Yakushi": [
+   "Rogue ninja",
+   "#6b5a8e"
+  ],
+  "Yamato": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Asuma Sarutobi": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Chōji Akimichi": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Ino Yamanaka": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Kurenai Yūhi": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ],
+  "Iruka Umino": [
+   "Hidden Leaf",
+   "#3f8f4f"
+  ]
+ },
+ "cards": [
+  [
+   "Naruto Uzumaki",
+   "Naruto Uzumaki",
+   230,
+   16,
+   26.0,
+   17,
+   166.0,
+   "Carries the Nine-Tails fox inside him and dreams of becoming Hokage."
+  ],
+  [
+   "Sasuke Uchiha",
+   "Sasuke Uchiha",
+   169,
+   16,
+   31.5,
+   17,
+   168.0,
+   "One of the last of the Uchiha clan, driven to avenge them."
+  ],
+  [
+   "Sakura Haruno",
+   "Sakura Haruno",
+   75,
+   34,
+   26.0,
+   17,
+   161.0,
+   "Trained under Tsunade to become a top medical ninja."
+  ],
+  [
+   "Kakashi Hatake",
+   "Kakashi Hatake",
+   107,
+   1141,
+   34.5,
+   31,
+   181.0,
+   "Known as the Copy Ninja; leader of Team 7."
+  ],
+  [
+   "Itachi Uchiha",
+   "Itachi Uchiha",
+   62,
+   340,
+   35.5,
+   21,
+   178.0,
+   "An Uchiha genius who later joined Akatsuki."
+  ],
+  [
+   "Gaara",
+   "Gaara",
+   83,
+   34,
+   29.0,
+   20,
+   166.1,
+   "Carries the One-Tail and later becomes the Kazekage."
+  ],
+  [
+   "Rock Lee",
+   "Rock Lee",
+   43,
+   61,
+   22.0,
+   17,
+   172.0,
+   "Can’t use ninjutsu or genjutsu, so he mastered taijutsu instead."
+  ],
+  [
+   "Neji Hyūga",
+   "Neji Hyūga",
+   27,
+   62,
+   27.0,
+   18,
+   172.1,
+   "A Hyūga prodigy from the clan’s branch house."
+  ],
+  [
+   "Hinata Hyūga",
+   "Hinata Hyūga",
+   37,
+   33,
+   21.5,
+   16,
+   160.0,
+   "Former heiress of the Hyūga clan, quietly brave."
+  ],
+  [
+   "Shikamaru Nara",
+   "Shikamaru Nara",
+   34,
+   39,
+   24.0,
+   19,
+   170.0,
+   "Lazy by nature, but one of the sharpest minds around."
+  ],
+  [
+   "Might Guy",
+   "Might Guy",
+   51,
+   788,
+   31.5,
+   31,
+   184.0,
+   "A taijutsu master who leads Team Guy."
+  ],
+  [
+   "Jiraiya",
+   "Jiraiya",
+   52,
+   1839,
+   35.5,
+   54,
+   191.2,
+   "One of the three legendary Sannin and Naruto’s godfather."
+  ],
+  [
+   "Tsunade",
+   "Tsunade",
+   41,
+   1256,
+   35.0,
+   55,
+   163.1,
+   "Famed as the world’s strongest kunoichi and greatest medical ninja."
+  ],
+  [
+   "Orochimaru",
+   "Orochimaru",
+   75,
+   1468,
+   35.0,
+   54,
+   172.0,
+   "One of the three Sannin, obsessed with learning every secret."
+  ],
+  [
+   "Kisame Hoshigaki",
+   "Kisame Hoshigaki",
+   45,
+   332,
+   32.5,
+   33,
+   195.0,
+   "The Monster of the Hidden Mist; Itachi’s partner."
+  ],
+  [
+   "Deidara",
+   "Deidara",
+   29,
+   82,
+   32.0,
+   19,
+   166.0,
+   "Akatsuki’s youngest member, who fights with explosive clay."
+  ],
+  [
+   "Sasori",
+   "Sasori",
+   33,
+   72,
+   34.5,
+   35,
+   164.1,
+   "Sasori of the Red Sand, a master puppeteer."
+  ],
+  [
+   "Zabuza Momochi",
+   "Zabuza Momochi",
+   15,
+   191,
+   30.5,
+   26,
+   183.0,
+   "The Demon of the Hidden Mist, one of the Seven Swordsmen."
+  ],
+  [
+   "Kiba Inuzuka",
+   "Kiba Inuzuka",
+   24,
+   50,
+   22.0,
+   17,
+   169.1,
+   "Fights side by side with his ninja dog, Akamaru."
+  ],
+  [
+   "Shino Aburame",
+   "Shino Aburame",
+   35,
+   44,
+   21.0,
+   17,
+   175.1,
+   "Fights with the insects that live in his body."
+  ],
+  [
+   "Tenten",
+   "Tenten",
+   41,
+   62,
+   20.5,
+   18,
+   164.0,
+   "A weapons expert who later opens her own weapon shop."
+  ],
+  [
+   "Temari",
+   "Temari",
+   27,
+   42,
+   24.5,
+   20,
+   165.0,
+   "Eldest of the Three Sand Siblings; fights with a giant fan."
+  ],
+  [
+   "Kankurō",
+   "Kankurō",
+   34,
+   43,
+   26.5,
+   19,
+   175.0,
+   "A puppet master and Gaara’s older brother."
+  ],
+  [
+   "Kabuto Yakushi",
+   "Kabuto Yakushi",
+   73,
+   191,
+   32.0,
+   24,
+   177.0,
+   "A spy and medical ninja who served Orochimaru."
+  ],
+  [
+   "Yamato",
+   "Yamato",
+   57,
+   996,
+   31.0,
+   27,
+   178.0,
+   "Uses Wood Release to keep the Nine-Tails in check."
+  ],
+  [
+   "Asuma Sarutobi",
+   "Asuma Sarutobi",
+   24,
+   719,
+   32.5,
+   31,
+   190.8,
+   "Leader of Team 10 and son of the Third Hokage."
+  ],
+  [
+   "Chōji Akimichi",
+   "Chōji Akimichi",
+   26,
+   39,
+   20.5,
+   17,
+   172.3,
+   "Can grow to giant size with his clan’s techniques."
+  ],
+  [
+   "Ino Yamanaka",
+   "Ino Yamanaka",
+   33,
+   40,
+   21.0,
+   17,
+   162.2,
+   "Uses her clan’s mind-transfer techniques."
+  ],
+  [
+   "Kurenai Yūhi",
+   "Kurenai Yūhi",
+   32,
+   697,
+   29.5,
+   32,
+   169.1,
+   "A genjutsu expert who led Team 8."
+  ],
+  [
+   "Iruka Umino",
+   "Iruka Umino",
+   12,
+   573,
+   26.0,
+   27,
+   178.0,
+   "Naruto’s Academy teacher and one of the first to believe in him."
+  ]
+ ]
+}

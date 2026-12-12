@@ -1,0 +1,385 @@
+{
+ "name": "Harry Potter",
+ "color": "#7a1f2b",
+ "stats": [
+  {
+   "k": "Year born",
+   "u": ""
+  },
+  {
+   "k": "Magic",
+   "u": "/100"
+  },
+  {
+   "k": "Courage",
+   "u": "/100"
+  },
+  {
+   "k": "Cunning",
+   "u": "/100"
+  },
+  {
+   "k": "Wisdom",
+   "u": "/100"
+  },
+  {
+   "k": "Known spells",
+   "u": ""
+  }
+ ],
+ "note": "Birth years and pictures come from the Harry Potter Wiki (fan wiki). Magic, Courage, Cunning and Wisdom are this game’s own ratings out of 100, based on the books and films: there are no official numbers. Known spells counts the spells that the character’s Harry Potter Wiki page links to, across the books, films and video games, so teachers who appear in the games score high. Lucius Malfoy, Tonks, Cedric and Fleur have a birth window of two years in the books; the later year is used. Pictures are © Warner Bros., used here for a private fan game.",
+ "cards": [
+  [
+   "HP: Harry Potter",
+   "Harry Potter",
+   1980,
+   82,
+   98,
+   70,
+   72,
+   113,
+   "The Boy Who Lived."
+  ],
+  [
+   "HP: Hermione Granger",
+   "Hermione Granger",
+   1979,
+   88,
+   90,
+   80,
+   95,
+   77,
+   "The brightest witch of her age."
+  ],
+  [
+   "HP: Ronald Weasley",
+   "Ron Weasley",
+   1980,
+   68,
+   84,
+   55,
+   58,
+   55,
+   "Harry’s best friend and a talented chess player."
+  ],
+  [
+   "HP: Albus Dumbledore",
+   "Albus Dumbledore",
+   1881,
+   100,
+   92,
+   95,
+   99,
+   166,
+   "Headmaster of Hogwarts and master of the Elder Wand."
+  ],
+  [
+   "HP: Severus Snape",
+   "Severus Snape",
+   1960,
+   93,
+   95,
+   97,
+   85,
+   97,
+   "Potions master, also known as the Half-Blood Prince."
+  ],
+  [
+   "HP: Tom Riddle",
+   "Lord Voldemort",
+   1926,
+   99,
+   60,
+   96,
+   70,
+   42,
+   "The Dark Lord, who split his soul into Horcruxes."
+  ],
+  [
+   "HP: Rubeus Hagrid",
+   "Rubeus Hagrid",
+   1928,
+   50,
+   88,
+   25,
+   45,
+   21,
+   "Half-giant gamekeeper who loves dangerous creatures."
+  ],
+  [
+   "HP: Minerva McGonagall",
+   "Minerva McGonagall",
+   1935,
+   92,
+   91,
+   70,
+   90,
+   108,
+   "Transfiguration teacher who can turn into a cat."
+  ],
+  [
+   "HP: Sirius Black",
+   "Sirius Black",
+   1959,
+   85,
+   93,
+   65,
+   55,
+   26,
+   "Harry’s godfather, who escaped from Azkaban."
+  ],
+  [
+   "HP: Remus Lupin",
+   "Remus Lupin",
+   1960,
+   84,
+   86,
+   62,
+   82,
+   83,
+   "A kind teacher who is secretly a werewolf."
+  ],
+  [
+   "HP: Draco Malfoy",
+   "Draco Malfoy",
+   1980,
+   70,
+   40,
+   78,
+   50,
+   41,
+   "Harry’s rival at school."
+  ],
+  [
+   "HP: Neville Longbottom",
+   "Neville Longbottom",
+   1980,
+   66,
+   96,
+   35,
+   60,
+   33,
+   "Destroyed the last Horcrux with the sword of Gryffindor."
+  ],
+  [
+   "HP: Luna Lovegood",
+   "Luna Lovegood",
+   1981,
+   72,
+   87,
+   50,
+   80,
+   19,
+   "Dreamy and fearless; she can see Thestrals."
+  ],
+  [
+   "HP: Ginevra Weasley",
+   "Ginny Weasley",
+   1981,
+   78,
+   90,
+   66,
+   65,
+   19,
+   "The youngest Weasley and a star Quidditch player."
+  ],
+  [
+   "HP: Fred Weasley",
+   "Fred Weasley",
+   1978,
+   74,
+   88,
+   84,
+   52,
+   17,
+   "Prankster twin who co-founded a joke shop."
+  ],
+  [
+   "HP: George Weasley",
+   "George Weasley",
+   1978,
+   73,
+   87,
+   83,
+   54,
+   10,
+   "Prankster twin who runs Weasleys’ Wizard Wheezes."
+  ],
+  [
+   "HP: Bellatrix Lestrange",
+   "Bellatrix Lestrange",
+   1951,
+   94,
+   75,
+   72,
+   30,
+   19,
+   "Voldemort’s most loyal Death Eater."
+  ],
+  [
+   "HP: Lucius Malfoy",
+   "Lucius Malfoy",
+   1954,
+   80,
+   35,
+   88,
+   48,
+   16,
+   "Draco’s father and a wealthy Death Eater."
+  ],
+  [
+   "HP: Nymphadora Tonks",
+   "Tonks",
+   1973,
+   79,
+   89,
+   58,
+   61,
+   17,
+   "An Auror who can change her appearance at will."
+  ],
+  [
+   "HP: Cedric Diggory",
+   "Cedric Diggory",
+   1977,
+   76,
+   85,
+   48,
+   68,
+   16,
+   "Hogwarts champion in the Triwizard Tournament."
+  ],
+  [
+   "HP: Fleur Delacour",
+   "Fleur Delacour",
+   1977,
+   75,
+   80,
+   59,
+   62,
+   11,
+   "Beauxbatons champion in the Triwizard Tournament."
+  ],
+  [
+   "HP: Viktor Krum",
+   "Viktor Krum",
+   1976,
+   77,
+   82,
+   45,
+   51,
+   8,
+   "World-famous Seeker and Durmstrang champion."
+  ],
+  [
+   "HP: Molly Weasley",
+   "Molly Weasley",
+   1949,
+   83,
+   91,
+   57,
+   71,
+   21,
+   "Mother of seven who knits a jumper for everyone."
+  ],
+  [
+   "HP: Arthur Weasley",
+   "Arthur Weasley",
+   1950,
+   69,
+   83,
+   42,
+   66,
+   15,
+   "Fascinated by Muggle objects like plugs and cars."
+  ],
+  [
+   "HP: Gilderoy Lockhart",
+   "Gilderoy Lockhart",
+   1964,
+   30,
+   10,
+   90,
+   20,
+   72,
+   "A celebrity author who stole other wizards’ stories."
+  ],
+  [
+   "HP: James Potter I",
+   "James Potter",
+   1960,
+   81,
+   94,
+   74,
+   49,
+   18,
+   "Harry’s father, who could turn into a stag."
+  ],
+  [
+   "HP: Lily J. Potter",
+   "Lily Potter",
+   1960,
+   86,
+   97,
+   60,
+   78,
+   14,
+   "Harry’s mother, whose love protected him."
+  ],
+  [
+   "HP: Newton Scamander",
+   "Newt Scamander",
+   1897,
+   87,
+   89,
+   56,
+   84,
+   34,
+   "Author of Fantastic Beasts and Where to Find Them."
+  ],
+  [
+   "HP: Narcissa Malfoy",
+   "Narcissa Malfoy",
+   1955,
+   71,
+   72,
+   86,
+   64,
+   7,
+   "Lied to Voldemort to save her son."
+  ],
+  [
+   "HP: Percy Weasley",
+   "Percy Weasley",
+   1976,
+   67,
+   63,
+   52,
+   57,
+   8,
+   "The rule-loving Weasley who worked at the Ministry."
+  ],
+  [
+   "HP: William Weasley",
+   "Bill Weasley",
+   1970,
+   80,
+   85,
+   61,
+   73,
+   25,
+   "A curse-breaker for Gringotts bank."
+  ],
+  [
+   "HP: Charles Weasley",
+   "Charlie Weasley",
+   1972,
+   75,
+   90,
+   44,
+   63,
+   6,
+   "Works with dragons in Romania."
+  ]
+ ]
+}

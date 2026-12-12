@@ -1,0 +1,343 @@
+{
+ "Naruto Uzumaki": {
+  "img": "img/naruto-naruto-uzumaki.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Naruto_Part_II.png",
+  "file": "Naruto_Part_II.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Sasuke Uchiha": {
+  "img": "img/naruto-sasuke-uchiha.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Sasuke_Part_2.png",
+  "file": "Sasuke_Part_2.png",
+  "size": [
+   480,
+   356
+  ]
+ },
+ "Sakura Haruno": {
+  "img": "img/naruto-sakura-haruno.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Sakurap2.png",
+  "file": "Sakurap2.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Kakashi Hatake": {
+  "img": "img/naruto-kakashi-hatake.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kakashi_Hatake.png",
+  "file": "Kakashi_Hatake.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Itachi Uchiha": {
+  "img": "img/naruto-itachi-uchiha.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Itachi.png",
+  "file": "Itachi.png",
+  "size": [
+   480,
+   360
+  ]
+ },
+ "Gaara": {
+  "img": "img/naruto-gaara.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Gaara_Part_II.png",
+  "file": "Gaara_Part_II.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Rock Lee": {
+  "img": "img/naruto-rock-lee.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Lee_timeskip.png",
+  "file": "Lee_timeskip.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Neji Hyūga": {
+  "img": "img/naruto-neji-hyuga.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Neji_Part_II.png",
+  "file": "Neji_Part_II.png",
+  "size": [
+   480,
+   360
+  ]
+ },
+ "Hinata Hyūga": {
+  "img": "img/naruto-hinata-hyuga.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Hinata_Part_II.png",
+  "file": "Hinata_Part_II.png",
+  "size": [
+   480,
+   363
+  ]
+ },
+ "Shikamaru Nara": {
+  "img": "img/naruto-shikamaru-nara.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Shikamaru_Nara.png",
+  "file": "Shikamaru_Nara.png",
+  "size": [
+   480,
+   379
+  ]
+ },
+ "Might Guy": {
+  "img": "img/naruto-might-guy.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Might_Guy.png",
+  "file": "Might_Guy.png",
+  "size": [
+   480,
+   348
+  ]
+ },
+ "Jiraiya": {
+  "img": "img/naruto-jiraiya.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Profile_Jiraiya.PNG",
+  "file": "Profile_Jiraiya.PNG",
+  "size": [
+   480,
+   360
+  ]
+ },
+ "Tsunade": {
+  "img": "img/naruto-tsunade.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Tsunade_infobox2.png",
+  "file": "Tsunade_infobox2.png",
+  "size": [
+   480,
+   350
+  ]
+ },
+ "Orochimaru": {
+  "img": "img/naruto-orochimaru.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Orochimaru_Infobox.png",
+  "file": "Orochimaru_Infobox.png",
+  "size": [
+   480,
+   363
+  ]
+ },
+ "Obito Uchiha": {
+  "img": "img/naruto-obito-uchiha.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Obito_Uchiha.png",
+  "file": "Obito_Uchiha.png",
+  "size": [
+   480,
+   360
+  ]
+ },
+ "Kisame Hoshigaki": {
+  "img": "img/naruto-kisame-hoshigaki.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kisame.png",
+  "file": "Kisame.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Deidara": {
+  "img": "img/naruto-deidara.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Deidara.png",
+  "file": "Deidara.png",
+  "size": [
+   480,
+   360
+  ]
+ },
+ "Sasori": {
+  "img": "img/naruto-sasori.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Sasori.png",
+  "file": "Sasori.png",
+  "size": [
+   480,
+   394
+  ]
+ },
+ "Zabuza Momochi": {
+  "img": "img/naruto-zabuza-momochi.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Zabuza_Momochi.png",
+  "file": "Zabuza_Momochi.png",
+  "size": [
+   480,
+   360
+  ]
+ },
+ "Kiba Inuzuka": {
+  "img": "img/naruto-kiba-inuzuka.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kiba_Part_2.png",
+  "file": "Kiba_Part_2.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Shino Aburame": {
+  "img": "img/naruto-shino-aburame.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Shino_Aburame_P2.png",
+  "file": "Shino_Aburame_P2.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Tenten": {
+  "img": "img/naruto-tenten.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Tenten_Part_II.png",
+  "file": "Tenten_Part_II.png",
+  "size": [
+   480,
+   357
+  ]
+ },
+ "Temari": {
+  "img": "img/naruto-temari.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Temari_newshot.png",
+  "file": "Temari_newshot.png",
+  "size": [
+   480,
+   410
+  ]
+ },
+ "Kankurō": {
+  "img": "img/naruto-kankuro.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kankuro_Part_II.png",
+  "file": "Kankuro_Part_II.png",
+  "size": [
+   480,
+   363
+  ]
+ },
+ "Kabuto Yakushi": {
+  "img": "img/naruto-kabuto-yakushi.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kabuto_Part_II.png",
+  "file": "Kabuto_Part_II.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Yamato": {
+  "img": "img/naruto-yamato.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Yamato_newshot.png",
+  "file": "Yamato_newshot.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Asuma Sarutobi": {
+  "img": "img/naruto-asuma-sarutobi.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Asuma.png",
+  "file": "Asuma.png",
+  "size": [
+   480,
+   322
+  ]
+ },
+ "Chōji Akimichi": {
+  "img": "img/naruto-choji-akimichi.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Ch%C5%8Dji_Part_II.png",
+  "file": "Chōji_Part_II.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Ino Yamanaka": {
+  "img": "img/naruto-ino-yamanaka.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Ino2.png",
+  "file": "Ino2.png",
+  "size": [
+   480,
+   359
+  ]
+ },
+ "Kurenai Yūhi": {
+  "img": "img/naruto-kurenai-yuhi.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Kurenai_Part_I.png",
+  "file": "Kurenai_Part_I.png",
+  "size": [
+   480,
+   412
+  ]
+ },
+ "Iruka Umino": {
+  "img": "img/naruto-iruka-umino.jpg",
+  "artist": "Narutopedia",
+  "license": "© Masashi Kishimoto / Shueisha",
+  "page": "https://naruto.fandom.com/wiki/File:Iruka.png",
+  "file": "Iruka.png",
+  "size": [
+   480,
+   424
+  ]
+ }
+}

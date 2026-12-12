@@ -1,0 +1,162 @@
+{
+ "Ramesses II": {
+  "langs": 100,
+  "bytes": 97364,
+  "title": "Ramesses II"
+ },
+ "Tutankhamun": {
+  "langs": 113,
+  "bytes": 159717,
+  "title": "Tutankhamun"
+ },
+ "Confucius": {
+  "langs": 243,
+  "bytes": 119563,
+  "title": "Confucius"
+ },
+ "Socrates": {
+  "langs": 207,
+  "bytes": 92218,
+  "title": "Socrates"
+ },
+ "Aristotle": {
+  "langs": 234,
+  "bytes": 158466,
+  "title": "Aristotle"
+ },
+ "Alexander the Great": {
+  "langs": 222,
+  "bytes": 229609,
+  "title": "Alexander the Great"
+ },
+ "Qin Shi Huang": {
+  "langs": 188,
+  "bytes": 89638,
+  "title": "Qin Shi Huang"
+ },
+ "Julius Caesar": {
+  "langs": 217,
+  "bytes": 147426,
+  "title": "Julius Caesar"
+ },
+ "Cleopatra": {
+  "langs": 161,
+  "bytes": 215663,
+  "title": "Cleopatra"
+ },
+ "Charlemagne": {
+  "langs": 170,
+  "bytes": 121783,
+  "title": "Charlemagne"
+ },
+ "Saladin": {
+  "langs": 149,
+  "bytes": 124488,
+  "title": "Saladin"
+ },
+ "Genghis Khan": {
+  "langs": 185,
+  "bytes": 116643,
+  "title": "Genghis Khan"
+ },
+ "Marco Polo": {
+  "langs": 187,
+  "bytes": 114972,
+  "title": "Marco Polo"
+ },
+ "Mansa Musa": {
+  "langs": 82,
+  "bytes": 56020,
+  "title": "Mansa Musa"
+ },
+ "Joan of Arc": {
+  "langs": 163,
+  "bytes": 186623,
+  "title": "Joan of Arc"
+ },
+ "Leonardo da Vinci": {
+  "langs": 243,
+  "bytes": 140594,
+  "title": "Leonardo da Vinci"
+ },
+ "Ferdinand Magellan": {
+  "langs": 183,
+  "bytes": 51415,
+  "title": "Ferdinand Magellan"
+ },
+ "Elizabeth I": {
+  "langs": 161,
+  "bytes": 133007,
+  "title": "Elizabeth I"
+ },
+ "William Shakespeare": {
+  "langs": 236,
+  "bytes": 127718,
+  "title": "William Shakespeare"
+ },
+ "Galileo Galilei": {
+  "langs": 209,
+  "bytes": 142442,
+  "title": "Galileo Galilei"
+ },
+ "Isaac Newton": {
+  "langs": 239,
+  "bytes": 231088,
+  "title": "Isaac Newton"
+ },
+ "George Washington": {
+  "langs": 217,
+  "bytes": 146842,
+  "title": "George Washington"
+ },
+ "Wolfgang Amadeus Mozart": {
+  "langs": 230,
+  "bytes": 112003,
+  "title": "Wolfgang Amadeus Mozart"
+ },
+ "Napoleon": {
+  "langs": 222,
+  "bytes": 187073,
+  "title": "Napoleon"
+ },
+ "Abraham Lincoln": {
+  "langs": 211,
+  "bytes": 160902,
+  "title": "Abraham Lincoln"
+ },
+ "Charles Darwin": {
+  "langs": 212,
+  "bytes": 176749,
+  "title": "Charles Darwin"
+ },
+ "José Rizal": {
+  "langs": 76,
+  "bytes": 154203,
+  "title": "José Rizal"
+ },
+ "Marie Curie": {
+  "langs": 200,
+  "bytes": 121532,
+  "title": "Marie Curie"
+ },
+ "Mahatma Gandhi": {
+  "langs": 211,
+  "bytes": 194960,
+  "title": "Mahatma Gandhi"
+ },
+ "Albert Einstein": {
+  "langs": 236,
+  "bytes": 243329,
+  "title": "Albert Einstein"
+ },
+ "Nelson Mandela": {
+  "langs": 235,
+  "bytes": 196050,
+  "title": "Nelson Mandela"
+ },
+ "Martin Luther King Jr.": {
+  "langs": 191,
+  "bytes": 304735,
+  "title": "Martin Luther King Jr."
+ }
+}

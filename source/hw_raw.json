@@ -1,0 +1,302 @@
+{
+ "Tom Hanks": {
+  "title": "Tom Hanks",
+  "birth_year": 1956,
+  "birth_name": "Thomas Jeffrey Hanks",
+  "marriages": 2,
+  "spouse_raw": "{{Unbulleted list | {{marriage|Samantha Lewes|1978|1987|reason=divorced}} | {{marriage|[[Rita Wilson]]|1988}} }}",
+  "active_from": 1977,
+  "films": 93,
+  "films_src": "List of Tom Hanks performances and credits / Film"
+ },
+ "Meryl Streep": {
+  "title": "Meryl Streep",
+  "birth_year": 1949,
+  "birth_name": "Mary Louise Streep",
+  "marriages": 1,
+  "spouse_raw": "{{Marriage|[[Don Gummer]]|1978|2017|reason=sep.}}",
+  "active_from": 1975,
+  "films": 89,
+  "films_src": "Meryl Streep on screen and stage / Filmography"
+ },
+ "Leonardo DiCaprio": {
+  "title": "Leonardo DiCaprio",
+  "birth_year": 1974,
+  "birth_name": "Leonardo Wilhelm DiCaprio",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1989,
+  "films": 37,
+  "films_src": "Leonardo DiCaprio filmography / Film"
+ },
+ "Denzel Washington": {
+  "title": "Denzel Washington",
+  "birth_year": 1954,
+  "birth_name": "Denzel Hayes Washington Jr.",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Pauletta Pearson]]|1983}}",
+  "active_from": 1975,
+  "films": 57,
+  "films_src": "Denzel Washington on screen and stage / Film"
+ },
+ "Julia Roberts": {
+  "title": "Julia Roberts",
+  "birth_year": 1967,
+  "birth_name": "Julia Fiona Roberts",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|[[Lyle Lovett]]|1993|1995|end=divorced}}|{{marriage|[[Daniel Moder]]|2002}}}}",
+  "active_from": 1987,
+  "films": 57,
+  "films_src": "Julia Roberts filmography / Film"
+ },
+ "Brad Pitt": {
+  "title": "Brad Pitt",
+  "birth_year": 1963,
+  "birth_name": "William Bradley Pitt",
+  "marriages": 2,
+  "spouse_raw": "{{ubl |{{marriage|[[Jennifer Aniston]]|July 29, 2000|October 2, 2005|reason=divorced}} |{{marriage|[[Angelina Jolie]]|August 14, 2014|April 12, 2019|reason=divo",
+  "active_from": 1987,
+  "films": 128,
+  "films_src": "Brad Pitt filmography / Film"
+ },
+ "Angelina Jolie": {
+  "title": "Angelina Jolie",
+  "birth_year": 1975,
+  "birth_name": "Angelina Jolie Voight",
+  "marriages": 3,
+  "spouse_raw": "{{unbulleted list|{{marriage|[[Jonny Lee Miller]]|1996|2000|reason=div.}}|{{marriage|[[Billy Bob Thornton]]|2000|2003|reason=div.}}|{{marriage|[[Brad Pitt]]|201",
+  "active_from": 1982,
+  "films": 51,
+  "films_src": "Angelina Jolie filmography / Film"
+ },
+ "Tom Cruise": {
+  "title": "Tom Cruise",
+  "birth_year": 1962,
+  "birth_name": "Thomas Cruise Mapother IV",
+  "marriages": 3,
+  "spouse_raw": "{{Plain list| * {{Marriage|[[Mimi Rogers]]|1987|1990|reason=divorced}} * {{Marriage|[[Nicole Kidman]]|1990|2001|reason=divorced}} * {{Marriage|[[Katie Holmes]]|",
+  "active_from": 1981,
+  "films": 52,
+  "films_src": "Tom Cruise filmography / Film"
+ },
+ "Nicole Kidman": {
+  "title": "Nicole Kidman",
+  "birth_year": 1967,
+  "birth_name": "Nicole Mary Kidman",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list|{{marriage|[[Tom Cruise]]|1990|2001|end=divorced}}|{{marriage|[[Keith Urban]]|2006|2026|end=div.}} }}",
+  "active_from": 1983,
+  "films": 79,
+  "films_src": "Nicole Kidman on screen and stage / Film"
+ },
+ "Scarlett Johansson": {
+  "title": "Scarlett Johansson",
+  "birth_year": 1984,
+  "birth_name": "Scarlett Ingrid Johansson",
+  "marriages": 3,
+  "spouse_raw": "{{ubl|{{marriage|[[Ryan Reynolds]]|2008|2011|end=divorced}}|{{marriage|Romain Dauriac|2014|2017|end=divorced}}|{{marriage|[[Colin Jost]]|2020}}}}",
+  "active_from": 1994,
+  "films": 72,
+  "films_src": "Scarlett Johansson on screen and stage / Film"
+ },
+ "Keanu Reeves": {
+  "title": "Keanu Reeves",
+  "birth_year": 1964,
+  "birth_name": "Keanu Charles Reeves",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1984,
+  "films": 90,
+  "films_src": "Keanu Reeves filmography / Film"
+ },
+ "Jennifer Lopez": {
+  "title": "Jennifer Lopez",
+  "birth_year": 1969,
+  "birth_name": "Jennifer Lynn Lopez",
+  "marriages": 4,
+  "spouse_raw": "{{unbulleted list | {{marriage|Ojani Noa|1997|1998|end=divorced}} | {{marriage|Cris Judd|2001|2003|end=divorced}} | {{marriage|[[Marc Anthony]]|2004|2014|end=di",
+  "active_from": 1989,
+  "films": 44,
+  "films_src": "Jennifer Lopez filmography / Film"
+ },
+ "Morgan Freeman": {
+  "title": "Morgan Freeman",
+  "birth_year": 1937,
+  "birth_name": "| birth_date         =",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list|{{marriage|Jeanette Adair Bradshaw|1967|1979|end=divorced}}|{{marriage|Myrna Colley-Lee|1984|2010|end=divorced}}}}",
+  "active_from": 1963,
+  "films": 102,
+  "films_src": "Morgan Freeman on screen and stage / Film"
+ },
+ "Samuel L. Jackson": {
+  "title": "Samuel L. Jackson",
+  "birth_year": 1948,
+  "birth_name": "Samuel Leroy Jackson",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[LaTanya Richardson Jackson|LaTanya Richardson]]|1980}}",
+  "active_from": 1972,
+  "films": 155,
+  "films_src": "List of Samuel L. Jackson performances / Film"
+ },
+ "Dwayne Johnson": {
+  "title": "Dwayne Johnson",
+  "birth_year": 1972,
+  "birth_name": "Dwayne Douglas Johnson",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list|{{marriage|[[Dany Garcia]]|1997|2008|end=divorced}}|{{marriage|Lauren Hashian|2019}}}}",
+  "active_from": 1996,
+  "films": 56,
+  "films_src": "Dwayne Johnson filmography / Film"
+ },
+ "Sandra Bullock": {
+  "title": "Sandra Bullock",
+  "birth_year": 1964,
+  "birth_name": "Sandra Annette Bullock",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Jesse James (television personality)|Jesse James]]|July 26, 2005|June 28, 2010|end=divorced}}",
+  "active_from": 1987,
+  "films": 54,
+  "films_src": "Sandra Bullock filmography / Film"
+ },
+ "Robert De Niro": {
+  "title": "Robert De Niro",
+  "birth_year": 1943,
+  "birth_name": "Robert Anthony De Niro",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|[[Diahnne Abbott]]|1976|1988|reason=divorced}}|{{marriage|[[Grace Hightower]]|1997|2018|end=separated}}}}",
+  "active_from": 1963,
+  "films": 113,
+  "films_src": "Robert De Niro filmography / Film"
+ },
+ "Harrison Ford": {
+  "title": "Harrison Ford",
+  "birth_year": 1942,
+  "birth_name": "",
+  "marriages": 3,
+  "spouse_raw": "{{unbulleted list| {{marriage|Mary Marquardt|1964|1979|end=divorced}} | {{marriage|[[Melissa Mathison]]|1983|2004|end=divorced}} | {{marriage|[[Calista Flockhar",
+  "active_from": 1964,
+  "films": 62,
+  "films_src": "Harrison Ford filmography / Film"
+ },
+ "Halle Berry": {
+  "title": "Halle Berry",
+  "birth_year": 1966,
+  "birth_name": "Maria Halle Berry",
+  "marriages": 3,
+  "spouse_raw": "{{unbulleted list|{{marriage|[[David Justice]]|1993|1997|end=divorced}}|{{marriage|[[Eric Benét]]|2001|2005|end=divorced}}|{{marriage|[[Olivier Martinez]]|2013|",
+  "active_from": 1989,
+  "films": 48,
+  "films_src": "Halle Berry / Filmography (first table)"
+ },
+ "Jackie Chan": {
+  "title": "Jackie Chan",
+  "birth_year": 1954,
+  "birth_name": "Chan Kong-sang",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Joan Lin]]|1982}}",
+  "active_from": 1959,
+  "films": 192,
+  "films_src": "Jackie Chan filmography / As actor (first table)"
+ },
+ "Kate Winslet": {
+  "title": "Kate Winslet",
+  "birth_year": 1975,
+  "birth_name": "Kate Elizabeth Winslet",
+  "marriages": 3,
+  "spouse_raw": "{{ubl|{{marriage|[[Jim Threapleton]]|1998|2001|end=divorced}}|{{marriage|[[Sam Mendes]]|2003|2011|end=divorced}}|{{marriage|Edward Abel Smith{{efn|name=ned|Abel",
+  "active_from": 1991,
+  "films": 58,
+  "films_src": "List of Kate Winslet performances / Film"
+ },
+ "Jennifer Aniston": {
+  "title": "Jennifer Aniston",
+  "birth_year": 1969,
+  "birth_name": "Jennifer Joanna Aniston",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list|{{marriage|[[Brad Pitt]]|2000|2005|end=divorced}}|{{marriage|[[Justin Theroux]]|2015|2018|end=divorced}}}}<!-- This is the correct formatting ",
+  "active_from": 1987,
+  "films": 49,
+  "films_src": "List of Jennifer Aniston performances / Film"
+ },
+ "George Clooney": {
+  "title": "George Clooney",
+  "birth_year": 1961,
+  "birth_name": "George Timothy Clooney",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|[[Talia Balsam]]<br>|1989|1993|end=divorced}}|{{marriage|[[Amal Clooney|Amal Alamuddin]]<br>|September 27, 2014}}}}",
+  "active_from": 1978,
+  "films": 56,
+  "films_src": "George Clooney filmography / Film"
+ },
+ "Arnold Schwarzenegger": {
+  "title": "Arnold Schwarzenegger",
+  "birth_year": 1947,
+  "birth_name": "Arnold Alois Schwarzenegger",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Maria Shriver]]|1986|2021|end=div}}",
+  "active_from": null,
+  "films": 56,
+  "films_src": "Arnold Schwarzenegger filmography / Film"
+ },
+ "Michelle Yeoh": {
+  "title": "Michelle Yeoh",
+  "birth_year": 1962,
+  "birth_name": "Michelle Yeoh Choo Kheng",
+  "marriages": 2,
+  "spouse_raw": "{{Plainlist| * {{marriage|[[Dickson Poon]]|1988|1992|end=divorced}} * {{marriage|[[Jean Todt]]|2023}} }}",
+  "active_from": 1983,
+  "films": 60,
+  "films_src": "List of Michelle Yeoh performances / Film (first table)"
+ },
+ "Ryan Reynolds": {
+  "title": "Ryan Reynolds",
+  "birth_year": 1976,
+  "birth_name": "Ryan Rodney Reynolds",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list| {{marriage|[[Scarlett Johansson]]|2008|2011|end=divorced}} | {{marriage|[[Blake Lively]]|2012}}}}",
+  "active_from": 1991,
+  "films": 71,
+  "films_src": "Ryan Reynolds filmography / Film"
+ },
+ "Margot Robbie": {
+  "title": "Margot Robbie",
+  "birth_year": 1990,
+  "birth_name": "Margot Elise Robbie",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Tom Ackerley]]|2016}}",
+  "active_from": 2008,
+  "films": 39,
+  "films_src": "Margot Robbie filmography / Film"
+ },
+ "Zendaya": {
+  "title": "Zendaya",
+  "birth_year": 1996,
+  "birth_name": "Zendaya Maree Stoermer Coleman",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Tom Holland]]|2026}}",
+  "active_from": 2004,
+  "films": 18,
+  "films_src": "Zendaya / Filmography"
+ },
+ "Will Smith": {
+  "title": "Will Smith",
+  "birth_year": 1968,
+  "birth_name": "Willard Carroll Smith&nbsp;II<!--Nbsp needed for mobile devices-->",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list|{{marriage|Sheree Zampino|May 9, 1992|1995|end=divorced}} |{{marriage|[[Jada Pinkett Smith]]|1997|2016|end=separated}} }}",
+  "active_from": 1985,
+  "films": 50,
+  "films_src": "Will Smith filmography / Film"
+ },
+ "Viola Davis": {
+  "title": "Viola Davis",
+  "birth_year": 1965,
+  "birth_name": "",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Julius Tennon|2003}}",
+  "active_from": 1988,
+  "films": 54,
+  "films_src": "Viola Davis on screen and stage / Film"
+ }
+}
