@@ -64,6 +64,21 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .turn.lost{background:#7a2a2a;color:#fff}
 .turn.tie{background:var(--tie);color:#3a2600}
 .waitnext{font-weight:800}
+.dice{display:flex;justify-content:center;gap:34px;flex-basis:100%;margin:2px 0 6px}
+.dice div{display:grid;justify-items:center;gap:2px}
+.dice small{font-weight:800;color:var(--soft)}
+.die{font-style:normal;font-size:74px;line-height:1;color:#fff;animation:dieroll 1.3s cubic-bezier(.3,1.4,.5,1) both}
+.die.d2{animation-duration:1.5s}
+.dres{animation:dres .3s 1.5s both}
+@keyframes dieroll{0%{transform:rotate(-540deg) scale(.4);opacity:.2}70%{transform:rotate(20deg) scale(1.15);opacity:1}100%{transform:none}}
+@keyframes dres{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.die,.dres{animation:none}}
+.card.blockable .st{cursor:pointer}
+.card.blockable .st:hover{border-color:var(--sky);background:#e3efff}
+.card.blockable{box-shadow:0 0 0 3px var(--sky)}
+.st.blk{background:repeating-linear-gradient(45deg,#d9d2c4 0 8px,#cfc7b6 8px 16px);color:#6b6457}
+.st.blk b{text-decoration:line-through}
+.bkt{font-style:normal;font-size:11px;font-weight:800;background:#3a2a4a;color:#fff;border-radius:99px;padding:1px 7px;margin-left:4px;text-transform:uppercase}
 .turn.wait{background:#3f2450;color:var(--soft);border:2px dashed #6b4a7d}
 @keyframes turnpop{from{box-shadow:0 0 0 3px #35b87755}to{box-shadow:0 0 0 8px #35b87722}}
 @media(prefers-reduced-motion:reduce){.turn.me{animation:none}}
@@ -232,6 +247,8 @@ details li{margin:4px 0}
       <li><b>Double</b>: raise the stakes. Win the round and you take one extra card from their pile; lose and they take one from yours.</li>
       <li><b>Win streak</b>: every 3 rounds in a row earns a random extra power-up. The gold dots show your streak.</li>
       <li><b>Play online</b>: tap Play online, create a room and share the invite link with a friend on another phone. The phones connect directly to each other, so keep the game open on both: if either phone locks or loses its connection, the online game ends. The host chooses the category and settings. After each round, the winner taps Next round.</li>
+      <li><b>Dice roll</b>: every new game starts with both players rolling a die. The higher roll picks first.</li>
+      <li><b>Block</b>: when it’s the other player’s turn, tap one stat on your own card to block it for that round. They then have to pick a different stat. You get 5 blocks per game, one per round. Each turn starts with a 2-second head start for the blocker, then it’s a race. The computer blocks too. Blocking is not available in 2 players on one device.</li>
       <li><b>Blitz</b>: with a timer on, run out of time and a random stat is picked for you.</li>
       <li><b>Special cards</b>: when a game starts, one random card becomes the <b>Legendary</b>, and it stays the same card for that game. When the <b>other</b> player picks a stat against it, the picker loses the round automatically and the turn passes to the Legendary’s owner. It can do this <b>twice per game</b>: after the first time it <b>switches sides</b> (it is shuffled into the loser’s pile, never on top) so they can use it once to turn the tide; after the second time it becomes a normal card. When its owner is the one picking, it is a normal card and must win on its stats (the card then says “Off this round”). Each game also deals 4 <b>Reverse</b> (when the other player picks against it, it flips their call from Higher to Lower or back), 4 <b>Shield</b> (if it loses, it goes back to its owner, but only once: then it’s a normal card), 2 <b>Immune</b> (the Legendary can’t auto-win against it; the round is played on stats) and 2 <b>Treasure</b> (whoever wins the round gets a free power-up). A 16-card deal has fewer. No card gets two specials. Peek shows whether the hidden card is special. Turn them off in Settings.</li>
       <li><b>Taunt</b>: tap Taunt to send a message bubble. Edit the six messages to say anything you like; they are saved on this device.</li>
@@ -370,7 +387,7 @@ for(const key of ORDER){
     return v=>{let below=0,eq=0;for(const x of vals){if(x<v)below++;else if(x===v)eq++}return (below+eq/2)/vals.length};
   });
 }
-let turnKey='',S=null,cpuT=0,deckKey='animals',tauntFor=0;
+let turnKey='',diceT=0,blkT=0,lockWas=false,S=null,cpuT=0,deckKey='animals',tauntFor=0;
 const names=()=>S.mode==='cpu'?['You','Computer']:S.mode==='net'?['You',S.names[1]]:['Player 1','Player 2'];
 const solo=()=>S.mode!=='pvp';
 const oppN=()=>S.mode==='net'?names()[1]:'the computer';
@@ -382,6 +399,8 @@ const D=()=>DECKS[S.deck];
 const card=i=>D().cards[i];
 const pwTotal=i=>S.pw[i].peek+S.pw[i].swap+S.pw[i].dbl;
 const myTurn=()=>S.phase==='choose'&&human(S.turn);
+// head start: for 2 seconds after a turn begins the picker can’t pick yet, so the other player has a fair chance to block
+const locked=()=>S.phase==='choose'&&!!S.lock&&Date.now()<S.lock;
 
 // toast and speech bubbles
 let toastT=0,tq=[],tbusy=false;const bubT=[0,0];
@@ -393,7 +412,7 @@ function cpuSay(kind,p){if(S.mode!=='cpu'||mute||Math.random()>p)return;setTimeo
 function renderDecks(){
   $('decks').innerHTML=ORDER.map(k=>`<option value="${k}"${k===deckKey?' selected':''}>${DECKS[k].name} (${DECKS[k].cards.length} cards)</option>`).join('');$('decks').style.setProperty('--c',DECKS[deckKey].color);
 }
-function startTimer(){S.deadline=S.blitz&&(myTurn()||(S.mode==='net'&&S.phase==='choose'))?Date.now()+S.blitz*1000:0}
+function startTimer(){S.deadline=S.blitz&&(myTurn()||(S.mode==='net'&&S.phase==='choose'))?Math.max(Date.now(),S.lock||0)+S.blitz*1000:0}
 // one random Legendary for the whole game (plus other specials when chosen)
 function dealSpecials(ids){
   S.sp={};S.legUses=0;
@@ -409,17 +428,44 @@ function dealSpecials(ids){
 }
 function newGame(){
   if(isGuest()){if(S&&S.phase==='over')netSend({a:'again'});else toast('Only the host can deal a new game');return}
-  clearTimeout(cpuT);tq=[];
+  clearTimeout(cpuT);clearTimeout(diceT);clearTimeout(blkT);tq=[];
   const d=DECKS[deckKey],pool=d.cards.map((c,i)=>i);
   for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
   let n=Math.min(+$('size').value,pool.length);n-=n%2;
   S={dir:'hi',deck:deckKey,mode:isHost()?'net':$('mode').value,names:isHost()?[NET.name,NET.opp]:null,size:+$('size').value,max:+$('len').value,blitz:+$('blitz').value,
-     decks:[[],[]],pot:[],turn:Math.random()<.5?0:1,phase:'choose',round:1,pick:null,res:null,log:[],winner:null,
+     decks:[[],[]],pot:[],turn:0,phase:'dice',dice:[1,1],blocks:[5,5],blk:null,lock:0,round:1,pick:null,res:null,log:[],winner:null,
      pw:[{peek:1,swap:1,dbl:1},{peek:1,swap:1,dbl:1}],streak:[0,0],armed:null,dbl:false,peek:false,cpuSwapped:false,deadline:0,peekGot:[1,1],fxKey:''};
   const hand=pool.slice(0,n);hand.forEach((c,i)=>S.decks[i%2].push(c));
   S.specials=$('specials').value;dealSpecials(hand);
-  if(S.mode==='pvp')S.phase='hand';
-  startTimer();render();cpuSay('start',.7);cpuMaybe();
+  // both players roll a die: the higher roll picks first
+  do{S.dice=[1+Math.floor(Math.random()*6),1+Math.floor(Math.random()*6)]}while(S.dice[0]===S.dice[1]);
+  S.turn=S.dice[0]>S.dice[1]?0:1;
+  render();diceT=setTimeout(endDice,3000);
+}
+function endDice(){
+  if(!S||S.phase!=='dice'||isGuest())return;
+  S.phase=S.mode==='pvp'?'hand':'choose';beginTurn();render();cpuSay('start',.7);cpuMaybe();
+}
+// start of a turn: clear the block, give the other player a 2-second head start to block, and let the computer block sometimes
+function beginTurn(){
+  S.blk=null;clearTimeout(blkT);
+  S.lock=S.phase==='choose'&&S.mode!=='pvp'&&S.blocks[1-S.turn]>0?Date.now()+2000:0;
+  startTimer();
+  if(S.mode==='cpu'&&S.phase==='choose'&&S.turn===0&&S.blocks[1]>0&&Math.random()<.4){
+    const r=S.round;blkT=setTimeout(()=>{if(S&&S.mode==='cpu'&&S.round===r)doBlock(1,Math.floor(Math.random()*D().stats.length))},500+Math.random()*1900);
+  }
+}
+// block: the waiting player locks one stat for this round (5 per game). by = the player who blocks
+function doBlock(by,i){
+  if(S.phase!=='choose'||S.mode==='pvp'||by===S.turn||S.blk!=null||!(S.blocks[by]>0)||!D().stats[i])return;
+  S.blk=i;S.blocks[by]--;
+  toastP(v=>`${v.you(by)?'You':v.N[by]} blocked ${D().stats[i].k}!`);
+  render();
+}
+function block(i){
+  if(S.phase!=='choose'||S.mode==='pvp'||S.turn===0||S.blk!=null||!(S.blocks[0]>0))return;
+  if(isGuest())return netSend({a:'blk',i,r:S.round});
+  doBlock(0,i);
 }
 
 // powers
@@ -444,7 +490,7 @@ function usePower(k,remote){
 }
 // tap a stat, then choose Higher or Lower in a pop-up
 let hlStat=-1;
-function pick(i){if(myTurn())openHL(i)}
+function pick(i){if(myTurn()&&!locked()&&i!==S.blk)openHL(i)}
 function openHL(i){
   hlStat=i;const st=D().stats[i],v=card(S.decks[S.turn][0])[2+i];
   $('hlT').textContent=st.k;
@@ -456,6 +502,7 @@ function markSel(){document.querySelectorAll('.card .st').forEach(el=>el.classLi
 function closeHL(){hlStat=-1;$('hl').classList.add('hidden');markSel()}
 function chooseHL(dir){const i=hlStat;closeHL();if(i>=0&&myTurn())doPick(i,dir)}
 function doPick(si,dir){
+  if(si===S.blk||(S.lock&&Date.now()<S.lock-250))return;
   if(isGuest()){S.deadline=0;netSend({a:'pick',i:si,dir:dir||S.dir,r:S.round});return}
   dir=dir||S.dir;S.dir=dir;S.deadline=0;
   const st=D().stats[si],a=card(S.decks[0][0])[2+si],b=card(S.decks[1][0])[2+si];
@@ -477,7 +524,7 @@ function options(c){
 }
 function cpuPick(){
   if(S.phase!=='choose'||human(S.turn))return;
-  const p=S.pw[1],mine=card(S.decks[1][0]),opts=options(mine),best=opts[0];
+  const p=S.pw[1],mine=card(S.decks[1][0]),opts=options(mine).filter(o=>o.i!==S.blk),best=opts[0];
   if(!S.cpuSwapped&&p.swap>0&&best.v<.6&&S.decks[1].length>1){
     p.swap--;S.cpuSwapped=true;S.decks[1].push(S.decks[1].shift());toast('Computer used Swap');render();
     cpuT=setTimeout(cpuPick,1100);return;
@@ -491,7 +538,7 @@ function cpuPick(){
   let pickO=best,bv=-1;for(const o of opts){const x=o.v+Math.random()*.15;if(x>bv){bv=x;pickO=o}}
   doPick(pickO.i,pickO.d);
 }
-function cpuMaybe(){clearTimeout(cpuT);if(S.mode==='cpu'&&S.phase==='choose'&&!human(S.turn))cpuT=setTimeout(cpuPick,1300)}
+function cpuMaybe(){clearTimeout(cpuT);if(S.mode==='cpu'&&S.phase==='choose'&&!human(S.turn))cpuT=setTimeout(cpuPick,S.lock?2700:1300)}
 // online, the round's winner taps Next round (after a tie, the player who picked)
 const nextBy=()=>S.res>=0?S.res:S.by;
 function cont(remote){
@@ -521,14 +568,15 @@ function cont(remote){
     S.phase='over';S.winner=n0===n1?-1:n0>n1?0:1;
     if(S.winner===1)cpuSay('gameWin',1);else if(S.winner===0)cpuSay('gameLose',1);
   }else S.phase=(S.mode==='pvp'&&S.turn!==prev)?'hand':'choose';
-  startTimer();render();cpuMaybe();
+  beginTurn();render();cpuMaybe();
 }
 
 function rowsHTML(c,i,hide){
   return D().stats.map((st,n)=>{
     let cls='';if(S.pick===n)cls=S.res<0?'tie':S.res===i?'win':'lose';
+    const bk=S.blk===n&&(S.phase==='choose'||S.phase==='reveal');if(bk)cls+=' blk';
     const p=hide?0:INFO[S.deck][n](c[2+n]);
-    return `<li><button class="st ${cls}" data-i="${n}" tabindex="${hide?-1:0}"><span>${n+1}. ${esc(st.k)}</span><b>${hide?'?':esc(fmt(st,c[2+n]))}</b><span class="bar"><i style="width:${hide?0:Math.max(4,Math.round(p*100))}%"></i></span></button></li>`}).join('');
+    return `<li><button class="st ${cls}" data-i="${n}" tabindex="${hide?-1:0}"><span>${n+1}. ${esc(st.k)}${bk?' <em class="bkt">Blocked</em>':''}</span><b>${hide?'?':esc(fmt(st,c[2+n]))}</b><span class="bar"><i style="width:${hide?0:Math.max(4,Math.round(p*100))}%"></i></span></button></li>`}).join('');
 }
 function spHTML(id,owner){const t=sp(id);if(!t)return '';const x=SP[t],rule=t==='legend'&&(S.legUses||0)>=1?'Last use: wins automatically when the other player picks':x.r;
   // Legendary and Reverse do nothing when their owner is the one picking
@@ -549,10 +597,11 @@ function cardHTML(i){
       return `<div class="card peekcard ${sp(id)?'sp-'+sp(id):''} ${S.flipOpp?'flip':''}"><div class="head"><span class="nm">${esc(c[1])}</span><span class="num">Peek</span></div>${spHTML(id)}<div class="ph">${img}</div><ul>${rowsHTML(c,i,true)}</ul></div>`;
     return `<div class="back"><span>What’s<br>the<br>Fact?!</span></div>`;
   }
-  const canPick=myTurn()&&i===S.turn;
+  const canPick=myTurn()&&i===S.turn&&!locked();
+  const canBlk=solo()&&S.phase==='choose'&&i===0&&S.turn!==0&&S.blk==null&&S.blocks[0]>0;
   const credit=!cr&&d.src?`<a class="cred" href="${esc(d.src+encodeURIComponent(c[0].replace(/ /g,'_')))}" target="_blank" rel="noopener">Stats: Narutopedia, CC BY-SA</a>`:cr?`<a class="cred" href="${esc(cr.page)}" target="_blank" rel="noopener" title="${esc((cr.artist||'Unknown')+', '+cr.license)}">${S.deck==='naruto'||S.deck==='potter'?'Picture & stats':'Photo'}: ${esc(cr.artist||'Wikimedia Commons')}${cr.license?', '+esc(cr.license):''}</a>`:'';
   const fl=(mine&&S.flipMine)||(!mine&&S.flipOpp);
-  return `<div class="card ${canPick?'pick':''} ${fl?'flip':''} ${sp(id)?'sp-'+sp(id):''}">
+  return `<div class="card ${canPick?'pick':''} ${canBlk?'blockable':''} ${fl?'flip':''} ${sp(id)?'sp-'+sp(id):''}">
     <div class="head"><span class="nm">${esc(c[1])}</span><span class="num" title="Card ${d.cards.indexOf(c)+1} of ${d.cards.length}">${lab(d.cards.indexOf(c))}</span></div>${spHTML(id,i)}
     <div class="ph">${img}</div><ul>${rowsHTML(c,i,false)}</ul><p class="fact">${esc(c[c.length-1])}</p>${credit}</div>`;
 }
@@ -606,8 +655,10 @@ function render(){
   const tk=S.phase==='choose'?S.round+':'+S.turn:'';
   if(S.mode==='net'&&tk&&tk!==turnKey&&myTurn()&&navigator.vibrate)try{navigator.vibrate(120)}catch(e){}
   turnKey=tk;
-  $('call').innerHTML=myTurn()?`<strong class="turn me">${solo()?'Your turn':esc(N[S.turn])+'’s turn'}</strong><span>Tap a stat, then choose Higher or Lower</span>`
-    :S.phase==='choose'?`<strong class="turn wait">${esc(N[S.turn])}’s turn</strong><span>${S.mode==='net'?'Wait for their pick':'Thinking…'}</span>`
+  const DIE=['','⚀','⚁','⚂','⚃','⚄','⚅'],bkN=S.blk!=null?esc(D().stats[S.blk].k):'';
+  $('call').innerHTML=S.phase==='dice'?`<div class="dice"><div><i class="die">${DIE[S.dice[0]]}</i><small>${esc(solo()?'You':N[0])}</small></div><div><i class="die d2">${DIE[S.dice[1]]}</i><small>${esc(N[1])}</small></div></div><strong class="turn ${solo()&&S.turn!==0?'wait':'me'} dres">${solo()&&S.turn===0?'You go first!':esc(N[S.turn])+' goes first'}</strong>`
+    :myTurn()?`<strong class="turn me">${solo()?'Your turn':esc(N[S.turn])+'’s turn'}</strong><span>${bkN?bkN+' is blocked. Pick another stat':locked()?'Get ready… the other player may block one stat':'Tap a stat, then choose Higher or Lower'}</span>`
+    :S.phase==='choose'?`<strong class="turn wait">${esc(N[S.turn])}’s turn</strong><span>${bkN?'You blocked '+bkN:solo()&&S.blocks[0]>0?`Quick: tap one of your stats to block it (${S.blocks[0]} block${S.blocks[0]===1?'':'s'} left)`:S.mode==='net'?'Wait for their pick':'Thinking…'}</span>`
     :S.phase==='reveal'?`<strong class="turn ${S.res<0?'tie':solo()&&S.res===0?'me':solo()?'lost':'me'}">${S.res<0?'It’s a tie!':solo()&&S.res===0?'You won this round!':esc(N[S.res])+' won this round'}</strong><span>${who} call:</span><b>${hi?'Higher wins':'Lower wins'}${S.dbl?' · Double':''}</b>`:'';
   if(myTurn()){
     const p=S.pw[S.turn];
@@ -629,18 +680,20 @@ function render(){
   $('handT').textContent=`${N[S.turn]}’s turn`;
   $('note').textContent=D().name+' figures: '+D().note;
   $('log').innerHTML=S.log.slice(0,30).map(t=>`<li>${esc(t)}</li>`).join('');
-  if(hlStat>=0){if(myTurn())markSel();else closeHL()}
+  if(hlStat>=0){if(myTurn()&&hlStat!==S.blk)markSel();else closeHL()}
   checkLegendFx();
   if(S.mode!=='net')store.set('fdGame',S);
-  else if(isHost())netSend({t:'state',S,left:S.deadline?S.deadline-Date.now():0});
+  else if(isHost())netSend({t:'state',S,left:S.deadline?S.deadline-Date.now():0,lockLeft:S.lock?S.lock-Date.now():0});
 }
+// when the 2-second head start ends, redraw so the picker’s stats become tappable
+setInterval(()=>{if(!S)return;const l=locked();if(lockWas&&!l&&S.phase==='choose'){lockWas=false;render()}else lockWas=l},100);
 // blitz timer
 setInterval(()=>{
   if(!S||!S.deadline||!myTurn())return;
   const left=S.deadline-Date.now(),tot=S.blitz*1000;
   $('tbar').style.width=Math.max(0,left/tot*100)+'%';$('tnum').textContent=Math.max(0,Math.ceil(left/1000))+' s';
   $('timer').classList.toggle('low',left<3000);
-  if(left<=0){const i=hlStat>=0?hlStat:Math.floor(Math.random()*D().stats.length),d=Math.random()<.5?'hi':'lo';toast(hlStat>=0?'Time’s up! A random call was made':'Time’s up! A random stat and call were picked');closeHL();doPick(i,d)}
+  if(left<=0){const ok=D().stats.map((_,k)=>k).filter(k=>k!==S.blk),i=hlStat>=0&&hlStat!==S.blk?hlStat:ok[Math.floor(Math.random()*ok.length)],d=Math.random()<.5?'hi':'lo';toast(hlStat>=0?'Time’s up! A random call was made':'Time’s up! A random stat and call were picked');closeHL();doPick(i,d)}
 },100);
 
 // taunt menu
@@ -666,6 +719,7 @@ document.addEventListener('click',e=>{
   const tb=t.closest('[data-taunt]');if(tb)return openTaunts(+tb.dataset.taunt);
   const sy=t.closest('[data-say]');if(sy){say(tauntFor,taunts[+sy.dataset.say]);netSend({t:'say',m:taunts[+sy.dataset.say]});closeTaunts();cpuSay('reply',.45);return}
   const b=t.closest('.st');if(b&&b.closest('.card.pick'))return pick(+b.dataset.i);
+  if(b&&b.closest('.card.blockable'))return block(+b.dataset.i);
   if(t.id==='next')cont();
   if(t.id==='again'||t.id==='new')newGame();
   if(t.id==='ready'){S.phase='choose';startTimer();render()}
@@ -820,11 +874,12 @@ function netMsg(m){
   else if(m.a==='pw'){if(m.r===S.round&&['peek','swap','dbl'].includes(m.k))usePower(m.k,true)}
   else if(m.a==='next'){if(S.phase==='reveal'&&m.r===S.round)cont(true)}
   else if(m.a==='again'){if(S.phase==='over')newGame()}
+  else if(m.a==='blk'){if(m.r===S.round)doBlock(1,m.i)}
 }
 // guest: take the host's state and turn it around so that “you” are always player 0
 function netState(m){
   const st=m.S;if(!DECKS[st.deck]||!st.decks||!st.names)return;
-  st.decks.reverse();st.pw.reverse();st.streak.reverse();st.peekGot.reverse();st.names.reverse();
+  st.decks.reverse();st.pw.reverse();if(st.blocks)st.blocks.reverse();if(st.dice)st.dice.reverse();st.lock=m.lockLeft>0?Date.now()+m.lockLeft:0;st.streak.reverse();st.peekGot.reverse();st.names.reverse();
   st.turn=1-st.turn;if(st.by!=null)st.by=1-st.by;if(st.res!=null&&st.res>=0)st.res=1-st.res;if(st.winner!=null&&st.winner>=0)st.winner=1-st.winner;
   const gf=st.gf||{};delete st.gf;st.flipMine=!!gf.mine;st.flipOpp=st.phase==='reveal'?!!st.flipOpp:!!gf.opp;
   st.fxKey=S&&S.mode==='net'?S.fxKey:'';st.deadline=m.left>0?Date.now()+m.left:0;
@@ -864,7 +919,7 @@ function boot(data){
   const saved=data&&data.decks?data:store.get('fdGame',null);
   if(saved&&saved.decks&&DECKS[saved.deck]&&saved.pw&&saved.mode!=='net'){
     S=saved;deckKey=S.deck;$('mode').value=S.mode;$('len').value=String(S.max);$('blitz').value=String(S.blitz||0);if(S.size)$('size').value=String(S.size);
-    S.peekGot=S.peekGot||[1,1];if(S.specials)$('specials').value=S.specials;
+    S.peekGot=S.peekGot||[1,1];S.blocks=S.blocks||[5,5];S.lock=0;if(S.phase==='dice')S.phase=S.mode==='pvp'?'hand':'choose';if(S.specials)$('specials').value=S.specials;
     // a game saved before special cards existed gets its Legendary now
     if(!S.sp){S.specials=$('specials').value;dealSpecials(S.decks[0].concat(S.decks[1],S.pot))}
     S.flipMine=S.flipOpp=false;startTimer();renderDecks();render();cpuMaybe();
