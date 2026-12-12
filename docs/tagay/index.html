@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kwentong Tagay</title>
+<meta name="claude:search" content="A pass-the-phone party game for old friends at a drinking session. Spin the bottle on a long folding table to pick who tells a throwback story, then play rounds like true-or-embellished, guess-the-year, who-among-us and throwback trivia, with points and a forfeit tracker. Written in Taglish, drawn as a night garage table with string lights, a pink lamp, monobloc chairs, red cups, chips and an ice tub. Friends can add a photo to each seat. Like spin the bottle mixed with storytelling and party trivia games.">
+<meta name="theme-color" content="#0d2b22">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d2b22;--bg2:#143b2f;--bg3:#1b4a3b;--line:rgba(255,255,255,.14);--ink:#f5f0e4;--dim:#b8c8bd;--sun:#ffd35a;--sund:#f0b92a;--red:#e8452f;--redd:#b8301f}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+h1,h2,.disp{font-family:Bungee,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+p{margin:0 0 .7em}
+
+/* string lights */
+.lights{height:30px;position:relative;background:linear-gradient(var(--bg),var(--bg))}
+.lights::before,.lights::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20px 13px,var(--sun) 0 5px,rgba(255,211,90,.25) 6px 10px,transparent 11px) 0 0/80px 30px repeat-x,radial-gradient(circle at 60px 17px,#ff7a5c 0 5px,rgba(255,122,92,.22) 6px 10px,transparent 11px) 0 0/80px 30px repeat-x}
+.lights::after{background:radial-gradient(circle at 60px 17px,#fff3cf 0 5px,rgba(255,243,207,.25) 6px 10px,transparent 11px) 0 0/80px 30px repeat-x;animation:tw 2.6s ease-in-out infinite alternate}
+.lights span{position:absolute;left:0;right:0;top:6px;height:12px;border-top:1.5px solid #071a14;border-radius:50%/0 0 100% 100%;background:transparent}
+@keyframes tw{from{opacity:0}to{opacity:1}}
+
+header{display:flex;align-items:center;gap:10px;padding:4px max(4vw,16px) 10px;border-bottom:1px solid var(--line)}
+.brand{flex:1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand b{font-family:Bungee,sans-serif;font-weight:400;color:var(--sun);font-size:20px;line-height:1}
+.brand small{color:var(--dim);font-size:14px}
+.hb{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);font-size:15px;font-weight:600}
+.hb:hover{border-color:var(--sun)}
+.hide{display:none!important}
+
+#app{display:grid;grid-template-columns:minmax(0,1fr)}
+#stage{position:relative;display:grid;place-items:center;padding:8px 8px 0;background:radial-gradient(ellipse 60% 26% at 50% 0,rgba(255,84,200,.32),transparent),radial-gradient(closest-side at 50% 50%,#22604c,var(--bg) 92%)}
+#stage svg{width:min(100%,46vh,560px);height:auto;display:block;touch-action:manipulation}
+#panel{padding:18px max(4vw,16px) 40px;max-width:640px;width:100%;margin:0 auto}
+@media(min-width:880px){
+  html,body{overflow:hidden}
+  body{display:flex;flex-direction:column}
+  #app{flex:1;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:0}
+  #stage{padding:16px}
+  #stage svg{width:min(100%,82vh,760px)}
+  #panel{overflow-y:auto;max-width:none;padding:28px 36px 40px;border-left:1px solid var(--line);background:var(--bg2)}
+}
+
+/* panel bits */
+.mode{display:inline-block;margin:0 0 10px;padding:4px 12px;border-radius:999px;background:var(--bg3);color:var(--sun);font-weight:700;font-size:14px}
+#panel h1{font-size:clamp(36px,6vw,52px);color:var(--sun)}
+#panel h2{font-size:clamp(24px,3.6vw,32px);margin-bottom:10px}
+.lead{color:var(--dim);max-width:52ch}
+.prompt{font-size:clamp(22px,3vw,27px);font-weight:600;line-height:1.3;margin:6px 0 14px;padding:16px 18px;border-radius:14px;background:#f5ecd2;color:#1d1a12;box-shadow:0 6px 0 #0a2019}
+.note{color:var(--dim);font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{min-height:50px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--bg3);font-weight:600;font-size:16px}
+.btn:hover{border-color:var(--sun)}
+.btn.pri{background:var(--sun);border-color:var(--sun);color:#1d1a12}
+.btn.pri:hover{background:var(--sund)}
+.btn.big{min-height:62px;font-size:22px;padding:0 34px;font-family:Bungee,sans-serif;font-weight:400}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.verdict{display:grid;gap:10px;margin-top:8px}
+.verdict button{text-align:left;min-height:64px;padding:12px 18px;border-radius:14px;border:2px solid var(--line);background:var(--bg3);font-size:20px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.verdict small{font-weight:400;font-size:15px;color:var(--dim);text-align:right}
+.verdict .leg{border-color:var(--sun)}.verdict .leg:hover{background:#2d5a3c}
+.verdict .ulit{border-color:var(--red)}.verdict .ulit:hover{background:#4a2a22}
+.verdict button:hover{border-color:var(--ink)}
+.reveal{font-family:Bungee,sans-serif;font-size:clamp(44px,9vw,72px);line-height:1;color:var(--sun);margin:4px 0 10px}
+.reveal.no{color:var(--red)}
+
+/* hold-to-see */
+#hold{width:100%;min-height:150px;border-radius:16px;border:2px dashed var(--sun);background:var(--bg3);display:grid;place-items:center;padding:16px;text-align:center;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:none}
+#hold .s{display:none}
+#hold.on{border-style:solid;background:#f5ecd2;color:#1d1a12}
+#hold.on .s{display:block}#hold.on .h{display:none}
+#hold .s b{display:block;font-family:Bungee,sans-serif;font-weight:400;font-size:42px;line-height:1;margin-bottom:8px}
+#hold .s.t b{color:#1d6b4a}#hold .s.d b{color:var(--redd)}
+
+/* year stepper */
+.yr{display:flex;align-items:center;gap:14px;margin:10px 0}
+.yr button{width:58px;height:58px;border-radius:50%;border:1px solid var(--line);background:var(--bg3);font-size:28px;font-weight:700}
+.yr output{font-family:Bungee,sans-serif;font-size:56px;line-height:1;color:var(--sun);min-width:4ch;text-align:center}
+input[type=range]{width:100%;accent-color:var(--sun);height:44px}
+
+/* picker */
+.pick{display:grid;gap:8px;margin:12px 0}
+.prow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:8px 10px 8px 14px;border-radius:12px;background:var(--bg3)}
+.prow>span:first-child{flex:1 1 7em;font-weight:600;overflow-wrap:anywhere}
+.pchips{display:flex;flex-wrap:wrap;gap:6px}
+.pchips button{min-height:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:15px;font-weight:600}
+.pchips button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#1d1a12}
+.pchips button.pen[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+
+/* results */
+.res{margin:6px 0 16px;padding:12px 16px;border-radius:12px;background:var(--bg3);border-left:4px solid var(--sun)}
+.res p{margin:2px 0}
+.res .r{color:#ffb4a6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips button{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.lbl{display:block;font-weight:700;margin:22px 0 8px}
+
+/* setup */
+.since{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;font-size:20px;margin:12px 0 6px}
+#yr{width:5.2ch;font-family:Bungee,sans-serif;font-size:30px;color:var(--sun);background:transparent;border:0;border-bottom:2px solid var(--sun);padding:0 2px;text-align:center;-moz-appearance:textfield}
+#yr::-webkit-inner-spin-button{display:none}
+.tropa{display:grid;gap:8px}
+.tropa div{display:flex;gap:8px}
+.tropa input,textarea{flex:1;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg3);font-size:16px}
+.tropa input:focus,textarea:focus{border-color:var(--sun);outline:none}
+.x{flex:none;width:48px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:transparent;font-size:22px;color:var(--dim)}
+.x:hover{color:var(--red);border-color:var(--red)}
+textarea{width:100%;min-height:110px;resize:vertical;line-height:1.4}
+details{margin-top:18px}
+summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{flex:1 1 8em;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg3);font-weight:600;font-size:15px;padding:6px 10px}
+.seg button[aria-pressed=true]{background:var(--sun);color:#1d1a12;border-color:var(--sun)}
+.small{font-size:14px;color:var(--dim)}
+
+.ph{flex:none;width:48px;height:48px;border-radius:50%;border:2px dashed var(--line);background:var(--bg3);font-size:22px;color:var(--dim);padding:0;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph:hover{border-color:var(--sun)}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:10px}.who h2{margin:0!important}
+.av{flex:none;width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--sun)}
+/* sheets */
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(4,14,11,.72);display:grid;place-items:end center;padding:0}
+.sheet>div{width:min(640px,100%);max-height:92%;overflow-y:auto;background:var(--bg2);border-radius:20px 20px 0 0;padding:22px max(4vw,18px) 28px;border-top:3px solid var(--sun)}
+@media(min-width:700px){.sheet{place-items:center}.sheet>div{border-radius:20px}}
+.sheet h2{font-size:28px;margin-bottom:12px}
+.bars{display:grid;gap:10px;margin:8px 0 6px}
+.bar{display:grid;grid-template-columns:minmax(0,8em) minmax(0,1fr) auto;align-items:center;gap:10px}
+.bar>span:first-child{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar i{display:block;height:22px;border-radius:6px;background:var(--sun);min-width:4px}
+.bar em{font-style:normal;font-size:14px;color:var(--dim);white-space:nowrap}
+.bar em b{color:var(--ink);font-size:17px}
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:10px 0 18px}
+.aw{padding:14px 16px;border-radius:14px;background:var(--bg3)}
+.aw small{display:block;color:var(--dim);font-size:14px}
+.aw b{display:block;font-size:22px;color:var(--sun);overflow-wrap:anywhere}
+.aw span{font-size:14px;color:var(--dim)}
+.addp{display:flex;gap:8px;margin-top:8px}
+.addp input{flex:1;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg3);font-size:16px}
+
+/* countdown */
+#cd{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:rgba(13,43,34,.94)}
+#cd b{font-family:Bungee,sans-serif;font-weight:400;font-size:min(42vw,300px);line-height:1;color:var(--sun)}
+#cd b.w{font-size:min(20vw,160px);color:var(--red)}
+#cd b.go{animation:pop .7s ease-out}
+@keyframes pop{from{transform:scale(1.6);opacity:.2}to{transform:none;opacity:1}}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:600;max-width:calc(100% - 32px)}
+@media(prefers-reduced-motion:reduce){.lights::after,#cd b.go{animation:none}}
+</style>
+</head>
+<body>
+<div class="lights"><span></span></div>
+<header>
+  <div class="brand"><b>Kwentong Tagay</b><small id="sinceTag">tropa since 2003</small></div>
+  <button class="hb hide" id="bScore" type="button">Iskor</button>
+  <button class="hb hide" id="bEnd" type="button">Tapusin</button>
+</header>
+<div id="app">
+  <div id="stage">
+    <svg id="tbl" viewBox="-250 -262 500 524" role="img" aria-label="Mesa ng inuman: mahabang folding table, bote sa gitna, pulang baso at upuan ng bawat tropa sa paligid">
+      <defs>
+        <linearGradient id="gT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cdd2d4"/><stop offset="1" stop-color="#8b9295"/></linearGradient>
+        <linearGradient id="gG" x1="0" x2="1"><stop offset="0" stop-color="#0b4a31"/><stop offset=".45" stop-color="#2f9a66"/><stop offset="1" stop-color="#083a26"/></linearGradient>
+        <linearGradient id="gM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f2"/><stop offset="1" stop-color="#8d989a"/></linearGradient>
+        <radialGradient id="gL" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd35a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd35a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="chairs"></g>
+      <rect x="-82" y="-171" width="180" height="360" rx="14" fill="#000" opacity=".35"/>
+      <rect x="-90" y="-180" width="180" height="360" rx="14" fill="url(#gT)" stroke="#5c6467" stroke-width="5"/>
+      <rect x="-78" y="-168" width="156" height="336" rx="8" fill="none" stroke="#000" stroke-opacity=".08" stroke-width="2"/>
+      <line x1="-88" y1="0" x2="88" y2="0" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
+      <path d="M-80,60 L-80,-160 Q-80,-170 -70,-170 L40,-170" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+      <g id="cups"></g>
+      <!-- yelo -->
+      <g transform="translate(0 -128)">
+        <rect x="-30" y="-22" width="64" height="48" rx="10" fill="#000" opacity=".3"/>
+        <rect x="-34" y="-26" width="64" height="48" rx="10" fill="url(#gM)"/><rect x="-27" y="-19" width="50" height="34" rx="6" fill="#cfe3ea"/>
+        <g fill="#f7fdff" stroke="#9cc3d0" stroke-width="1"><rect x="-22" y="-14" width="12" height="12" rx="3" transform="rotate(12 -16 -8)"/><rect x="-6" y="-16" width="12" height="12" rx="3" transform="rotate(-18 0 -10)"/><rect x="8" y="-10" width="11" height="11" rx="3"/><rect x="-14" y="0" width="12" height="12" rx="3" transform="rotate(30 -8 6)"/><rect x="3" y="2" width="11" height="11" rx="3"/></g>
+              </g>
+      <!-- chichirya -->
+      <g transform="translate(0 124) rotate(-8)">
+        <rect x="-24" y="-28" width="52" height="62" rx="5" fill="#000" opacity=".3"/>
+        <path d="M-28,-30 L28,-30 L26,30 L-26,30 Z" fill="#f08a24"/>
+        <path d="M-28,-30 l7,-5 l7,5 l7,-5 l7,5 l7,-5 l7,5 l7,-5 l7,5" fill="#d9701a"/>
+        <circle cx="0" cy="2" r="13" fill="#ffd35a"/><path d="M-9,4 Q0,-8 9,4" fill="none" stroke="#c8371e" stroke-width="3"/>
+        <rect x="-22" y="-24" width="6" height="48" rx="3" fill="#fff" opacity=".25"/>
+              </g>
+      <!-- bote -->
+      <g id="bs" transform="translate(6 7)"><path d="M-18,66 Q-18,73 -11,73 L11,73 Q18,73 18,66 L18,-8 C18,-24 7,-30 7,-42 L7,-70 L-7,-70 L-7,-42 C-7,-30 -18,-24 -18,-8 Z" fill="#000" opacity=".35"/></g>
+      <g id="bt">
+        <path d="M-18,66 Q-18,73 -11,73 L11,73 Q18,73 18,66 L18,-8 C18,-24 7,-30 7,-42 L7,-70 L-7,-70 L-7,-42 C-7,-30 -18,-24 -18,-8 Z" fill="url(#gG)" stroke="#06301f" stroke-width="1.5"/>
+        <rect x="-18" y="6" width="36" height="44" fill="#f4e7c3"/>
+        <rect x="-18" y="6" width="36" height="5" fill="#c8371e"/><rect x="-18" y="45" width="36" height="5" fill="#c8371e"/>
+        <text id="btYr" transform="rotate(-90)" x="-28" y="4" text-anchor="middle" font-size="10" font-family="Bungee,sans-serif" fill="#1d1a12">2003</text>
+        <rect x="-12" y="-6" width="5" height="70" rx="2.5" fill="#fff" opacity=".28"/>
+        <rect x="-4.5" y="-66" width="3" height="22" rx="1.5" fill="#fff" opacity=".35"/>
+        <rect x="-8.5" y="-79" width="17" height="11" rx="2.5" fill="#e0b84a" stroke="#8a6a1c"/>
+      </g>
+      <circle r="5" fill="#06301f" opacity=".5"/>
+      <g id="seats"></g>
+    </svg>
+  </div>
+  <main id="panel" aria-live="polite"></main>
+</div>
+<div id="sheet" class="sheet hide" role="dialog" aria-modal="true"><div id="sheetIn"></div></div>
+<div id="cd" class="hide" aria-live="assertive"><b></b></div>
+<div id="toast" class="hide" role="status"></div>
+<input type="file" id="phIn" accept="image/*" class="hide">
+
+<script>
+{
+const KEY='kwentong-tagay-v1';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NOW=new Date().getFullYear();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+const K=[
+"Yung pinaka-unang inuman ng barkada. Sino ang nandun, ano ang ininom, at sino ang unang bumigay?",
+"Ang pinaka-epic na takas: sa bahay, sa school, o sa trabaho.",
+"Panahon ng computer shop. Sino ang pinaka-adik, at anong laro?",
+"Yung away (o muntikang away) na hanggang ngayon pinag-uusapan pa rin.",
+"Ang pinaka-nakakahiyang nangyari sa isa sa atin sa harap ng crush.",
+"Ang una mong cellphone, at ang pinaka-memorable na text na natanggap mo dun.",
+"Yung lakad o outing na muntik nang hindi matuloy.",
+"Ang ambagan na kulang na kulang. Paano natin nairaos?",
+"Yung gabi na walang umuwi.",
+"Sino ang unang nagka-girlfriend sa grupo, at paano nalaman ng lahat?",
+"Ang pinaka-memorable na birthday na pinuntahan ng buong tropa.",
+"Yung kainan o tambayan na wala na ngayon pero legendary pa rin.",
+"Ang pinaka-matinding hangover story mo.",
+"Yung panahong naligaw tayo. Saan, at sino ang may kasalanan?",
+"Yung tampuhan sa barkada na nauwi sa ayos.",
+"Paano mo unang nakilala ang taong nasa kanan mo.",
+"Ang pinaka-tangang desisyon na sinuportahan pa ng buong barkada.",
+"Ang Christmas party o New Year na hinding-hindi makakalimutan.",
+"Yung uso noon na ginaya nating lahat: porma, buhok, o paraan ng pag-text.",
+"Ang pinaka-epic na liga o pickup game na nilaro natin.",
+"Yung beses na nahuli tayo: ng magulang, ng tanod, o ng teacher.",
+"Ang unang sweldo mo. Saan napunta?",
+"Ang kantang naging anthem ng barkada, kahit baduy.",
+"Yung videoke night na may nag-perfect score, o may nagwala.",
+"Ang pinaka-bad trip na brownout o baha na dinaanan ng tropa.",
+"Panahon ng Friendster: testimonials, profile song, at top friends.",
+"Yung prank na sumobra.",
+"Yung beses na may nag-sakripisyo para sa barkada.",
+"Ang kasal o binyag na pinuntahan nating lahat at may nangyaring kakaiba.",
+"Paano nagsimula ang pinaka-lumang inside joke natin.",
+"Ang pinaka-matagal na tambay session. Ilang oras, saan, at bakit?",
+"Yung nakakatakot na experience: multo, aso, o tanod.",
+"Ang lakad na pinaka-gastos pero hindi worth it.",
+"Kung may isang araw mula {year} na pwedeng ulitin, ano 'yon?",
+"Ang unang beses na nag-biyahe tayo nang malayo nang tayo-tayo lang.",
+"Ang pinaka-epic na comeback: sa laro, sa exam, o sa buhay.",
+"Ang pinaka-weird na trabaho o raket ng isa sa atin.",
+"Ang lumang litrato na ayaw mong makita ng iba. I-describe mo.",
+"Yung gabing may umiyak. Sino, at bakit?",
+"Yung beses na may nanlibre nang todo.",
+"Ang pinaka-epic na sablay sa inuman.",
+"Ang moment na pinaka-proud ka kay {other}.",
+"Kwentong graduation.",
+"Ang pustahan na natalo ka.",
+"Ang pinaka-lumang alaala mo sa barkadang ito.",
+"Ang pinaka-epic na moment ni {other} na dapat malaman ng lahat.",
+"Yung lakad na puro lakad lang, walang pera, pero sobrang saya.",
+"Yung beses na may nagpakilala ng girlfriend sa tropa at pumalpak.",
+"Yung panahong nag-banda (o gustong mag-banda) ang isa sa atin.",
+"Ang pinaka-matinding asaran na umabot ng ilang taon."
+];
+const Y=["isang outing o beach trip","isang inuman na may nangyaring hindi inaasahan","isang malaking balita sa buhay ng isa sa tropa","isang lakad na may lumang picture pa","isang birthday o handaan","isang liga o laro","isang biyahe o road trip","isang gabi sa tambayan","isang Pasko o Bagong Taon na magkakasama","isang kalokohan noong school days"];
+const W=[
+"Sino ang laging huling umuuwi?","Sino ang laging 'otw na' pero nasa bahay pa?","Sino ang pinaka-mabilis malasing?","Sino ang pinaka-hindi nagbago mula {year}?","Sino ang pinaka-nagbago mula {year}?","Sino ang unang matutulog ngayong gabi?","Sino ang may pinaka-maraming utang na hindi pa bayad?","Sino ang pinaka-under?","Sino ang pinaka-madaldal kapag lasing?","Sino ang pinaka-OA magkwento, dagdag-bawas?","Sino ang hindi mo pagkakatiwalaan ng sikreto?","Sino ang pinaka-maaasahan kapag may problema?","Sino ang pinaka-matakaw sa pulutan?","Sino ang pinaka-kuripot sa ambagan?","Sino ang pinaka-pogi noong {year}? Be honest.","Sino ang may pinaka-baduy na porma noon?","Sino ang laging may 'last na 'to' pero hindi naman?","Sino ang pinaka-sentimental?","Sino ang pinaka-magaling mag-videoke?","Sino ang pinaka-malakas mang-asar?","Sino ang pinaka-pikon?","Sino ang pinaka-mukhang tito na ngayon?","Sino ang may pinaka-maraming kwento na hindi namin alam kung totoo?","Sino ang tatawagan mo kapag may emergency nang 3AM?","Sino ang unang mawawala sa group chat?","Sino ang pinaka-swerte sa buhay?","Sino ang hindi marunong tumanggi sa 'isa pa'?","Sino ang pinaka-legendary na tanggero?","Sino ang pinaka-unang mag-aaya ng susunod na inuman?","Sino ang pinaka-matagal mag-reply sa chat?","Sino ang laging may dalang pulutan?","Sino ang pinaka-malamang maging kapitan ng barangay?"
+];
+const P=[
+["Lahat ng kasama sa pinaka-unang inuman ng barkada: cheers para sa simula ng lahat!","cheers"],
+["Ang huling dumating ngayong gabi: {pen}.","hit"],
+["Ipakita ang pinaka-lumang picture ng barkada sa phone mo. Walang maipakita? {pen}.","hit"],
+["Toast! Bawat isa, isang salita para sa tropa. Ang nautal o natawa: {pen}.","hit"],
+["Gayahin ang porma o hairstyle mo noong {year}. Ang pinaka-epic, ayon sa tropa, panalo.","win"],
+["Kumanta ng kahit isang linya ng kanta mula 2000s. Ayaw kumanta? {pen}.","hit"],
+["Lahat ng tatay na sa mesa: cheers para sa mga ama ng tahanan!","cheers"],
+["Ang unang makapagsabi ng lumang cellphone number o landline ng isang tropa: panalo.","win"],
+["Gayahin ang isang tropa nang hindi sinasabi kung sino. Ang unang makahula, panalo kayong dalawa.","win"],
+["Ang huling nag-chat sa group chat: {pen}.","hit"],
+["Sabihin ang palayaw ng bawat tropa noong high school. Nagkamali? {pen}.","hit"],
+["Sino na ang nakatulog mismo sa inuman dati? {pen}.","hit"],
+["Lahat, sabay-sabay: isang taon lang ang sasabihin, ang pinaka-paborito mong taon ng barkada. Pareho kayo ng sagot? Cheers kayo!","cheers"],
+["Group picture! Gayahin ang pose ng isang lumang litrato ng barkada.","cheers"],
+["Sino ang may suot ngayong gabi na damit na mas matanda pa sa {yrs} taon? Panalo ang pinaka-luma.","win"],
+["Sino ang hindi pa nakaka-attend ng kahit isang reunion ng tropa? {pen}.","hit"]
+];
+const T=[
+["Anong taon lumabas ang Nokia 1100?",2003,"Ang 'flashlight phone' na halos lahat ay nagkaroon."],
+["Anong taon unang ipinalabas sa ABS-CBN ang Meteor Garden?",2003,"F4 fever sa buong bansa."],
+["Anong taon inilunsad ang Facebook?",2004,"Pero sa Pilipinas, Friendster muna ang hari."],
+["Anong taon inilunsad ang YouTube?",2005,""],
+["Anong taon unang umere ang Pinoy Big Brother?",2005,""],
+["Anong taon unang umere ang Wowowee?",2005,""],
+["Anong taon nag-81 points si Kobe Bryant sa isang laro?",2006,""],
+["Anong taon inilunsad ang Twitter?",2006,""],
+["Anong taon lumabas ang PlayStation 3?",2006,""],
+["Anong taon lumabas ang unang iPhone?",2007,""],
+["Anong taon lumabas ang huling Harry Potter book, Deathly Hallows?",2007,""],
+["Anong taon ang laban nina Pacquiao at Oscar De La Hoya?",2008,""],
+["Anong taon lumabas ang unang Iron Man movie?",2008,"Simula ng Marvel Cinematic Universe."],
+["Anong taon lumabas ang The Dark Knight?",2008,""],
+["Anong taon pinatumba ni Pacquiao si Ricky Hatton?",2009,""],
+["Anong taon lumabas ang Avatar ni James Cameron?",2009,""],
+["Anong taon inilunsad ang Instagram?",2010,""],
+["Anong taon lumabas ang 'Baby' ni Justin Bieber?",2010,""],
+["Anong taon lumabas ang huling Harry Potter movie, Deathly Hallows Part 2?",2011,""],
+["Anong taon nag-viral ang Gangnam Style?",2012,""],
+["Anong taon lumabas ang Clash of Clans?",2012,""],
+["Anong taon na-knockout ni Juan Manuel Marquez si Pacquiao?",2012,""],
+["Anong taon tinalo ng Gilas ang Korea sa FIBA Asia at nakapasok sa World Cup?",2013,""],
+["Anong taon opisyal na lumabas ang Dota 2?",2013,""],
+["Anong taon lumabas ang Frozen, kasama ang 'Let It Go'?",2013,""],
+["Anong taon tinanggal ang Flappy Bird sa app store?",2014,""],
+["Anong taon nag-viral ang Ice Bucket Challenge?",2014,""],
+["Anong taon nag-launch ang Spotify sa Pilipinas?",2014,""],
+["Anong taon ang laban nina Pacquiao at Mayweather?",2015,""],
+["Anong taon nanalo si Pia Wurtzbach bilang Miss Universe?",2015,""],
+["Anong taon bumisita si Pope Francis sa Pilipinas?",2015,""],
+["Anong taon lumabas ang Pokémon GO?",2016,""],
+["Anong taon lumabas ang Mobile Legends: Bang Bang?",2016,""],
+["Anong taon naging available ang Netflix sa Pilipinas?",2016,""],
+["Anong taon ang buzzer-beater ni Justin Brownlee na nagbigay ng kampeonato sa Ginebra?",2016,"Natapos ang mahabang tagtuyot ng Ginebra."],
+["Anong taon nag-retire si Kobe Bryant?",2016,""],
+["Anong taon sumikat ang 'Despacito'?",2017,""],
+["Anong taon nanalo si Catriona Gray bilang Miss Universe?",2018,""],
+["Anong taon lumabas ang Avengers: Endgame?",2019,""],
+["Anong taon nagsimula ang lockdown sa Luzon?",2020,""],
+["Anong taon nauso nang todo ang Among Us?",2020,""],
+["Anong taon nanalo si Hidilyn Diaz ng unang Olympic gold ng Pilipinas?",2021,""],
+["Anong taon lumabas ang Squid Game?",2021,""],
+["Anong taon nanalo ng World Cup si Messi kasama ang Argentina?",2022,""],
+["Anong taon lumabas ang ChatGPT?",2022,""]
+];
+const MODES={
+  kwento:{n:'Kwento time',w:3},
+  dagdag:{n:'Totoo o dagdag?',w:2},
+  taon:{n:'Anong taon?',w:2},
+  trivia:{n:'Throwback trivia',w:2},
+  sino:{n:'Sino sa atin?',w:2},
+  pasabog:{n:'Pasabog',w:1}
+};
+const PEN={
+  tagay:{l:'Tagay',v:'tagay!',s:'tagay',c:'tagay',cheers:'Lahat, tagay para sa alamat!'},
+  tubig:{l:'Tubig',v:'inom tubig!',s:'tubig',c:'baso ng tubig',cheers:'Palakpakan para sa alamat!'},
+  pts:{l:'Points lang',v:'bawas 1 point.',s:'−1',c:'multa',cheers:'Palakpakan para sa alamat!'}
+};
+const TROPA=['Dean','Ujin','Fritz','Cyrus','Jay','Howard','Tim','Karlo','Paolo','Toper','Etang','Cocoy','Zye','Bubui','Mattz','Galo','Otep','Rhollie'];
+
+const fresh=()=>({v:1,year:2003,names:TROPA.slice(),sample:true,parusa:'tagay',custom:'',modes:{kwento:true,dagdag:true,taon:true,trivia:true,sino:true,pasabog:true},phase:'setup',players:[],round:0,bag:[],lastWho:-1,decks:{},last:null,force:'random',cur:null,hist:[],res:null});
+let S=fresh();
+let ang=0,spinning=false,phIdx=-1;
+
+const pen=()=>PEN[S.parusa]||PEN.tagay;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const load=()=>{try{const d=JSON.parse(localStorage.getItem(KEY));return d&&d.v===1?d:null}catch(e){return null}};
+const toast=t=>{const el=$('#toast');el.textContent=t;el.classList.remove('hide');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.add('hide'),2600)};
+const names=()=>S.phase==='setup'?S.names.map(n=>n.trim()).filter(Boolean):S.players.map(p=>p.name);
+const yrs=()=>Math.max(0,NOW-S.year);
+function fill(t,who){
+  const others=S.players.map((p,i)=>i).filter(i=>i!==who);
+  const o=others.length?S.players[others[Math.floor(Math.random()*others.length)]].name:'isang tropa';
+  return t.replace(/\{year\}/g,S.year).replace(/\{yrs\}/g,yrs()).replace(/\{other\}/g,o).replace(/\{pen\}/g,pen().l==='Points lang'?'Bawas 1 point':pen().l);
+}
+function draw(key,list){
+  const k=key+list.length;let d=S.decks[k];
+  if(!d||!d.length){d=shuffle(list.map((_,i)=>i));S.decks[k]=d}
+  return list[d.pop()];
+}
+function kwentoList(){return K.concat(String(S.custom||'').split('\n').map(s=>s.trim()).filter(Boolean))}
+
+/* ---------- table drawing ---------- */
+let SEATA=[];
+function seatPos(i,n){
+  const A=136,B=222,per=4*A+4*B;
+  let d=((i*per/n)%per+per)%per;
+  if(d<A)return [d,-B,0];d-=A;
+  if(d<2*B)return [A,-B+d,90];d-=2*B;
+  if(d<2*A)return [A-d,B,180];d-=2*A;
+  if(d<2*B)return [-A,B-d,270];d-=2*B;
+  return [-A+d,-B,0];
+}
+function drawSeats(hi){
+  const ns=names(),n=ns.length,many=n>12,big=n>8;let ch='',cu='',st='';
+  SEATA=[];
+  ns.forEach((nm,i)=>{
+    const [x,y,deg]=seatPos(i,Math.max(n,1));
+    SEATA.push((Math.atan2(x,-y)*180/Math.PI+360)%360);
+    ch+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${deg})"><rect x="-21" y="-14" width="46" height="38" rx="9" fill="#000" opacity=".3"/><rect x="-23" y="-17" width="46" height="38" rx="9" fill="#e9e5dc"/><path d="M-26,-14 Q0,-34 26,-14" fill="none" stroke="#fbfaf6" stroke-width="8" stroke-linecap="round"/><path d="M-26,-14 Q0,-34 26,-14" fill="none" stroke="#c9c3b6" stroke-width="2" transform="translate(0 4)"/></g>`;
+    const cl=(v,m)=>Math.max(-m,Math.min(m,v));
+    const [cx,cy]=deg===0?[cl(x*.7,60),-160]:deg===180?[cl(x*.7,60),160]:deg===90?[72,cl(y*.86,140)]:[-72,cl(y*.86,140)];
+    cu+=`<g transform="translate(${cx.toFixed(1)} ${cy.toFixed(1)})"><circle cx="2.5" cy="3" r="10" fill="#000" opacity=".25"/><circle r="10" fill="#d8302a"/><circle r="7.5" fill="#9f1c18"/><circle r="4.5" fill="#e3a43a" opacity=".85"/><path d="M-8,-4 A9,9 0 0 1 -3,-9" stroke="#fff" stroke-opacity=".6" stroke-width="2" fill="none"/></g>`;
+    const cap=many?7:big?8:11;
+    const label=nm.length>cap?nm.slice(0,cap-1)+'…':nm;
+    const ph=photo(nm),fs=many?13:big?14:16,on=i===hi;
+    const w=Math.min(many?78:big?92:120,22+label.length*fs*.6)+(ph?26:0);
+    const tx=ph?13:0;
+    st+=`<g transform="translate(${x.toFixed(1)} ${(y+2).toFixed(1)})">${on?`<circle r="${w/1.4}" fill="url(#gL)"/>`:''}<rect x="${-w/2}" y="-16" width="${w}" height="32" rx="16" fill="${on?'#ffd35a':'#10372b'}" stroke="${on?'#fff3cf':'rgba(255,255,255,.35)'}" stroke-width="1.5"/>${ph?`<clipPath id="cp${i}"><circle cx="${-w/2+16}" r="13"/></clipPath><image href="${ph}" x="${-w/2+3}" y="-13" width="26" height="26" clip-path="url(#cp${i})" preserveAspectRatio="xMidYMid slice"/>`:''}<text x="${tx}" y="${fs*.36}" text-anchor="middle" font-size="${fs}" font-weight="700" font-family="Rubik,sans-serif" fill="${on?'#1d1a12':'#f5f0e4'}">${esc(label)}</text></g>`;
+  });
+  $('#chairs').innerHTML=ch;$('#cups').innerHTML=cu;$('#seats').innerHTML=st;
+  $('#btYr').textContent=S.year;
+}
+function setBottle(a){$('#bt').setAttribute('transform',`rotate(${a.toFixed(2)})`);$('#bs').setAttribute('transform',`translate(6 7) rotate(${a.toFixed(2)})`)}
+function nearest(a){
+  let bi=0,bd=999;SEATA.forEach((s,i)=>{const d=Math.abs(((a-s)%360+540)%360-180);if(d<bd){bd=d;bi=i}});return bi;
+}
+function spinTo(i,n,cb){
+  drawSeats(-1);
+  const tgt=SEATA[i]??0;
+  const d=((tgt-ang)%360+360)%360;
+  const start=ang,end=ang+360*(4+Math.floor(Math.random()*2))+d,t0=performance.now(),dur=reduce?0:3300;
+  let shown=-1;
+  const step=t=>{
+    const k=dur?Math.min(1,(t-t0)/dur):1,e=1-(1-k)**4;
+    ang=start+(end-start)*e;setBottle(ang);
+    const near=nearest(ang);
+    if(near!==shown){shown=near;drawSeats(near)}
+    if(k<1)requestAnimationFrame(step);else{ang=((end%360)+360)%360;drawSeats(i);cb()}
+  };
+  requestAnimationFrame(step);
+}
+
+/* ---------- photos (kept only on this phone) ---------- */
+const PKEY='kwentong-tagay-photos';
+let PH={};try{PH=JSON.parse(localStorage.getItem(PKEY))||{}}catch(e){PH={}}
+const pk=n=>String(n||'').trim().toLowerCase();
+const photo=n=>{const v=PH[pk(n)];return typeof v==='string'&&v.startsWith('data:image/')?v:''};
+function setPhoto(name,file){
+  const url=URL.createObjectURL(file),img=new Image();
+  img.onload=()=>{
+    const c=document.createElement('canvas'),z=112;c.width=c.height=z;
+    const m=Math.min(img.width,img.height);
+    c.getContext('2d').drawImage(img,(img.width-m)/2,(img.height-m)/2,m,m,0,0,z,z);
+    URL.revokeObjectURL(url);
+    PH[pk(name)]=c.toDataURL('image/jpeg',.82);
+    try{localStorage.setItem(PKEY,JSON.stringify(PH))}catch(e){toast('Puno na ang storage ng phone para sa litrato.')}
+    render();
+  };
+  img.onerror=()=>{URL.revokeObjectURL(url);toast('Hindi mabasa ang litratong iyon.')};
+  img.src=url;
+}
+const av=i=>{const p=photo(S.players[i]?.name);return p?`<img class="av" src="${p}" alt="">`:''};
+
+/* ---------- scoring ---------- */
+function apply(eff){
+  S.hist.push(JSON.stringify(S.players));if(S.hist.length>40)S.hist.shift();
+  const lines=[];
+  for(const e of eff){
+    const p=S.players[e.i];if(!p)continue;
+    if(e.pts){p.pts+=e.pts;lines.push([`${p.name} +${e.pts}`,0])}
+    if(e.pen){p.pen+=e.pen;if(S.parusa==='pts')p.pts-=e.pen;lines.push([`${p.name}, ${pen().v}`,1])}
+    if(e.st)p[e.st]=(p[e.st]||0)+1;
+  }
+  return lines;
+}
+function finish(lines,extra){
+  S.res={lines,extra:extra||''};S.cur=null;S.round++;save();render();
+}
+
+/* ---------- panel views ---------- */
+const P_OPTS={
+  fool:()=>[{k:'f',l:'Naloko',pen:1,st:'fooled',p:1}],
+  year:()=>[{k:'x',l:'Sakto +3',pts:3},{k:'n',l:'Malapit +2',pts:2},{k:'l',l:'Layo: '+pen().s,pen:1,p:1}],
+  point:()=>[{k:'t',l:'Tinuro',pen:1,p:1}],
+  hit:()=>[{k:'h',l:'Tinamaan',pen:1,p:1}],
+  win:()=>[{k:'w',l:'Panalo +2',pts:2}]
+};
+function picker(kind,excl){
+  const opts=P_OPTS[kind]();
+  return `<div class="pick">${S.players.map((p,i)=>i===excl?'':`<div class="prow"><span>${esc(p.name)}</span><span class="pchips">${opts.map(o=>`<button type="button" id="pk-${i}-${o.k}" class="${o.p?'pen':''}" data-act="pk" data-i="${i}" data-k="${o.k}" aria-pressed="${S.cur.pick[i]===o.k}">${esc(o.l)}</button>`).join('')}</span></div>`).join('')}</div>`;
+}
+function pickEff(kind){
+  const opts=P_OPTS[kind]();
+  return Object.entries(S.cur.pick).map(([i,k])=>{const o=opts.find(o=>o.k===k);return o?{i:+i,pts:o.pts,pen:o.pen,st:o.st}:null}).filter(Boolean);
+}
+const nm=i=>esc(S.players[i]?.name||'');
+const modeTag=m=>`<span class="mode">${MODES[m].n} · round ${S.round+1}</span>`;
+
+function viewSetup(){
+  const days=Math.floor((new Date()-new Date(S.year,0,1))/864e5);
+  return `<h1>Kwentong Tagay</h1>
+  <p class="since">Tropa since <input id="yr" type="number" inputmode="numeric" min="1960" max="${NOW}" value="${S.year}" aria-label="Taon nagsimula ang tropa"></p>
+  <p class="lead">${yrs()} taon at mahigit ${Math.max(0,days).toLocaleString('en-US')} araw ng kwento. Ilapag ang phone sa gitna ng mesa, ikutin ang bote, at kung kanino tumuro, siya ang magkukwento.</p>
+  <label class="lbl" for="n0">Ang tropa</label>
+  ${S.sample?'<p class="small">Naka-load na ang tropa mula sa lumang collage. Ayusin kung may mali, alisin ang wala ngayong gabi, at pindutin ang bilog para lagyan ng litrato.</p>':'<p class="small">Pindutin ang bilog para lagyan ng litrato ang upuan. Sa phone na ito lang naka-save ang litrato.</p>'}
+  <div class="tropa">${S.names.map((n,i)=>`<div><button type="button" class="ph" data-act="ph" data-i="${i}" aria-label="Litrato ni ${esc(n||'tropa')}">${photo(n)?`<img src="${photo(n)}" alt="">`:'+'}</button><input id="n${i}" value="${esc(n)}" placeholder="Pangalan o palayaw" maxlength="24" autocomplete="off" data-n="${i}"><button type="button" class="x" data-act="rm" data-i="${i}" aria-label="Alisin">×</button></div>`).join('')}</div>
+  <div class="acts"><button type="button" class="btn" data-act="addn" ${S.names.length>=24?'disabled':''}>Dagdag tropa</button><button type="button" class="btn" data-act="clr">Burahin lahat</button></div>
+  <span class="lbl">Parusa kapag talo</span>
+  <div class="seg">${Object.entries(PEN).map(([k,v])=>`<button type="button" data-act="par" data-k="${k}" aria-pressed="${S.parusa===k}">${v.l}</button>`).join('')}</div>
+  <span class="lbl">Mga laro</span>
+  <div class="chips">${Object.entries(MODES).map(([k,v])=>`<button type="button" data-act="mod" data-k="${k}" aria-pressed="${!!S.modes[k]}">${v.n}</button>`).join('')}</div>
+  <details${S.custom?' open':''}><summary>Sariling kwento prompts (inside jokes ninyo)</summary>
+  <p class="small">Isang prompt bawat linya. Halimbawa: Yung gabi sa tambayan na nawala ang tsinelas ni Bong.</p>
+  <textarea id="cust" placeholder="Isang prompt bawat linya">${esc(S.custom||'')}</textarea></details>
+  <div class="acts"><button type="button" class="btn pri big" data-act="start">Simulan</button></div>
+  <p class="small" style="margin-top:14px">Uminom nang responsable. Ang "Tubig" o "Points lang" ay para sa mga nagpapahinga o nagmamaneho.</p>`;
+}
+function viewIdle(){
+  const r=S.res;
+  const en=Object.keys(MODES).filter(k=>S.modes[k]);
+  return `<span class="mode">Round ${S.round+1}</span>
+  <h2>Ikutin ang bote</h2>
+  <p class="lead">Kung kanino tumuro ang leeg ng bote, siya ang taya.</p>
+  ${r&&r.lines.length+(r.extra?1:0)?`<div class="res">${r.lines.map(([t,b])=>`<p class="${b?'r':''}">${esc(t)}</p>`).join('')}${r.extra?`<p>${esc(r.extra)}</p>`:''}</div>`:''}
+  <div class="acts"><button type="button" class="btn pri big" data-act="spin" id="spinB">Ikot!</button></div>
+  <span class="lbl">Susunod na laro</span>
+  <div class="chips">${['random',...en].map(k=>`<button type="button" data-act="force" data-k="${k}" aria-pressed="${S.force===k}">${k==='random'?'Random':MODES[k].n}</button>`).join('')}</div>`;
+}
+function viewRound(){
+  const c=S.cur,w=c.who,n=nm(w);
+  if(c.mode==='kwento'){
+    if(c.step===0)return `${modeTag('kwento')}<div class="who">${av(w)}<h2>${n}, ikwento:</h2></div><p class="prompt">${esc(c.p)}</p>
+      <div class="acts"><button type="button" class="btn pri" data-act="next">Tapos na ang kwento</button><button type="button" class="btn" data-act="reroll">Iba na lang (${esc(pen().s)})</button></div>`;
+    return `${modeTag('kwento')}<h2>Hatol ng tropa</h2><p class="lead">Gaano ka-epic ang kwento ni ${n}?</p>
+      <div class="verdict"><button type="button" class="leg" data-act="v" data-k="leg">Legendary <small>+3, cheers lahat</small></button><button type="button" data-act="v" data-k="sol">Solid <small>+1</small></button><button type="button" class="ulit" data-act="v" data-k="ulit">Ulit na 'yan! <small>${n}: ${esc(pen().s)}</small></button></div>`;
+  }
+  if(c.mode==='dagdag'){
+    if(c.step===0)return `${modeTag('dagdag')}<div class="who">${av(w)}<h2>Ipasa kay ${n}.</h2></div><p class="lead">Si ${n} lang ang titingin. Pindutin nang matagal ang kahon para makita ang sikreto mo.</p>
+      <button type="button" id="hold"><span class="h">Pindutin nang matagal</span><span class="s ${c.truth?'t':'d'}">${c.truth?'<b>Totoo</b>Ikwento nang eksakto kung paano talaga nangyari.':'<b>Dagdag</b>Ikwento, pero magdagdag ng isang gawa-gawang detalye na kapani-paniwala.'}</span></button>
+      <div class="acts"><button type="button" class="btn pri" data-act="next">Nakita ko na</button></div>`;
+    if(c.step===1)return `${modeTag('dagdag')}<div class="who">${av(w)}<h2>${n}, ikwento:</h2></div><p class="prompt">${esc(c.p)}</p>
+      <p class="note">Pagkatapos ng kwento, sabay-sabay bumoto: thumbs up kung totoo lahat, thumbs down kung may dagdag.</p>
+      <div class="acts"><button type="button" class="btn pri" data-act="cd" data-w="BOTO!">Botohan na</button></div>`;
+    return `${modeTag('dagdag')}<p class="reveal ${c.truth?'':'no'}">${c.truth?'Totoo!':'May dagdag!'}</p>
+      ${c.truth?'':`<p class="lead">${n}, ano yung dinagdag mo?</p>`}
+      <p class="lead">Sino ang naloko? (mali ang boto)</p>${picker('fool',w)}
+      <div class="acts"><button type="button" class="btn pri" data-act="rec">Itala</button></div>`;
+  }
+  if(c.mode==='taon'){
+    if(c.step===0)return `${modeTag('taon')}<div class="who">${av(w)}<h2>Ipasa kay ${n}.</h2></div><p class="lead">Pumili ng isang alaala kasama ang tropa. Ikaw lang ang makakakita ng taon.</p><p class="note">Ideya: ${esc(c.p)}</p>
+      <div class="acts"><button type="button" class="btn pri" data-act="next">Ako si ${n}</button></div>`;
+    if(c.step===1)return `${modeTag('taon')}<h2>Anong taon nangyari?</h2><p class="lead">Itago ang screen.</p>
+      <div class="yr"><button type="button" data-act="yr" data-d="-1" aria-label="Bawas isang taon">−</button><output id="yrOut">${c.yr}</output><button type="button" data-act="yr" data-d="1" aria-label="Dagdag isang taon">+</button></div>
+      <input type="range" id="yrR" min="${Math.min(S.year,NOW)}" max="${NOW}" value="${c.yr}" aria-label="Taon">
+      <div class="acts"><button type="button" class="btn pri" data-act="next">I-lock ang taon</button></div>`;
+    if(c.step===2)return `${modeTag('taon')}<div class="who">${av(w)}<h2>${n}, ikwento na.</h2></div><p class="lead">Bawal sabihin ang taon. Pwedeng clues: sino ang kasama, ano ang uso, anong phone mo noon.</p>
+      <p class="note">Pagkatapos ng kwento, bawat isa sabihin nang malakas ang hula niyang taon.</p>
+      <div class="acts"><button type="button" class="btn pri" data-act="next">Ipakita ang taon</button></div>`;
+    return `${modeTag('taon')}<p class="reveal">${c.yr}</p><p class="lead">Sino ang sakto, sino ang malapit, sino ang pinaka-malayo?</p>${picker('year',w)}
+      <div class="acts"><button type="button" class="btn pri" data-act="rec">Itala</button></div>`;
+  }
+  if(c.mode==='trivia'){
+    if(c.step===0)return `${modeTag('trivia')}<div class="who">${av(w)}<h2>${n}, basahin nang malakas:</h2></div><p class="prompt">${esc(c.t[0])}</p>
+      <p class="note">Sabay-sabay sabihin ang hula sa bilang ng tatlo.</p>
+      <div class="acts"><button type="button" class="btn pri" data-act="cd" data-w="HULA!">3, 2, 1</button></div>`;
+    return `${modeTag('trivia')}<p class="reveal">${c.t[1]}</p><p class="lead">${esc(c.t[0])}${c.t[2]?' '+esc(c.t[2]):''}</p>${picker('year',-1)}
+      <div class="acts"><button type="button" class="btn pri" data-act="rec">Itala</button></div>`;
+  }
+  if(c.mode==='sino'){
+    if(c.step===0)return `${modeTag('sino')}<div class="who">${av(w)}<h2>${n}, basahin nang malakas:</h2></div><p class="prompt">${esc(c.q)}</p>
+      <p class="note">Pag lumabas ang TURO!, sabay-sabay ituro ang sagot mo.</p>
+      <div class="acts"><button type="button" class="btn pri" data-act="cd" data-w="TURO!">3, 2, 1</button></div>`;
+    return `${modeTag('sino')}<h2>Sino ang pinaka-maraming turo?</h2><p class="lead">${esc(c.q)}</p>${picker('point',-1)}
+      <div class="acts"><button type="button" class="btn pri" data-act="rec">Itala</button></div>`;
+  }
+  /* pasabog */
+  const kind=c.c[1];
+  return `${modeTag('pasabog')}<div class="who">${av(w)}<h2>${n}, basahin:</h2></div><p class="prompt">${esc(c.text)}</p>
+    ${kind==='cheers'?'':`<p class="lead">${kind==='win'?'Sino ang panalo?':'Sino ang tinamaan?'}</p>${picker(kind,-1)}`}
+    <div class="acts"><button type="button" class="btn pri" data-act="rec">${kind==='cheers'?'Cheers!':'Itala'}</button></div>`;
+}
+
+function render(){
+  const play=S.phase==='play';
+  $('#bScore').classList.toggle('hide',!play);$('#bEnd').classList.toggle('hide',!play);
+  $('#sinceTag').textContent='tropa since '+S.year;
+  const f=document.activeElement?.id;
+  $('#panel').innerHTML=!play?viewSetup():S.cur?viewRound():viewIdle();
+  if(f&&document.getElementById(f)&&f!=='spinB')document.getElementById(f).focus({preventScroll:true});
+  drawSeats(play&&S.cur?S.cur.who:-1);
+  bindHold();
+}
+
+/* ---------- actions ---------- */
+function pickMode(){
+  const en=Object.keys(MODES).filter(k=>S.modes[k]);
+  if(!en.length)return 'kwento';
+  const pool=en.length>1?en.filter(k=>k!==S.last):en;
+  let tot=pool.reduce((a,k)=>a+MODES[k].w,0),r=Math.random()*tot;
+  for(const k of pool){r-=MODES[k].w;if(r<0)return k}
+  return pool[0];
+}
+function spin(){
+  if(spinning)return;
+  const n=S.players.length;
+  if(!S.bag.length){S.bag=shuffle([...Array(n).keys()]);if(S.bag.length>1&&S.bag[S.bag.length-1]===S.lastWho)S.bag.unshift(S.bag.pop())}
+  let who=S.bag.pop();if(who==null||who>=n)who=0;
+  const mode=S.force!=='random'&&S.modes[S.force]?S.force:pickMode();
+  S.force='random';S.last=mode;S.lastWho=who;
+  const c={mode,who,step:0,pick:{}};
+  if(mode==='kwento'||mode==='dagdag')c.p=fill(draw('k',kwentoList()),who);
+  if(mode==='dagdag')c.truth=Math.random()<.5;
+  if(mode==='taon'){c.p=draw('y',Y);c.yr=Math.round((Math.min(S.year,NOW)+NOW)/2)}
+  if(mode==='trivia')c.t=draw('t',T);
+  if(mode==='sino')c.q=fill(draw('w',W),who);
+  if(mode==='pasabog'){c.c=draw('p',P);c.text=fill(c.c[0],who)}
+  spinning=true;S.res=null;
+  const b=$('#spinB');if(b){b.disabled=true;b.textContent='Umiikot…'}
+  spinTo(who,n,()=>{spinning=false;S.cur=c;save();render();$('#panel').scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'})});
+}
+function countdown(word,cb){
+  const el=$('#cd'),b=el.querySelector('b');el.classList.remove('hide');
+  const seq=['3','2','1',word];let i=0;
+  const tick=()=>{
+    if(i>=seq.length){el.classList.add('hide');cb();return}
+    b.textContent=seq[i];b.className=(i===3?'w ':'')+'go';void b.offsetWidth;
+    try{navigator.vibrate&&navigator.vibrate(i===3?180:50)}catch(e){}
+    i++;setTimeout(tick,i===4?1100:800);
+  };
+  tick();
+}
+function record(){
+  const c=S.cur,w=c.who;let lines=[],extra='';
+  if(c.mode==='dagdag'){
+    const fooled=Object.keys(c.pick).filter(i=>c.pick[i]==='f').map(Number);
+    if(fooled.length)lines=apply([...fooled.map(i=>({i,pen:1})),{i:w,pts:fooled.length,st:'fool'}]);
+    else{lines=apply([{i:w,pen:1}]);extra='Walang naloko, huli ka!'}
+  }else if(c.mode==='taon'||c.mode==='trivia'){
+    lines=apply(pickEff('year'));
+  }else if(c.mode==='sino'){
+    const eff=pickEff('point');lines=apply(eff);if(eff.length)extra='Ngayon, ikwento kung bakit!';
+  }else if(c.mode==='pasabog'){
+    const k=c.c[1];
+    if(k==='cheers'){extra='Cheers, tropa!'}else lines=apply(pickEff(k));
+  }
+  finish(lines,extra);
+}
+function openSheet(html){$('#sheetIn').innerHTML=html;$('#sheet').classList.remove('hide');const b=$('#sheetIn button');b&&b.focus({preventScroll:true});$('#sheetIn').scrollTop=0}
+function closeSheet(){$('#sheet').classList.add('hide')}
+function bars(){
+  const ps=S.players.map((p,i)=>({...p,i})).sort((a,b)=>b.pts-a.pts||a.pen-b.pen);
+  const mx=Math.max(1,...ps.map(p=>p.pts));
+  return `<div class="bars">${ps.map(p=>`<div class="bar"><span>${esc(p.name)}</span><span><i style="width:${Math.max(0,p.pts)/mx*100}%"></i></span><em><b>${p.pts}</b> pts · ${p.pen} ${esc(pen().c)}</em></div>`).join('')}</div>`;
+}
+function sheetScore(){
+  openSheet(`<h2>Iskor</h2>${bars()}
+  <div class="acts"><button type="button" class="btn" data-act="undo" ${S.hist.length?'':'disabled'}>Bawiin ang huling iskor</button></div>
+  <span class="lbl">May dumating na tropa?</span>
+  <div class="addp"><input id="newP" placeholder="Pangalan" maxlength="24" autocomplete="off"><button type="button" class="btn" data-act="addp">Isali</button></div>
+  ${S.players.length>2?`<span class="lbl">May umuwi na?</span><div class="chips">${S.players.map((p,i)=>`<button type="button" data-act="rmp" data-i="${i}">${esc(p.name)} ×</button>`).join('')}</div>`:''}
+  <span class="lbl">Parusa</span>
+  <div class="seg">${Object.entries(PEN).map(([k,v])=>`<button type="button" data-act="par2" data-k="${k}" aria-pressed="${S.parusa===k}">${v.l}</button>`).join('')}</div>
+  <div class="acts"><button type="button" class="btn pri" data-act="close">Balik sa mesa</button></div>`);
+}
+function top(key){
+  let best=null;for(const p of S.players)if((p[key]||0)>0&&(!best||(p[key]||0)>(best[key]||0)))best=p;return best;
+}
+function sheetEnd(){
+  const aw=[['Hari ng kwento','pts','points'],['Pinaka-maraming '+pen().c,'pen',pen().c],['Alamat','leg','legendary na kwento'],['Ulit-na-\'yan award','ulit','ulit na kwento'],['Master manloloko','fool','naloko']]
+    .map(([t,k,u])=>{const p=top(k);return p?`<div class="aw"><small>${esc(t)}</small><b>${esc(p.name)}</b><span>${p[k]} ${esc(u)}</span></div>`:''}).join('');
+  openSheet(`<h2>Salamat, tropa</h2><p class="lead">${S.round} rounds ngayong gabi. ${yrs()} taon na, kwento pa rin nang kwento.</p>
+  ${aw?`<div class="awards">${aw}</div>`:''}${bars()}
+  <div class="acts"><button type="button" class="btn pri" data-act="close">Ituloy pa</button><button type="button" class="btn" data-act="again">Bagong inuman, parehong tropa</button><button type="button" class="btn" data-act="setup">Palitan ang tropa</button></div>`);
+}
+function startGame(){
+  const ns=S.names.map(n=>n.trim()).filter(Boolean);
+  if(ns.length<2){toast('Kailangan ng hindi bababa sa dalawang tropa.');return}
+  if(!Object.values(S.modes).some(Boolean))S.modes.kwento=true;
+  S.players=ns.map(name=>({name,pts:0,pen:0,leg:0,ulit:0,fool:0}));
+  S.phase='play';S.round=0;S.bag=[];S.hist=[];S.cur=null;S.res=null;S.force='random';S.lastWho=-1;
+  save();render();
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-act]');if(!b||b.disabled)return;
+  const a=b.dataset.act,i=+b.dataset.i,k=b.dataset.k,c=S.cur;
+  switch(a){
+    case 'addn':S.names.push('');S.sample=false;render();document.getElementById('n'+(S.names.length-1))?.focus();break;
+    case 'rm':S.names.splice(i,1);if(S.names.length<2)S.names.push('');S.sample=false;render();break;
+    case 'clr':S.names=['','','',''];S.sample=false;render();$('#n0').focus();break;
+    case 'ph':{if(!S.names[i]||!S.names[i].trim()){toast('Ilagay muna ang pangalan.');break}phIdx=i;$('#phIn').value='';$('#phIn').click();break}
+    case 'par':case 'par2':S.parusa=k;save();a==='par'?render():sheetScore();break;
+    case 'mod':S.modes[k]=!S.modes[k];save();render();break;
+    case 'start':startGame();break;
+    case 'spin':spin();break;
+    case 'force':S.force=k;save();render();break;
+    case 'next':c.step++;save();render();break;
+    case 'reroll':{const l=apply([{i:c.who,pen:1}]);c.p=fill(draw('k',kwentoList()),c.who);toast(l.map(x=>x[0]).join(' '));save();render();break}
+    case 'v':{
+      const w=c.who;
+      if(k==='leg')finish(apply([{i:w,pts:3,st:'leg'}]),pen().cheers);
+      else if(k==='sol')finish(apply([{i:w,pts:1}]));
+      else finish(apply([{i:w,pen:1,st:'ulit'}]),'Narinig na namin \'yan!');
+      break}
+    case 'cd':countdown(b.dataset.w,()=>{c.step++;save();render()});break;
+    case 'pk':if(c.pick[i]===k)delete c.pick[i];else c.pick[i]=k;save();render();break;
+    case 'yr':c.yr=Math.max(Math.min(S.year,NOW),Math.min(NOW,c.yr+ +b.dataset.d));$('#yrOut').textContent=c.yr;$('#yrR').value=c.yr;save();break;
+    case 'rec':record();break;
+    case 'close':closeSheet();break;
+    case 'undo':if(S.hist.length){S.players=JSON.parse(S.hist.pop());save();toast('Binawi ang huling iskor.');render();sheetScore()}break;
+    case 'addp':{const v=$('#newP').value.trim();if(!v)break;if(S.players.length>=24){toast('Hanggang 24 lang ang tropa.');break}S.players.push({name:v,pts:0,pen:0,leg:0,ulit:0,fool:0});S.bag=[];S.hist=[];save();render();sheetScore();toast(v+', welcome sa mesa!');break}
+    case 'rmp':if(S.players.length>2&&!S.cur){const g=S.players.splice(i,1)[0];S.bag=[];S.hist=[];save();render();sheetScore();toast('Ingat pauwi, '+g.name+'!')}else if(S.cur)toast('Tapusin muna ang round.');break;
+    case 'again':S.players.forEach(p=>Object.assign(p,{pts:0,pen:0,leg:0,ulit:0,fool:0}));S.round=0;S.hist=[];S.cur=null;S.res=null;save();closeSheet();render();break;
+    case 'setup':S.names=S.players.map(p=>p.name);S.sample=false;S.phase='setup';S.cur=null;save();closeSheet();render();break;
+  }
+});
+document.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.dataset.n!=null){S.names[+t.dataset.n]=t.value;S.sample=false;save();drawSeats(-1)}
+  else if(t.id==='yr'){const v=parseInt(t.value,10);if(v>=1960&&v<=NOW){S.year=v;S.decks={};save();$('#sinceTag').textContent='tropa since '+v;$('#btYr').textContent=v}}
+  else if(t.id==='cust'){S.custom=t.value;save()}
+  else if(t.id==='yrR'&&S.cur){S.cur.yr=+t.value;$('#yrOut').textContent=t.value;save()}
+});
+document.addEventListener('change',e=>{if(e.target.id==='yr'&&S.phase==='setup')render()});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!$('#sheet').classList.contains('hide'))closeSheet();
+  if(e.key==='Enter'&&e.target.id==='newP')$('[data-act=addp]').click();
+});
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+$('#phIn').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(f&&S.names[phIdx])setPhoto(S.names[phIdx],f)});
+$('#bScore').addEventListener('click',sheetScore);
+$('#bEnd').addEventListener('click',sheetEnd);
+
+function bindHold(){
+  const h=$('#hold');if(!h)return;
+  const on=e=>{e.preventDefault();h.classList.add('on')},off=()=>h.classList.remove('on');
+  h.addEventListener('pointerdown',on);
+  ['pointerup','pointerleave','pointercancel','blur'].forEach(t=>h.addEventListener(t,off));
+  h.addEventListener('contextmenu',e=>e.preventDefault());
+  h.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();h.classList.add('on')}});
+  h.addEventListener('keyup',off);
+  h.addEventListener('click',e=>e.preventDefault());
+}
+
+function start(data){
+  const d=data&&data.v===1?data:load();
+  if(d)S=Object.assign(fresh(),d);
+  if(S.phase==='play'&&S.players.length<2)S.phase='setup';
+  setBottle(ang);render();
+  window.claude?.hot?.snapshot?.(()=>S);
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
