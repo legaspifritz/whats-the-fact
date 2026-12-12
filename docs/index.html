@@ -149,6 +149,14 @@ ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px}
 .overlay>div{text-align:center;width:min(420px,100%)}
 .overlay h2{font:400 30px/1.1 'Lilita One',sans-serif;margin:0 0 8px}
 .overlay p{color:var(--soft);margin:0 0 18px}
+.netcode{font:400 44px/1 'Lilita One',sans-serif;letter-spacing:6px;color:var(--tie);margin:0 0 16px;user-select:all}
+.netor{margin:14px 0 10px!important}
+#netErr{color:#ffb4a8;min-height:1em;margin:10px 0!important}
+#netErr:empty{display:none}
+#netBtn.on{background:#1f7a4d;border-color:#35b877;color:#fff}
+#net input{width:100%;box-sizing:border-box}
+#netCode{text-transform:uppercase;letter-spacing:3px}
+select:disabled{opacity:.55;cursor:not-allowed}
 .sheet{background:var(--bg2);border:2px solid #6b4a7d;border-radius:20px;padding:18px}
 .hlov{background:#1b0d22b8;align-items:end;padding-bottom:max(16px,env(safe-area-inset-bottom))}
 .hlov .sheet{animation:hlup .18s ease-out}
@@ -186,6 +194,7 @@ details li{margin:4px 0}
     <h1>What’s the <span>Fact?!</span></h1>
     <div class="ctl">
       <button id="install" class="hidden">Install app</button>
+      <button id="netBtn">Play online</button>
       <button id="setBtn">Settings</button>
       <button class="main" id="new">Deal again</button>
     </div>
@@ -214,6 +223,7 @@ details li{margin:4px 0}
       <li><b>Swap</b>: don't like your card? Send it to the bottom of your pile and play the next one.</li>
       <li><b>Double</b>: raise the stakes. Win the round and you take one extra card from their pile; lose and they take one from yours.</li>
       <li><b>Win streak</b>: every 3 rounds in a row earns a random extra power-up. The gold dots show your streak.</li>
+      <li><b>Play online</b>: tap Play online, create a room and share the invite link with a friend on another phone. The phones connect directly to each other, so keep the game open on both: if either phone locks or loses its connection, the online game ends. The host chooses the category and settings.</li>
       <li><b>Blitz</b>: with a timer on, run out of time and a random stat is picked for you.</li>
       <li><b>Special cards</b>: when a game starts, one random card becomes the <b>Legendary</b>, and it stays the same card for that game. When the <b>other</b> player picks a stat against it, the picker loses the round automatically and the turn passes to the Legendary’s owner. It can do this <b>twice per game</b>: after the first time it <b>switches sides</b> (it is shuffled into the loser’s pile, never on top) so they can use it once to turn the tide; after the second time it becomes a normal card. When its owner is the one picking, it is a normal card and must win on its stats (the card then says “Off this round”). Each game also deals 4 <b>Reverse</b> (when the other player picks against it, it flips their call from Higher to Lower or back), 4 <b>Shield</b> (if it loses, it goes back to its owner, but only once: then it’s a normal card), 2 <b>Immune</b> (the Legendary can’t auto-win against it; the round is played on stats) and 2 <b>Treasure</b> (whoever wins the round gets a free power-up). A 16-card deal has fewer. No card gets two specials. Peek shows whether the hidden card is special. Turn them off in Settings.</li>
       <li><b>Taunt</b>: tap Taunt to send a message bubble. Edit the six messages to say anything you like; they are saved on this device.</li>
@@ -246,6 +256,24 @@ details li{margin:4px 0}
   </div>
   <p class="fine">Changing opponent, cards, length or special cards deals a new game. The timer applies right away.</p>
   <div class="row"><button class="main" id="setClose">Done</button></div>
+</div></div>
+<div class="overlay hidden" id="net"><div class="sheet">
+  <h2>Play online</h2>
+  <div id="netHome">
+    <p id="netIntro">Play a friend on another phone. One of you creates a room and shares the invite link.</p>
+    <div class="form"><label for="netName">Your name</label><input id="netName" maxlength="14" autocomplete="off" placeholder="Optional"></div>
+    <div class="row" id="netHostRow"><button class="main" id="netHost">Create a room</button></div>
+    <p class="fine netor" id="netOr">or join a friend’s room</p>
+    <div class="form"><label for="netCode">Room code</label><input id="netCode" maxlength="5" autocapitalize="characters" autocomplete="off" spellcheck="false"></div>
+    <div class="row"><button id="netJoin">Join room</button></div>
+  </div>
+  <div id="netWait" class="hidden">
+    <p id="netMsg"></p><div class="netcode hidden" id="netShow"></div>
+    <div class="row"><button class="main hidden" id="netShare">Share invite link</button><button id="netCancel">Cancel</button></div>
+  </div>
+  <div id="netOn" class="hidden"><p id="netOnMsg"></p><div class="row"><button id="netLeave">Leave online game</button></div></div>
+  <p class="fine" id="netErr" role="alert"></p>
+  <div class="row"><button id="netClose">Close</button></div>
 </div></div>
 <div class="overlay hidden" id="tmenu"><div class="sheet">
   <h2 id="tTitle">Taunt</h2>
@@ -335,7 +363,12 @@ for(const key of ORDER){
   });
 }
 let S=null,cpuT=0,deckKey='animals',tauntFor=0;
-const names=()=>S.mode==='cpu'?['You','Computer']:['Player 1','Player 2'];
+const names=()=>S.mode==='cpu'?['You','Computer']:S.mode==='net'?['You',S.names[1]]:['Player 1','Player 2'];
+const solo=()=>S.mode!=='pvp';
+const oppN=()=>S.mode==='net'?names()[1]:'the computer';
+// wording for whoever sees player p as “you”: the host is 0, the online guest is 1
+function pv(p){const N=S.mode==='net'?(p===0?['You',S.names[1]]:[S.names[0],'You']):names();return{N,you:k=>solo()&&k===p}}
+function toastP(f){toast(f(pv(0)));if(isHost())netSend({t:'toast',m:f(pv(1))})}
 const human=i=>S.mode==='pvp'||i===0;
 const D=()=>DECKS[S.deck];
 const card=i=>D().cards[i];
@@ -352,7 +385,7 @@ function cpuSay(kind,p){if(S.mode!=='cpu'||mute||Math.random()>p)return;setTimeo
 function renderDecks(){
   $('decks').innerHTML=ORDER.map(k=>`<option value="${k}"${k===deckKey?' selected':''}>${DECKS[k].name} (${DECKS[k].cards.length} cards)</option>`).join('');$('decks').style.setProperty('--c',DECKS[deckKey].color);
 }
-function startTimer(){S.deadline=S.blitz&&myTurn()?Date.now()+S.blitz*1000:0}
+function startTimer(){S.deadline=S.blitz&&(myTurn()||(S.mode==='net'&&S.phase==='choose'))?Date.now()+S.blitz*1000:0}
 // one random Legendary for the whole game (plus other specials when chosen)
 function dealSpecials(ids){
   S.sp={};S.legUses=0;
@@ -364,14 +397,15 @@ function dealSpecials(ids){
     [['flip',4],['shield',4],['immune',2],['gift',2]].forEach(([t,c])=>{for(let k=0;k<Math.max(1,Math.round(c*f));k++)list.push(t)});
     list.forEach((t,j)=>{if(pickIds[1+j]!==undefined)S.sp[pickIds[1+j]]=t});
   }
-  toast('A Legendary card is hidden in this game!');
+  toastP(()=>'A Legendary card is hidden in this game!');
 }
 function newGame(){
+  if(isGuest()){if(S&&S.phase==='over')netSend({a:'again'});else toast('Only the host can deal a new game');return}
   clearTimeout(cpuT);tq=[];
   const d=DECKS[deckKey],pool=d.cards.map((c,i)=>i);
   for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
   let n=Math.min(+$('size').value,pool.length);n-=n%2;
-  S={dir:'hi',deck:deckKey,mode:$('mode').value,size:+$('size').value,max:+$('len').value,blitz:+$('blitz').value,
+  S={dir:'hi',deck:deckKey,mode:isHost()?'net':$('mode').value,names:isHost()?[NET.name,NET.opp]:null,size:+$('size').value,max:+$('len').value,blitz:+$('blitz').value,
      decks:[[],[]],pot:[],turn:Math.random()<.5?0:1,phase:'choose',round:1,pick:null,res:null,log:[],winner:null,
      pw:[{peek:1,swap:1,dbl:1},{peek:1,swap:1,dbl:1}],streak:[0,0],armed:null,dbl:false,peek:false,cpuSwapped:false,deadline:0,peekGot:[1,1],fxKey:''};
   const hand=pool.slice(0,n);hand.forEach((c,i)=>S.decks[i%2].push(c));
@@ -381,21 +415,24 @@ function newGame(){
 }
 
 // powers
-function usePower(k){
-  if(!myTurn())return;
-  const p=S.pw[S.turn];
+function usePower(k,remote){
+  if(isGuest()){if(myTurn())netSend({a:'pw',k,r:S.round});return}
+  if(remote?!(S.phase==='choose'&&S.turn===1):!myTurn())return;
+  const p=S.pw[S.turn],nm=S.mode==='net'?S.names[S.turn]:'';
+  // online: the player who used the power and the other player get different messages
+  const tell=(mine,theirs)=>{if(S.mode!=='net')return toast(mine);if(remote){netSend({t:'toast',m:mine});toast(theirs)}else{toast(mine);netSend({t:'toast',m:theirs})}};
   if(k==='peek'){
     if(S.peek||p.peek<1)return;
-    p.peek--;S.peek=true;S.flipOpp=true;toast('Peek! Now you know what they’re holding');
+    p.peek--;S.peek=true;if(remote)S.gf={opp:1};else S.flipOpp=true;tell('Peek! Now you know what they’re holding',nm+' used Peek');
   }else if(k==='swap'){
     if(p.swap<1||S.decks[S.turn].length<2)return;
-    p.swap--;S.decks[S.turn].push(S.decks[S.turn].shift());S.flipMine=true;toast('Swapped! Here’s your next card');
+    p.swap--;S.decks[S.turn].push(S.decks[S.turn].shift());if(remote)S.gf={mine:1};else S.flipMine=true;tell('Swapped! Here’s your next card',nm+' used Swap');
   }else if(k==='dbl'){
     if(S.dbl){S.dbl=false;p.dbl++;render();return}
     if(p.dbl<1)return;
-    p.dbl--;S.dbl=true;toast('Double: winner takes an extra card');
+    p.dbl--;S.dbl=true;tell('Double: winner takes an extra card',nm+' plays Double!');
   }
-  render();S.flipMine=S.flipOpp=false;
+  render();S.flipMine=S.flipOpp=false;delete S.gf;
 }
 // tap a stat, then choose Higher or Lower in a pop-up
 let hlStat=-1;
@@ -403,7 +440,7 @@ function pick(i){if(myTurn())openHL(i)}
 function openHL(i){
   hlStat=i;const st=D().stats[i],v=card(S.decks[S.turn][0])[2+i];
   $('hlT').textContent=st.k;
-  $('hlV').textContent=`${S.mode==='cpu'?'Your':names()[S.turn]+'’s'} card: ${fmt(st,v)}. Which wins?`;
+  $('hlV').textContent=`${solo()?'Your':names()[S.turn]+'’s'} card: ${fmt(st,v)}. Which wins?`;
   $('hlD').classList.toggle('hidden',!S.dbl);
   markSel();$('hl').classList.remove('hidden');$('hlHi').focus({preventScroll:true});
 }
@@ -411,6 +448,7 @@ function markSel(){document.querySelectorAll('.card .st').forEach(el=>el.classLi
 function closeHL(){hlStat=-1;$('hl').classList.add('hidden');markSel()}
 function chooseHL(dir){const i=hlStat;closeHL();if(i>=0&&myTurn())doPick(i,dir)}
 function doPick(si,dir){
+  if(isGuest()){S.deadline=0;netSend({a:'pick',i:si,dir:dir||S.dir,r:S.round});return}
   dir=dir||S.dir;S.dir=dir;S.deadline=0;
   const st=D().stats[si],a=card(S.decks[0][0])[2+si],b=card(S.decks[1][0])[2+si];
   S.pick=si;S.by=S.turn;S.res=a===b?-1:((a>b)===(dir==='hi')?0:1);S.phase='reveal';S.flipOpp=true;S.why=null;
@@ -418,7 +456,7 @@ function doPick(si,dir){
   if(tdef==='legend'&&sp(S.decks[S.turn][0])==='immune')S.why='immune';
   else if(tdef==='legend'){S.res=def;S.why='legend'}
   else if(tdef==='flip'&&S.res>=0){S.res=1-S.res;S.why='flip'}
-  const N=names(),c0=card(S.decks[0][0]),c1=card(S.decks[1][0]);
+  const N=S.mode==='net'?S.names:names(),c0=card(S.decks[0][0]),c1=card(S.decks[1][0]);
   S.log.unshift(`Round ${S.round}: ${N[S.turn]} chose ${st.k}, ${dir==='hi'?'higher':'lower'} wins${S.dbl?', Double':''}. ${c0[1]} ${fmt(st,a)} vs ${c1[1]} ${fmt(st,b)}.${S.why==='legend'?((S.legUses||0)>=1?' Legendary card wins automatically and loses its power.':' Legendary card wins automatically, then switches sides.'):S.why==='immune'?' Immune card blocked the Legendary.':S.why==='flip'?' Reverse flipped the call.':''} ${S.res<0?'Tie.':N[S.res]+' won.'}`);
   render();S.flipOpp=false;
   if(S.why==='legend'){S.fxKey=S.deck+':'+S.round+':'+S.decks[S.res][0];legendFx('win',card(S.decks[S.res][0])[1],S.res);cpuSay(S.res===1?'legendCpu':'legendYou',.9)}
@@ -445,25 +483,26 @@ function cpuPick(){
   let pickO=best,bv=-1;for(const o of opts){const x=o.v+Math.random()*.15;if(x>bv){bv=x;pickO=o}}
   doPick(pickO.i,pickO.d);
 }
-function cpuMaybe(){clearTimeout(cpuT);if(S.phase==='choose'&&!human(S.turn))cpuT=setTimeout(cpuPick,1300)}
+function cpuMaybe(){clearTimeout(cpuT);if(S.mode==='cpu'&&S.phase==='choose'&&!human(S.turn))cpuT=setTimeout(cpuPick,1300)}
 function cont(){
   if(S.phase!=='reveal')return;
+  if(isGuest())return netSend({a:'next',r:S.round});
   const c0=S.decks[0].shift(),c1=S.decks[1].shift(),prev=S.turn,N=names();
-  if(S.res<0){S.pot.push(c0,c1);if(S.dbl)toast('Tie! Double is lost')}
+  if(S.res<0){S.pot.push(c0,c1);if(S.dbl)toastP(()=>'Tie! Double is lost')}
   else{
-    const w=S.res,l=1-w,wc=w===0?c0:c1,lc=w===0?c1:c0,you=k=>S.mode==='cpu'&&k===0;
+    const w=S.res,l=1-w,wc=w===0?c0:c1,lc=w===0?c1:c0;
     // the Legendary won automatically: first time it switches sides, second time it becomes a normal card
     const used=S.why==='legend'?(S.legUses=(S.legUses||0)+1):0,lw=used===1;
-    if(used>=2){delete S.sp[wc];toast('The Legendary has used up its power. It’s a normal card now')}
-    if(sp(lc)==='shield'){S.decks[w].push(...(lw?[]:[wc]),...S.pot);S.decks[l].push(lc);delete S.sp[lc];toast(`Shield! ${card(lc)[1]} goes back to ${you(l)?'you':N[l]}. The Shield is used up`)}
+    if(used>=2){delete S.sp[wc];toastP(()=>'The Legendary has used up its power. It’s a normal card now')}
+    if(sp(lc)==='shield'){S.decks[w].push(...(lw?[]:[wc]),...S.pot);S.decks[l].push(lc);delete S.sp[lc];toastP(v=>`Shield! ${card(lc)[1]} goes back to ${v.you(l)?'you':v.N[l]}. The Shield is used up`)}
     else S.decks[w].push(...(lw?[]:[wc]),lc,...S.pot);
-    if(lw){const pl=S.decks[l];pl.splice(pl.length?1+Math.floor(Math.random()*pl.length):0,0,wc);toast(`The Legendary switches sides! It’s now hidden in ${you(l)?'your':N[l]+'’s'} pile`)}
+    if(lw){const pl=S.decks[l];pl.splice(pl.length?1+Math.floor(Math.random()*pl.length):0,0,wc);toastP(v=>`The Legendary switches sides! It’s now hidden in ${v.you(l)?'your':v.N[l]+'’s'} pile`)}
     S.pot=[];S.turn=w;
-    if(sp(wc)==='thief'&&S.decks[l].length){S.decks[w].push(S.decks[l].shift());toast(`Thief! ${you(w)?'You steal':N[w]+' steals'} an extra card`)}
-    if(sp(wc)==='gift'||sp(lc)==='gift'){const kn=award(w);toast(`Treasure! ${you(w)?'You get':N[w]+' gets'} a free ${kn}`)}
-    if(S.dbl&&S.decks[l].length){S.decks[w].push(S.decks[l].shift());toast(`Double! ${N[w]} ${S.mode==='cpu'&&w===0?'take':'takes'} an extra card`)}
+    if(sp(wc)==='thief'&&S.decks[l].length){S.decks[w].push(S.decks[l].shift());toastP(v=>`Thief! ${v.you(w)?'You steal':v.N[w]+' steals'} an extra card`)}
+    if(sp(wc)==='gift'||sp(lc)==='gift'){const kn=award(w);toastP(v=>`Treasure! ${v.you(w)?'You get':v.N[w]+' gets'} a free ${kn}`)}
+    if(S.dbl&&S.decks[l].length){S.decks[w].push(S.decks[l].shift());toastP(v=>`Double! ${v.N[w]} ${v.you(w)?'take':'takes'} an extra card`)}
     S.streak[w]++;S.streak[l]=0;
-    if(S.streak[w]>=3){S.streak[w]=0;const kn=award(w);toast(`3 in a row! ${N[w]} ${S.mode==='cpu'&&w===0?'get':'gets'} an extra ${kn}`)}
+    if(S.streak[w]>=3){S.streak[w]=0;const kn=award(w);toastP(v=>`3 in a row! ${v.N[w]} ${v.you(w)?'get':'gets'} an extra ${kn}`)}
   }
   S.round++;S.pick=null;S.res=null;S.dbl=false;S.peek=false;S.cpuSwapped=false;
   const n0=S.decks[0].length,n1=S.decks[1].length;
@@ -483,13 +522,13 @@ function rowsHTML(c,i,hide){
 function spHTML(id,owner){const t=sp(id);if(!t)return '';const x=SP[t],rule=t==='legend'&&(S.legUses||0)>=1?'Last use: wins automatically when the other player picks':x.r;
   // Legendary and Reverse do nothing when their owner is the one picking
   const picker=S.phase==='reveal'?S.by:S.turn,off=owner!==undefined&&(t==='legend'||t==='flip')&&owner===picker&&S.phase!=='hand';
-  const who=S.mode==='cpu'?(picker===0?'you’re':'Computer is'):names()[picker]+' is';
+  const who=solo()?(picker===0?'you’re':names()[1]+' is'):names()[picker]+' is';
   return `<div class="spbar${off?' off':''}" style="background:${x.c};color:${x.k}"><b>${x.n}</b><span>${rule}</span>${off?`<em>Off this round: ${who} picking</em>`:''}</div>`}
 const lab=n=>(Math.floor(n/4)+1)+'ABCD'[n%4];
 function cardHTML(i){
   const id=S.decks[i][0];
   if(id===undefined)return `<div class="empty">No cards left</div>`;
-  const mine=S.mode==='cpu'?i===0:i===S.turn;
+  const mine=solo()?i===0:i===S.turn;
   const up=S.phase==='reveal'||(mine&&S.phase==='choose');
   const d=D(),c=card(id),cr=CRED[c[0]];
   const bd=!cr&&d.badge&&d.badge[c[0]],ini=c[1].split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
@@ -549,9 +588,9 @@ function render(){
   $('round').textContent=S.max?`${Math.min(S.round,S.max)} / ${S.max}`:S.round;
   $('pot').textContent=S.pot.length?`Pot: ${S.pot.length} cards`:'';
   $('sh0').style.width=n0/tot*100+'%';$('sh1').style.width=n1/tot*100+'%';
-  $('s0').innerHTML=cardHTML(0)+`<div class="stackinfo">${S.mode==='cpu'?'Your':N[0]+'’s'} pile</div>`;
+  $('s0').innerHTML=cardHTML(0)+`<div class="stackinfo">${solo()?'Your':N[0]+'’s'} pile</div>`;
   $('s1').innerHTML=cardHTML(1)+`<div class="stackinfo">${N[1]}’s pile</div>`;
-  const hi=S.dir!=='lo',wi=S.phase==='reveal'?S.by:S.turn,who=S.mode==='cpu'?(wi===0?'Your':'Computer’s'):N[wi]+'’s';
+  const hi=S.dir!=='lo',wi=S.phase==='reveal'?S.by:S.turn,who=solo()?(wi===0?'Your':names()[1]+'’s'):N[wi]+'’s';
   $('call').innerHTML=myTurn()?`<span>Tap a stat, then choose Higher or Lower</span>`
     :S.phase==='reveal'?`<span>${who} call:</span><b>${hi?'Higher wins':'Lower wins'}${S.dbl?' · Double':''}</b>`:'';
   if(myTurn()){
@@ -561,14 +600,14 @@ function render(){
   }else $('pw').innerHTML='';
   $('timer').classList.toggle('hidden',!(S.deadline&&myTurn()));
   let m='';
-  if(S.phase==='choose')m=human(S.turn)?`<p>${S.mode==='cpu'?'Your':N[S.turn]+'’s'} pick</p><div class="sub">Use a power-up if you like, then tap the stat you think wins. You’ll choose Higher or Lower next${S.pot.length?`. Winner takes the ${S.pot.length}-card pot.`:'.'}</div>`:`<p>Computer is thinking…</p>`;
+  if(S.phase==='choose')m=human(S.turn)?`<p>${solo()?'Your':N[S.turn]+'’s'} pick</p><div class="sub">Use a power-up if you like, then tap the stat you think wins. You’ll choose Higher or Lower next${S.pot.length?`. Winner takes the ${S.pot.length}-card pot.`:'.'}</div>`:`<p>${S.mode==='net'?esc(N[1])+' is choosing…':'Computer is thinking…'}</p>`;
   else if(S.phase==='reveal'){const st=D().stats[S.pick];
-    const wn=S.res<0?'':S.mode==='cpu'?(S.res===0?'You win':'Computer wins'):`${N[S.res]} wins`;
+    const wn=S.res<0?'':solo()?(S.res===0?'You win':N[1]+' wins'):`${N[S.res]} wins`;
     const lc=S.why?card(S.decks[1-S.by][0])[1]:'';
     const pc=card(S.decks[S.by][0])[1];
-    m=`<p>${S.why==='legend'?`Legendary! ${esc(lc)} wins automatically`:S.why==='immune'?`Immune! ${esc(pc)} blocks the Legendary. ${S.res<0?'Tie':wn} on ${st.k}`:S.why==='flip'?`Reverse! ${esc(lc)} flipped the call. ${wn}`:S.res<0?`Tie on ${st.k}! Cards go to the pot`:`${wn} on ${st.k}!`}</p>${S.why==='legend'?`<div class="sub">The turn passes to ${S.mode==='cpu'?(S.res===0?'you':'the computer'):N[S.res]}. ${(S.legUses||0)>=1?'That was its last use: the Legendary is now a normal card.':`Then the Legendary switches sides: it gets shuffled into ${S.mode==='cpu'?(S.res===0?'the computer’s':'your'):N[1-S.res]+'’s'} pile.`}</div>`:''}<button class="main" id="next">Next round</button>`}
+    m=`<p>${S.why==='legend'?`Legendary! ${esc(lc)} wins automatically`:S.why==='immune'?`Immune! ${esc(pc)} blocks the Legendary. ${S.res<0?'Tie':wn} on ${st.k}`:S.why==='flip'?`Reverse! ${esc(lc)} flipped the call. ${wn}`:S.res<0?`Tie on ${st.k}! Cards go to the pot`:`${wn} on ${st.k}!`}</p>${S.why==='legend'?`<div class="sub">The turn passes to ${solo()?(S.res===0?'you':oppN()):N[S.res]}. ${(S.legUses||0)>=1?'That was its last use: the Legendary is now a normal card.':`Then the Legendary switches sides: it gets shuffled into ${solo()?(S.res===0?oppN()+'’s':'your'):N[1-S.res]+'’s'} pile.`}</div>`:''}<button class="main" id="next">Next round</button>`}
   else if(S.phase==='over'){const w=S.winner;
-    m=`<p>${w<0?'It’s a draw!':S.mode==='cpu'?(w===0?'You win the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
+    m=`<p>${w<0?'It’s a draw!':solo()?(w===0?'You win the game!':S.mode==='net'?N[1]+' wins the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
   $('msg').innerHTML=m;
   $('hand').classList.toggle('hidden',S.phase!=='hand');
   $('handT').textContent=`${N[S.turn]}’s turn`;
@@ -576,7 +615,8 @@ function render(){
   $('log').innerHTML=S.log.slice(0,30).map(t=>`<li>${esc(t)}</li>`).join('');
   if(hlStat>=0){if(myTurn())markSel();else closeHL()}
   checkLegendFx();
-  store.set('fdGame',S);
+  if(S.mode!=='net')store.set('fdGame',S);
+  else if(isHost())netSend({t:'state',S,left:S.deadline?S.deadline-Date.now():0});
 }
 // blitz timer
 setInterval(()=>{
@@ -608,7 +648,7 @@ document.addEventListener('click',e=>{
   if(t.id==='hl'||t.id==='hlX')return closeHL();
   const pw=t.closest('[data-pw]');if(pw)return usePower(pw.dataset.pw);
   const tb=t.closest('[data-taunt]');if(tb)return openTaunts(+tb.dataset.taunt);
-  const sy=t.closest('[data-say]');if(sy){say(tauntFor,taunts[+sy.dataset.say]);closeTaunts();if(S.mode==='cpu')cpuSay('reply',.45);return}
+  const sy=t.closest('[data-say]');if(sy){say(tauntFor,taunts[+sy.dataset.say]);netSend({t:'say',m:taunts[+sy.dataset.say]});closeTaunts();cpuSay('reply',.45);return}
   const b=t.closest('.st');if(b&&b.closest('.card.pick'))return pick(+b.dataset.i);
   if(t.id==='next')cont();
   if(t.id==='again'||t.id==='new')newGame();
@@ -643,6 +683,126 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Enter'){if(S.phase==='reveal'){e.preventDefault();cont()}else if(S.phase==='hand'){e.preventDefault();S.phase='choose';startTimer();render()}}
 });
 
+// ---------- online play: two phones connected directly (WebRTC through PeerJS). The host runs the game and sends the state. ----------
+let NET=null,peerLib=null,netFx='';
+const isHost=()=>!!(NET&&NET.on&&NET.role==='host'),isGuest=()=>!!(NET&&NET.on&&NET.role==='guest');
+const SIG=ORDER.map(k=>DECKS[k].cards.length+'x'+DECKS[k].stats.length).join('.')+':1';
+const PEERCFG=store.get('fdPeer',null)||{};
+if(store.get('fdPeer',null))window.__dbg=()=>({S,net:!!NET,names:S?names():null});  // test hook, only with a test server configured
+function netSend(o){try{if(NET&&NET.conn&&NET.conn.open)NET.conn.send(o)}catch(e){}}
+function loadPeer(){return peerLib||(peerLib=new Promise((ok,no)=>{const s=document.createElement('script');s.src='vendor/peerjs.min.js';s.onload=()=>window.Peer?ok():no();s.onerror=no;document.head.appendChild(s)}))}
+function netView(v,msg,code){
+  for(const k of ['Home','Wait','On'])$('net'+k).classList.toggle('hidden',k.toLowerCase()!==v);
+  $('netErr').textContent=v==='home'&&msg?msg:'';
+  if(v==='wait'){$('netMsg').textContent=msg||'';$('netShow').textContent=code||'';$('netShow').classList.toggle('hidden',!code);$('netShare').classList.toggle('hidden',!code)}
+  if(v==='on')$('netOnMsg').textContent=`You’re playing ${NET.opp} online${NET.role==='host'?'. You’re the host: you choose the category and settings.':'. '+NET.opp+' is the host and chooses the category and settings.'}`;
+}
+function netUI(){
+  const g=isGuest(),on=!!(NET&&NET.on);
+  ['decks','size','len','specials','blitz'].forEach(id=>$(id).disabled=g);$('mode').disabled=on;
+  $('netBtn').textContent=on?'Online':'Play online';$('netBtn').classList.toggle('on',on);
+}
+function openNet(){
+  $('netName').value=store.get('fdName','');
+  if(NET&&NET.on)netView('on');else if(!NET)netView('home');
+  $('net').classList.remove('hidden');
+}
+function netStop(){if(NET){const n=NET;NET=null;try{n.conn&&n.conn.open&&n.conn.send({t:'bye'})}catch(e){}setTimeout(()=>{try{n.conn&&n.conn.close()}catch(e){}try{n.peer.destroy()}catch(e){}},150)}netUI()}
+function netFail(msg){netStop();netView('home',msg);$('net').classList.remove('hidden')}
+function netLost(){
+  if(!NET)return;const was=NET.on,who=NET.opp;netStop();
+  if(was){toast('Connection lost. The online game with '+who+' has ended');newGame()}else netView('home','The connection was lost. Please try again.');
+}
+function netLeave(){if(!NET)return;netStop();$('net').classList.add('hidden');toast('You left the online game');newGame()}
+function inviteLink(){return location.origin+location.pathname+'?join='+NET.code}
+async function netStart(role,code){
+  const name=$('netName').value.trim().slice(0,14);store.set('fdName',name);
+  netView('wait','Connecting…');
+  try{await loadPeer()}catch(e){peerLib=null;return netView('home','Online play couldn’t load. Check your internet connection, or open the game from its public web address.')}
+  netStop();
+  if(role==='host')code=Array.from({length:5},()=>'ABCDEFGHJKMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*31)]).join('');
+  let peer;try{peer=role==='host'?new Peer('wtfact-'+code,PEERCFG):new Peer(PEERCFG)}catch(e){return netView('home','Online play isn’t available in this browser.')}
+  const me=NET={role,peer,code,on:false,conn:null,name:name||(role==='host'?'Player 1':'Player 2'),opp:''};
+  peer.on('error',e=>{
+    if(NET!==me)return;
+    if(e.type==='unavailable-id')return netStart('host');
+    if(e.type==='peer-unavailable')return netFail('No room found with code '+code+'. Check the code, or ask your friend to create a new room.');
+    if(!me.on)netFail('Couldn’t connect. Check your internet connection and try again.');
+  });
+  peer.on('disconnected',()=>{if(NET===me&&!peer.destroyed)try{peer.reconnect()}catch(e){}});
+  if(role==='host'){
+    peer.on('open',()=>{if(NET===me)netView('wait','Room ready. Send your friend the invite link, or give them this code:',code)});
+    peer.on('connection',c=>{if(NET!==me)return;if(me.conn){c.on('open',()=>{c.send({t:'full'});setTimeout(()=>c.close(),400)});return}netWire(c)});
+  }else{
+    peer.on('open',()=>{if(NET!==me)return;netView('wait','Joining room '+code+'…');netWire(peer.connect('wtfact-'+code,{reliable:true}));
+      setTimeout(()=>{if(NET===me&&!me.on)netFail('Couldn’t reach room '+code+'. Ask your friend to keep the game open, then try again.')},20000)});
+  }
+}
+function netWire(c){
+  const me=NET;me.conn=c;
+  c.on('open',()=>c.send({t:'hello',name:me.name,sig:SIG}));
+  c.on('data',m=>{if(NET===me&&m&&typeof m==='object')netMsg(m)});
+  c.on('close',()=>{if(NET===me)netLost()});
+  c.on('error',()=>{if(NET===me)netLost()});
+}
+function netMsg(m){
+  if(m.t==='bye')return netLost();
+  if(m.t==='full')return netFail('That room already has two players.');
+  if(m.t==='hello'){
+    if(m.sig!==SIG)return netFail('Your phones have different versions of the game. Both of you refresh the page, then try again.');
+    if(NET.on)return;
+    NET.opp=String(m.name||'').slice(0,14)||'Friend';if(NET.opp===NET.name)NET.opp+=' 2';
+    NET.on=true;netUI();
+    const hush=()=>document.querySelectorAll('.bubble').forEach(e=>e.classList.remove('show'));
+    if(NET.role==='host'){$('net').classList.add('hidden');closeHL();hush();newGame();toast(NET.opp+' joined. Game on!')}
+    else netView('wait','Connected! Waiting for '+NET.opp+' to deal…');
+    return;
+  }
+  if(!NET.on)return;
+  if(m.t==='say')return say(1,String(m.m||'').slice(0,40));
+  if(NET.role==='guest'){
+    if(m.t==='toast')return toast(String(m.m||''));
+    if(m.t==='state'&&m.S)return netState(m);
+    return;
+  }
+  // host: moves from the guest, who is player 1
+  if(m.a==='pick'){if(S.phase==='choose'&&S.turn===1&&m.r===S.round&&D().stats[m.i])doPick(m.i,m.dir==='lo'?'lo':'hi')}
+  else if(m.a==='pw'){if(m.r===S.round&&['peek','swap','dbl'].includes(m.k))usePower(m.k,true)}
+  else if(m.a==='next'){if(S.phase==='reveal'&&m.r===S.round)cont()}
+  else if(m.a==='again'){if(S.phase==='over')newGame()}
+}
+// guest: take the host's state and turn it around so that “you” are always player 0
+function netState(m){
+  const st=m.S;if(!DECKS[st.deck]||!st.decks||!st.names)return;
+  st.decks.reverse();st.pw.reverse();st.streak.reverse();st.peekGot.reverse();st.names.reverse();
+  st.turn=1-st.turn;if(st.by!=null)st.by=1-st.by;if(st.res!=null&&st.res>=0)st.res=1-st.res;if(st.winner!=null&&st.winner>=0)st.winner=1-st.winner;
+  const gf=st.gf||{};delete st.gf;st.flipMine=!!gf.mine;st.flipOpp=st.phase==='reveal'?!!st.flipOpp:!!gf.opp;
+  st.fxKey=S&&S.mode==='net'?S.fxKey:'';st.deadline=m.left>0?Date.now()+m.left:0;
+  const first=!S||S.mode!=='net';S=st;
+  if(deckKey!==S.deck||first){deckKey=S.deck;renderDecks()}
+  $('size').value=String(S.size);$('len').value=String(S.max);$('blitz').value=String(S.blitz||0);if(S.specials)$('specials').value=S.specials;
+  if(first){document.querySelectorAll('.bubble').forEach(e=>e.classList.remove('show'));closeHL();$('net').classList.add('hidden');$('settings').classList.add('hidden');toast('You’re playing '+NET.opp+'. Game on!')}
+  render();S.flipMine=S.flipOpp=false;
+  const key=S.round+':'+S.deck+':'+S.log.length;
+  if(S.phase==='reveal'&&S.why==='legend'){if(netFx!==key){netFx=key;legendFx('win',card(S.decks[S.res][0])[1],S.res)}}
+}
+$('netBtn').addEventListener('click',openNet);
+$('net').addEventListener('click',e=>{
+  const id=e.target.id;
+  if(id==='net'||id==='netClose')$('net').classList.add('hidden');
+  if(id==='netHost')netStart('host');
+  if(id==='netJoin'){const c=$('netCode').value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.length!==5)return netView('home','Enter the 5-character room code your friend gave you.');netStart('guest',c)}
+  if(id==='netCancel'){netStop();netView('home')}
+  if(id==='netLeave')netLeave();
+  if(id==='netShare'){const url=inviteLink(),text='Play What’s the Fact?! with me. Room code: '+NET.code;
+    if(navigator.share)navigator.share({title:'What’s the Fact?!',text,url}).catch(()=>{});
+    else if(navigator.clipboard)navigator.clipboard.writeText(url).then(()=>toast('Invite link copied'),()=>prompt('Copy this invite link',url));
+    else prompt('Copy this invite link',url)}
+});
+window.addEventListener('pagehide',()=>{try{NET&&NET.conn&&NET.conn.open&&NET.conn.send({t:'bye'})}catch(e){}});
+{const j=(new URLSearchParams(location.search).get('join')||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+ if(j.length===5)setTimeout(()=>{openNet();$('netCode').value=j;$('netIntro').textContent='You’ve been invited to room '+j+'. Add your name if you like, then tap Join room.';$('netHostRow').classList.add('hidden');$('netOr').classList.add('hidden');$('netJoin').classList.add('main');history.replaceState(null,'',location.pathname)},400)}
+
 // install as an app
 let deferred=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('install').classList.remove('hidden')});
@@ -652,7 +812,7 @@ if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.se
 window.claude?.hot?.snapshot?.(()=>S);
 function boot(data){
   const saved=data&&data.decks?data:store.get('fdGame',null);
-  if(saved&&saved.decks&&DECKS[saved.deck]&&saved.pw){
+  if(saved&&saved.decks&&DECKS[saved.deck]&&saved.pw&&saved.mode!=='net'){
     S=saved;deckKey=S.deck;$('mode').value=S.mode;$('len').value=String(S.max);$('blitz').value=String(S.blitz||0);if(S.size)$('size').value=String(S.size);
     S.peekGot=S.peekGot||[1,1];if(S.specials)$('specials').value=S.specials;
     // a game saved before special cards existed gets its Legendary now

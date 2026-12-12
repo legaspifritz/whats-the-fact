@@ -43,7 +43,7 @@ icon(192).save(f'{A}/icons/icon-192.png');icon(512).save(f'{A}/icons/icon-512.pn
 icon(512,.18).save(f'{A}/icons/maskable-512.png');icon(180).save(f'{A}/icons/apple-touch-icon.png')
 json.dump({"name":"What’s the Fact?!","short_name":"What’s the Fact","description":"A trump-card game with real photos and real facts.","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#2b1635","theme_color":"#2b1635",
  "icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(f'{A}/manifest.webmanifest','w'),indent=1)
-files=['./','index.html','manifest.webmanifest']+sorted(f'{dp}/{f}'[len(A)+1:] for dp,_,fs in os.walk(A) for f in fs if not f.endswith(('.js','.webmanifest','.html')) and dp!=A)
+files=['./','index.html','manifest.webmanifest','vendor/peerjs.min.js']+sorted(f'{dp}/{f}'[len(A)+1:] for dp,_,fs in os.walk(A) for f in fs if not f.endswith(('.js','.webmanifest','.html')) and dp!=A)
 ver=hashlib.sha1(html.encode()).hexdigest()[:8]
 sw=f"""const CACHE='fact-duel-{ver}';
 const ASSETS={json.dumps(files)};
