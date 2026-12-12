@@ -61,6 +61,9 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .call{min-height:48px}
 .turn{flex-basis:100%;text-align:center;font:400 24px/1.1 'Lilita One',sans-serif;letter-spacing:.5px;padding:8px 12px;border-radius:14px;margin:0 auto 2px;max-width:340px}
 .turn.me{background:#1f7a4d;color:#fff;box-shadow:0 0 0 3px #35b87755;animation:turnpop .9s ease-in-out infinite alternate}
+.turn.lost{background:#7a2a2a;color:#fff}
+.turn.tie{background:var(--tie);color:#3a2600}
+.waitnext{font-weight:800}
 .turn.wait{background:#3f2450;color:var(--soft);border:2px dashed #6b4a7d}
 @keyframes turnpop{from{box-shadow:0 0 0 3px #35b87755}to{box-shadow:0 0 0 8px #35b87722}}
 @media(prefers-reduced-motion:reduce){.turn.me{animation:none}}
@@ -228,7 +231,7 @@ details li{margin:4px 0}
       <li><b>Swap</b>: don't like your card? Send it to the bottom of your pile and play the next one.</li>
       <li><b>Double</b>: raise the stakes. Win the round and you take one extra card from their pile; lose and they take one from yours.</li>
       <li><b>Win streak</b>: every 3 rounds in a row earns a random extra power-up. The gold dots show your streak.</li>
-      <li><b>Play online</b>: tap Play online, create a room and share the invite link with a friend on another phone. The phones connect directly to each other, so keep the game open on both: if either phone locks or loses its connection, the online game ends. The host chooses the category and settings.</li>
+      <li><b>Play online</b>: tap Play online, create a room and share the invite link with a friend on another phone. The phones connect directly to each other, so keep the game open on both: if either phone locks or loses its connection, the online game ends. The host chooses the category and settings. After each round, the winner taps Next round.</li>
       <li><b>Blitz</b>: with a timer on, run out of time and a random stat is picked for you.</li>
       <li><b>Special cards</b>: when a game starts, one random card becomes the <b>Legendary</b>, and it stays the same card for that game. When the <b>other</b> player picks a stat against it, the picker loses the round automatically and the turn passes to the Legendary’s owner. It can do this <b>twice per game</b>: after the first time it <b>switches sides</b> (it is shuffled into the loser’s pile, never on top) so they can use it once to turn the tide; after the second time it becomes a normal card. When its owner is the one picking, it is a normal card and must win on its stats (the card then says “Off this round”). Each game also deals 4 <b>Reverse</b> (when the other player picks against it, it flips their call from Higher to Lower or back), 4 <b>Shield</b> (if it loses, it goes back to its owner, but only once: then it’s a normal card), 2 <b>Immune</b> (the Legendary can’t auto-win against it; the round is played on stats) and 2 <b>Treasure</b> (whoever wins the round gets a free power-up). A 16-card deal has fewer. No card gets two specials. Peek shows whether the hidden card is special. Turn them off in Settings.</li>
       <li><b>Taunt</b>: tap Taunt to send a message bubble. Edit the six messages to say anything you like; they are saved on this device.</li>
@@ -489,9 +492,12 @@ function cpuPick(){
   doPick(pickO.i,pickO.d);
 }
 function cpuMaybe(){clearTimeout(cpuT);if(S.mode==='cpu'&&S.phase==='choose'&&!human(S.turn))cpuT=setTimeout(cpuPick,1300)}
-function cont(){
+// online, the round's winner taps Next round (after a tie, the player who picked)
+const nextBy=()=>S.res>=0?S.res:S.by;
+function cont(remote){
   if(S.phase!=='reveal')return;
-  if(isGuest())return netSend({a:'next',r:S.round});
+  if(isGuest()){if(nextBy()===0)netSend({a:'next',r:S.round});return}
+  if(S.mode==='net'&&nextBy()!==(remote?1:0))return;
   const c0=S.decks[0].shift(),c1=S.decks[1].shift(),prev=S.turn,N=names();
   if(S.res<0){S.pot.push(c0,c1);if(S.dbl)toastP(()=>'Tie! Double is lost')}
   else{
@@ -602,7 +608,7 @@ function render(){
   turnKey=tk;
   $('call').innerHTML=myTurn()?`<strong class="turn me">${solo()?'Your turn':esc(N[S.turn])+'’s turn'}</strong><span>Tap a stat, then choose Higher or Lower</span>`
     :S.phase==='choose'?`<strong class="turn wait">${esc(N[S.turn])}’s turn</strong><span>${S.mode==='net'?'Wait for their pick':'Thinking…'}</span>`
-    :S.phase==='reveal'?`<span>${who} call:</span><b>${hi?'Higher wins':'Lower wins'}${S.dbl?' · Double':''}</b>`:'';
+    :S.phase==='reveal'?`<strong class="turn ${S.res<0?'tie':solo()&&S.res===0?'me':solo()?'lost':'me'}">${S.res<0?'It’s a tie!':solo()&&S.res===0?'You won this round!':esc(N[S.res])+' won this round'}</strong><span>${who} call:</span><b>${hi?'Higher wins':'Lower wins'}${S.dbl?' · Double':''}</b>`:'';
   if(myTurn()){
     const p=S.pw[S.turn];
     const dis={peek:S.peek||p.peek<1,swap:p.swap<1||S.decks[S.turn].length<2,dbl:!S.dbl&&p.dbl<1};
@@ -615,7 +621,7 @@ function render(){
     const wn=S.res<0?'':solo()?(S.res===0?'You win':N[1]+' wins'):`${N[S.res]} wins`;
     const lc=S.why?card(S.decks[1-S.by][0])[1]:'';
     const pc=card(S.decks[S.by][0])[1];
-    m=`<p>${S.why==='legend'?`Legendary! ${esc(lc)} wins automatically`:S.why==='immune'?`Immune! ${esc(pc)} blocks the Legendary. ${S.res<0?'Tie':wn} on ${st.k}`:S.why==='flip'?`Reverse! ${esc(lc)} flipped the call. ${wn}`:S.res<0?`Tie on ${st.k}! Cards go to the pot`:`${wn} on ${st.k}!`}</p>${S.why==='legend'?`<div class="sub">The turn passes to ${solo()?(S.res===0?'you':oppN()):N[S.res]}. ${(S.legUses||0)>=1?'That was its last use: the Legendary is now a normal card.':`Then the Legendary switches sides: it gets shuffled into ${solo()?(S.res===0?oppN()+'’s':'your'):N[1-S.res]+'’s'} pile.`}</div>`:''}<button class="main" id="next">Next round</button>`}
+    m=`<p>${S.why==='legend'?`Legendary! ${esc(lc)} wins automatically`:S.why==='immune'?`Immune! ${esc(pc)} blocks the Legendary. ${S.res<0?'Tie':wn} on ${st.k}`:S.why==='flip'?`Reverse! ${esc(lc)} flipped the call. ${wn}`:S.res<0?`Tie on ${st.k}! Cards go to the pot`:`${wn} on ${st.k}!`}</p>${S.why==='legend'?`<div class="sub">The turn passes to ${solo()?(S.res===0?'you':oppN()):N[S.res]}. ${(S.legUses||0)>=1?'That was its last use: the Legendary is now a normal card.':`Then the Legendary switches sides: it gets shuffled into ${solo()?(S.res===0?oppN()+'’s':'your'):N[1-S.res]+'’s'} pile.`}</div>`:''}${S.mode==='net'&&nextBy()!==0?`<div class="sub waitnext">Waiting for ${esc(N[1])} to tap Next round…</div>`:`<button class="main" id="next">Next round</button>`}`}
   else if(S.phase==='over'){const w=S.winner;
     m=`<p>${w<0?'It’s a draw!':solo()?(w===0?'You win the game!':S.mode==='net'?N[1]+' wins the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
   $('msg').innerHTML=m;
@@ -812,7 +818,7 @@ function netMsg(m){
   // host: moves from the guest, who is player 1
   if(m.a==='pick'){if(S.phase==='choose'&&S.turn===1&&m.r===S.round&&D().stats[m.i])doPick(m.i,m.dir==='lo'?'lo':'hi')}
   else if(m.a==='pw'){if(m.r===S.round&&['peek','swap','dbl'].includes(m.k))usePower(m.k,true)}
-  else if(m.a==='next'){if(S.phase==='reveal'&&m.r===S.round)cont()}
+  else if(m.a==='next'){if(S.phase==='reveal'&&m.r===S.round)cont(true)}
   else if(m.a==='again'){if(S.phase==='over')newGame()}
 }
 // guest: take the host's state and turn it around so that “you” are always player 0
