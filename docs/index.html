@@ -59,6 +59,11 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .share i+i{background:var(--sky)}
 .call,.pw{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
 .call{min-height:48px}
+.turn{flex-basis:100%;text-align:center;font:400 24px/1.1 'Lilita One',sans-serif;letter-spacing:.5px;padding:8px 12px;border-radius:14px;margin:0 auto 2px;max-width:340px}
+.turn.me{background:#1f7a4d;color:#fff;box-shadow:0 0 0 3px #35b87755;animation:turnpop .9s ease-in-out infinite alternate}
+.turn.wait{background:#3f2450;color:var(--soft);border:2px dashed #6b4a7d}
+@keyframes turnpop{from{box-shadow:0 0 0 3px #35b87755}to{box-shadow:0 0 0 8px #35b87722}}
+@media(prefers-reduced-motion:reduce){.turn.me{animation:none}}
 .call span{font-weight:800;color:var(--soft)}
 .call button{display:grid;line-height:1.1;padding:4px 16px;min-width:130px}
 .call button small{font-size:12px;font-weight:700;opacity:.8}
@@ -362,7 +367,7 @@ for(const key of ORDER){
     return v=>{let below=0,eq=0;for(const x of vals){if(x<v)below++;else if(x===v)eq++}return (below+eq/2)/vals.length};
   });
 }
-let S=null,cpuT=0,deckKey='animals',tauntFor=0;
+let turnKey='',S=null,cpuT=0,deckKey='animals',tauntFor=0;
 const names=()=>S.mode==='cpu'?['You','Computer']:S.mode==='net'?['You',S.names[1]]:['Player 1','Player 2'];
 const solo=()=>S.mode!=='pvp';
 const oppN=()=>S.mode==='net'?names()[1]:'the computer';
@@ -380,7 +385,7 @@ let toastT=0,tq=[],tbusy=false;const bubT=[0,0];
 function toast(t){tq.push(t);if(tq.length>2)tq.splice(0,tq.length-2);if(!tbusy)nextToast()}
 function nextToast(){const el=$('toast'),t=tq.shift();if(t==null){tbusy=false;return}tbusy=true;el.textContent=t;el.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>{el.classList.remove('show');setTimeout(nextToast,220)},1500)}
 function say(i,t){const el=$('b'+i);el.textContent=t;el.classList.add('show');clearTimeout(bubT[i]);bubT[i]=setTimeout(()=>el.classList.remove('show'),2600)}
-function cpuSay(kind,p){if(S.mode!=='cpu'||mute||Math.random()>p)return;setTimeout(()=>say(1,rnd(CPU_SAY[kind])),500)}
+function cpuSay(kind,p){if(S.mode!=='cpu'||mute||Math.random()>p)return;setTimeout(()=>{if(S.mode==='cpu')say(1,rnd(CPU_SAY[kind]))},500)}
 
 function renderDecks(){
   $('decks').innerHTML=ORDER.map(k=>`<option value="${k}"${k===deckKey?' selected':''}>${DECKS[k].name} (${DECKS[k].cards.length} cards)</option>`).join('');$('decks').style.setProperty('--c',DECKS[deckKey].color);
@@ -591,7 +596,12 @@ function render(){
   $('s0').innerHTML=cardHTML(0)+`<div class="stackinfo">${solo()?'Your':N[0]+'’s'} pile</div>`;
   $('s1').innerHTML=cardHTML(1)+`<div class="stackinfo">${N[1]}’s pile</div>`;
   const hi=S.dir!=='lo',wi=S.phase==='reveal'?S.by:S.turn,who=solo()?(wi===0?'Your':names()[1]+'’s'):N[wi]+'’s';
-  $('call').innerHTML=myTurn()?`<span>Tap a stat, then choose Higher or Lower</span>`
+  // big turn banner: green when it is this player's turn, grey while waiting for the other player
+  const tk=S.phase==='choose'?S.round+':'+S.turn:'';
+  if(S.mode==='net'&&tk&&tk!==turnKey&&myTurn()&&navigator.vibrate)try{navigator.vibrate(120)}catch(e){}
+  turnKey=tk;
+  $('call').innerHTML=myTurn()?`<strong class="turn me">${solo()?'Your turn':esc(N[S.turn])+'’s turn'}</strong><span>Tap a stat, then choose Higher or Lower</span>`
+    :S.phase==='choose'?`<strong class="turn wait">${esc(N[S.turn])}’s turn</strong><span>${S.mode==='net'?'Wait for their pick':'Thinking…'}</span>`
     :S.phase==='reveal'?`<span>${who} call:</span><b>${hi?'Higher wins':'Lower wins'}${S.dbl?' · Double':''}</b>`:'';
   if(myTurn()){
     const p=S.pw[S.turn];
