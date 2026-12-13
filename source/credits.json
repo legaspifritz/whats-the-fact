@@ -2824,5 +2824,347 @@
   "artist": "Harry Potter Wiki",
   "license": "\u00a9 Warner Bros.",
   "page": "https://harrypotter.fandom.com/wiki/File:PM%20SalazarSlytherin%20Founders.jpg"
+ },
+ "Johnny Depp": {
+  "img": "img/johnny-depp.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg"
+ },
+ "Robert Downey Jr.": {
+  "img": "img/robert-downey-jr.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg"
+ },
+ "Chris Hemsworth": {
+  "img": "img/chris-hemsworth.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg"
+ },
+ "Chris Evans (actor)": {
+  "img": "img/chris-evans-actor.jpg",
+  "artist": "Sara Komatsu",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_Evans_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg"
+ },
+ "Chris Pratt": {
+  "img": "img/chris-pratt.jpg",
+  "artist": "Dick Thomas Johnson from Tokyo, Japan",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_(3x4_cropped).jpg"
+ },
+ "Mark Ruffalo": {
+  "img": "img/mark-ruffalo.jpg",
+  "artist": "Gage Skidmore from Peoria, AZ, United States of America",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Ruffalo_(36201774756)_(cropped).jpg"
+ },
+ "Jeremy Renner": {
+  "img": "img/jeremy-renner.jpg",
+  "artist": "Max Surprenant",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Renner_at_TIFF_2025_(cropped).jpg"
+ },
+ "Hugh Jackman": {
+  "img": "img/hugh-jackman.jpg",
+  "artist": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg"
+ },
+ "Christian Bale": {
+  "img": "img/christian-bale.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg"
+ },
+ "Matt Damon": {
+  "img": "img/matt-damon.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg"
+ },
+ "Matthew McConaughey": {
+  "img": "img/matthew-mcconaughey.jpg",
+  "artist": "The White House",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Matthew_McConaughey_2022.jpg"
+ },
+ "Joaquin Phoenix": {
+  "img": "img/joaquin-phoenix.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix-64908_(cropped).jpg"
+ },
+ "Anthony Hopkins": {
+  "img": "img/anthony-hopkins.jpg",
+  "artist": "Omar David Sandoval Sida",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg"
+ },
+ "Al Pacino": {
+  "img": "img/al-pacino.jpg",
+  "artist": "Jorge Jaramillo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg"
+ },
+ "Jack Nicholson": {
+  "img": "img/jack-nicholson.jpg",
+  "artist": "Georges Biard",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg"
+ },
+ "Clint Eastwood": {
+  "img": "img/clint-eastwood.jpg",
+  "artist": "Lance Cpl. Melissa I. Ugalde",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg"
+ },
+ "Sylvester Stallone": {
+  "img": "img/sylvester-stallone.jpg",
+  "artist": "The White House",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg"
+ },
+ "Bruce Willis": {
+  "img": "img/bruce-willis.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg"
+ },
+ "Mel Gibson": {
+  "img": "img/mel-gibson.jpg",
+  "artist": "Georges Biard",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg"
+ },
+ "Liam Neeson": {
+  "img": "img/liam-neeson.jpg",
+  "artist": "Georges Biard",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liam_Neeson_Deauville_2012_2.jpg"
+ },
+ "Daniel Craig": {
+  "img": "img/daniel-craig.jpg",
+  "artist": "Max Surprenant",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_Craig_TIFF_2025_Red_Carpet_(cropped).jpg"
+ },
+ "Idris Elba": {
+  "img": "img/idris-elba.jpg",
+  "artist": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Idris_Elba_A_House_of_Dynamite-21_(cropped).jpg"
+ },
+ "Jamie Foxx": {
+  "img": "img/jamie-foxx.jpg",
+  "artist": "John Bauld from Toronto, Canada",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TIFF_2019_jamie_foxx_(cropped).jpg"
+ },
+ "Eddie Murphy": {
+  "img": "img/eddie-murphy.jpg",
+  "artist": "David Shankbone",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Eddie_Murphy_by_David_Shankbone.jpg"
+ },
+ "Adam Sandler": {
+  "img": "img/adam-sandler.jpg",
+  "artist": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg"
+ },
+ "Jim Carrey": {
+  "img": "img/jim-carrey.jpg",
+  "artist": "SHOWTIME",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg"
+ },
+ "Ben Stiller": {
+  "img": "img/ben-stiller.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BenStiller-byPhilipRomano.jpg"
+ },
+ "Steve Carell": {
+  "img": "img/steve-carell.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steve_Carell_-_The_40-Year-Old-Virgin.jpg"
+ },
+ "Kevin Hart": {
+  "img": "img/kevin-hart.jpg",
+  "artist": "Eva Rinaldi",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kevin_Hart_2014_(cropped_2).jpg"
+ },
+ "Vin Diesel": {
+  "img": "img/vin-diesel.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vin_Diesel_by_Gage_Skidmore_2.jpg"
+ },
+ "Jason Statham": {
+  "img": "img/jason-statham.jpg",
+  "artist": "MTV International",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jason_Statham_2018.jpg"
+ },
+ "Mark Wahlberg": {
+  "img": "img/mark-wahlberg.jpg",
+  "artist": "U.S. Marine Corps photo by Sgt. Jorge A. Rosales",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Wahlberg_2021.jpg"
+ },
+ "Ryan Gosling": {
+  "img": "img/ryan-gosling.jpg",
+  "artist": "Raph_PH",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg"
+ },
+ "Timoth\u00e9e Chalamet": {
+  "img": "img/timoth-e-chalamet.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_(cropped).jpg"
+ },
+ "Tom Holland": {
+  "img": "img/tom-holland.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TomHolland-byPhilipRomano.jpg"
+ },
+ "Robert Pattinson": {
+  "img": "img/robert-pattinson.jpg",
+  "artist": "Colleen Sturtevant",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Pattinson_Venice_Film_Festival_(3x4_cropped).jpg"
+ },
+ "Daniel Radcliffe": {
+  "img": "img/daniel-radcliffe.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg"
+ },
+ "Emma Stone": {
+  "img": "img/emma-stone.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg"
+ },
+ "Jennifer Lawrence": {
+  "img": "img/jennifer-lawrence.jpg",
+  "artist": "Cin\u00e9 Zooms 2",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg"
+ },
+ "Anne Hathaway": {
+  "img": "img/anne-hathaway.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg"
+ },
+ "Natalie Portman": {
+  "img": "img/natalie-portman.jpg",
+  "artist": "Colleen Sturtevant",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg"
+ },
+ "Charlize Theron": {
+  "img": "img/charlize-theron.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg"
+ },
+ "Jessica Chastain": {
+  "img": "img/jessica-chastain.jpg",
+  "artist": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jessica_Chastain-64631_(cropped).jpg"
+ },
+ "Gal Gadot": {
+  "img": "img/gal-gadot.jpg",
+  "artist": "Gage Skidmore",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg"
+ },
+ "Zoe Salda\u00f1a": {
+  "img": "img/zoe-salda-a.jpg",
+  "artist": "Kevin Payravi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg"
+ },
+ "Pen\u00e9lope Cruz": {
+  "img": "img/pen-lope-cruz.jpg",
+  "artist": "Colleen Sturtevant",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Penelope_Cruz_Venice_Film_Festival.jpg"
+ },
+ "Lupita Nyong'o": {
+  "img": "img/lupita-nyong-o.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LupitaNyongo-byPhilipRomano3.jpg"
+ },
+ "Octavia Spencer": {
+  "img": "img/octavia-spencer.jpg",
+  "artist": "Bill Ingalls",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Octavia_Spencer_2016.jpg"
+ },
+ "Whoopi Goldberg": {
+  "img": "img/whoopi-goldberg.jpg",
+  "artist": "PhilipRomano",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WhoopiGoldberg-byPhilipRomano2.jpg"
+ },
+ "Jodie Foster": {
+  "img": "img/jodie-foster.jpg",
+  "artist": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jodie_Foster_Taxi_Driver_Tribeca_Festival_2026-20_(cropped).jpg"
+ },
+ "Sigourney Weaver": {
+  "img": "img/sigourney-weaver.jpg",
+  "artist": "Desmond Herzfelder",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sigourney_Weaver_at_the_2025_Toronto_International_Film_Festival_(cropped).jpg"
+ },
+ "Judi Dench": {
+  "img": "img/judi-dench.jpg",
+  "artist": "Raph_PH",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Judi_Dench_2023.jpg"
+ },
+ "Emily Blunt": {
+  "img": "img/emily-blunt.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg"
+ },
+ "Kristen Stewart": {
+  "img": "img/kristen-stewart.jpg",
+  "artist": "Kevin Paul",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kristen_Stewart_at_WWD_Style_Awards_2026.jpg"
+ },
+ "Florence Pugh": {
+  "img": "img/florence-pugh.jpg",
+  "artist": "Marlene Landu",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_2026.jpg"
+ },
+ "Pedro Pascal": {
+  "img": "img/pedro-pascal.jpg",
+  "artist": "Bryan Berlin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg"
+ },
+ "Oscar Isaac": {
+  "img": "img/oscar-isaac.jpg",
+  "artist": "LucaFazPhoto",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg"
  }
 }

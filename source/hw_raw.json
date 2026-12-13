@@ -298,5 +298,675 @@
   "active_from": 1988,
   "films": 54,
   "films_src": "Viola Davis on screen and stage / Film"
+ },
+ "Johnny Depp": {
+  "title": "Johnny Depp",
+  "birth_year": 1963,
+  "birth_name": "John Christopher Depp II",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|Lori Allison|1983|1985|reason=divorced}}|{{marriage|[[Amber Heard]]|2015|2017|reason=divorced}}}}",
+  "active_from": 1984,
+  "films": 72,
+  "films_src": "Johnny Depp filmography / Film"
+ },
+ "Robert Downey Jr.": {
+  "title": "Robert Downey Jr.",
+  "birth_year": 1965,
+  "birth_name": "",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|[[Deborah Falconer]]|May 29, 1992|April 26, 2004|end=divorced}}|{{marriage|[[Susan Downey|Susan Levin]]|August 2005}}}}",
+  "active_from": 1970,
+  "films": 90,
+  "films_src": "Robert Downey Jr. on screen and stage / Film"
+ },
+ "Chris Hemsworth": {
+  "title": "Chris Hemsworth",
+  "birth_year": 1983,
+  "birth_name": "Christopher Hemsworth",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Elsa Pataky]]|2010}}",
+  "active_from": 2002,
+  "films": 41,
+  "films_src": "Chris Hemsworth / Filmography"
+ },
+ "Chris Evans (actor)": {
+  "title": "Chris Evans (actor)",
+  "birth_year": 1981,
+  "birth_name": "Christopher Robert Evans",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Alba Baptista]]|2023}}",
+  "active_from": 1997,
+  "films": 56,
+  "films_src": "List of Chris Evans performances / Film"
+ },
+ "Chris Pratt": {
+  "title": "Chris Pratt",
+  "birth_year": 1979,
+  "birth_name": "Christopher Michael Pratt",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|[[Anna Faris]]|2009|2018|end=divorced}}|{{marriage|[[Katherine Schwarzenegger]]|2019}}}}",
+  "active_from": 2000,
+  "films": 49,
+  "films_src": "List of roles and awards of Chris Pratt / Film"
+ },
+ "Mark Ruffalo": {
+  "title": "Mark Ruffalo",
+  "birth_year": 1967,
+  "birth_name": "Mark Alan Ruffalo",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Sunrise Coigney|2000}}",
+  "active_from": 1989,
+  "films": 74,
+  "films_src": "Mark Ruffalo on screen and stage / Film"
+ },
+ "Jeremy Renner": {
+  "title": "Jeremy Renner",
+  "birth_year": 1971,
+  "birth_name": "Jeremy Lee Renner",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Sonni Pacheco|2014|2015|end=divorced}}",
+  "active_from": 1995,
+  "films": 40,
+  "films_src": "Jeremy Renner / Filmography"
+ },
+ "Hugh Jackman": {
+  "title": "Hugh Jackman",
+  "birth_year": 1968,
+  "birth_name": "Hugh Michael Jackman",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Deborra-Lee Furness]]|1996|2025|end=divorced}}",
+  "active_from": 1994,
+  "films": 51,
+  "films_src": "Hugh Jackman filmography and discography / Film"
+ },
+ "Christian Bale": {
+  "title": "Christian Bale",
+  "birth_year": 1974,
+  "birth_name": "Christian Charles Philip Bale",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Sibi Blažić|29 January 2000}}",
+  "active_from": 1986,
+  "films": 52,
+  "films_src": "Christian Bale filmography / Film"
+ },
+ "Matt Damon": {
+  "title": "Matt Damon",
+  "birth_year": 1970,
+  "birth_name": "Matthew Paige Damon",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Luciana Bozán Barroso|December 9, 2005}}",
+  "active_from": 1987,
+  "films": 99,
+  "films_src": "Matt Damon filmography / Film"
+ },
+ "Ben Affleck": {
+  "title": "Ben Affleck",
+  "birth_year": 1972,
+  "birth_name": "Benjamin Geza Affleck-Boldt",
+  "marriages": 2,
+  "spouse_raw": "{{ubl|{{marriage|[[Jennifer Garner]]|2005|2018|end=divorced}}|{{marriage|[[Jennifer Lopez]]|2022|2025|end=divorced}}}}",
+  "active_from": 1981,
+  "films": null,
+  "films_src": ""
+ },
+ "Matthew McConaughey": {
+  "title": "Matthew McConaughey",
+  "birth_year": 1969,
+  "birth_name": "Matthew David McConaughey",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Camila Alves]]|2012}}",
+  "active_from": 1991,
+  "films": 61,
+  "films_src": "Matthew McConaughey filmography / Film"
+ },
+ "Joaquin Phoenix": {
+  "title": "Joaquin Phoenix",
+  "birth_year": 1974,
+  "birth_name": "Joaquín Rafael Bottom",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Rooney Mara]]|2019}}",
+  "active_from": 1982,
+  "films": 45,
+  "films_src": "Joaquin Phoenix filmography / Film"
+ },
+ "Anthony Hopkins": {
+  "title": "Anthony Hopkins",
+  "birth_year": 1937,
+  "birth_name": "Philip Anthony Hopkins",
+  "marriages": 3,
+  "spouse_raw": "{{unbulleted list | {{marriage|[[Petronella Barker (actress, born 1942)|Petronella Barker]]|1966|1972|end=divorced}} | {{marriage|Jennifer Lynton|1973|2002|end=",
+  "active_from": 1960,
+  "films": 98,
+  "films_src": "List of Anthony Hopkins performances / Film"
+ },
+ "Al Pacino": {
+  "title": "Al Pacino",
+  "birth_year": 1940,
+  "birth_name": "Alfredo James Pacino",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1967,
+  "films": 67,
+  "films_src": "Al Pacino on stage and screen / Film"
+ },
+ "Jack Nicholson": {
+  "title": "Jack Nicholson",
+  "birth_year": 1937,
+  "birth_name": "John Joseph Nicholson",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Sandra Knight]]|1962|1968|end=divorced}}",
+  "active_from": 1955,
+  "films": 65,
+  "films_src": "Jack Nicholson filmography / Film"
+ },
+ "Clint Eastwood": {
+  "title": "Clint Eastwood",
+  "birth_year": 1930,
+  "birth_name": "Clinton Eastwood Jr.",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list |{{marriage|Maggie Johnson|1953|1984|end=div}} |{{marriage|[[Dina Eastwood|Dina Ruiz]]|1996|2014|end=div}}}}",
+  "active_from": 1954,
+  "films": 68,
+  "films_src": "Clint Eastwood filmography / Film"
+ },
+ "Sylvester Stallone": {
+  "title": "Sylvester Stallone",
+  "birth_year": 1946,
+  "birth_name": "Sylvester Gardenzio Stallone",
+  "marriages": 3,
+  "spouse_raw": "{{plainlist| * {{marriage|Sasha Czack|1974|1985|end=div}} * {{marriage|[[Brigitte Nielsen]]|1985|1987|end=div}} * {{marriage|[[Jennifer Flavin]]|1997}} }}",
+  "active_from": 1968,
+  "films": 94,
+  "films_src": "Sylvester Stallone filmography / Film"
+ },
+ "Bruce Willis": {
+  "title": "Bruce Willis",
+  "birth_year": 1955,
+  "birth_name": "Walter Bruce Willis",
+  "marriages": 2,
+  "spouse_raw": "{{ubl | {{marriage|[[Demi Moore]]|November 21, 1987|October 18, 2000|end=divorced}} | {{marriage|[[Emma Heming Willis|Emma Heming]]|March 27, 2009}} }}",
+  "active_from": 1980,
+  "films": 125,
+  "films_src": "Bruce Willis filmography / Film"
+ },
+ "Mel Gibson": {
+  "title": "Mel Gibson",
+  "birth_year": 1956,
+  "birth_name": "Mel Colm-Cille Gerard Gibson",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Robyn Moore|1980|2011|end=div}}",
+  "active_from": null,
+  "films": 75,
+  "films_src": "Mel Gibson filmography / Film"
+ },
+ "Liam Neeson": {
+  "title": "Liam Neeson",
+  "birth_year": 1952,
+  "birth_name": "William John Neeson",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Natasha Richardson]]|1994|2009|end=died}}",
+  "active_from": 1976,
+  "films": 105,
+  "films_src": "Liam Neeson filmography / Film"
+ },
+ "Daniel Craig": {
+  "title": "Daniel Craig",
+  "birth_year": 1968,
+  "birth_name": "Daniel Wroughton Craig",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list| {{marriage|Fiona Loudon|1992|1994|reason=divorced}} | {{marriage|[[Rachel Weisz]]|2011}} }}",
+  "active_from": 1992,
+  "films": 50,
+  "films_src": "Daniel Craig / Filmography"
+ },
+ "Idris Elba": {
+  "title": "Idris Elba",
+  "birth_year": 1972,
+  "birth_name": "Idrissa Akuna Elba",
+  "marriages": 3,
+  "spouse_raw": "{{unbulleted list|{{marriage|Hanne Nørgaard|1999|2003|end=divorced}}|{{marriage|Sonya Nicole Hamlin|2006|2006|end=annulled}}|{{marriage|[[Sabrina Dhowre ]]|2019",
+  "active_from": 1994,
+  "films": 68,
+  "films_src": "Idris Elba filmography / Film"
+ },
+ "Jamie Foxx": {
+  "title": "Jamie Foxx",
+  "birth_year": 1967,
+  "birth_name": "Eric Marlon Bishop",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1988,
+  "films": 57,
+  "films_src": "Jamie Foxx filmography / Film"
+ },
+ "Eddie Murphy": {
+  "title": "Eddie Murphy",
+  "birth_year": 1961,
+  "birth_name": "Edward Regan Murphy",
+  "marriages": 2,
+  "spouse_raw": "{{marriage|Nicole Mitchell|1993|2006|end=div}}<br />{{marriage|Paige Butcher|2024}}",
+  "active_from": 1976,
+  "films": 50,
+  "films_src": "Eddie Murphy filmography / Film"
+ },
+ "Adam Sandler": {
+  "title": "Adam Sandler",
+  "birth_year": 1966,
+  "birth_name": "Adam Richard Sandler",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Jackie Titone]]|2003}}",
+  "active_from": 1987,
+  "films": 93,
+  "films_src": "Adam Sandler filmography / Film"
+ },
+ "Jim Carrey": {
+  "title": "Jim Carrey",
+  "birth_year": 1962,
+  "birth_name": "James Eugene Carrey",
+  "marriages": 3,
+  "spouse_raw": "{{unbulleted list | {{Marriage|Melissa Womer|March 28, 1987|1995|reason=divorced}} | {{Marriage|[[Lauren Holly]]|September 23, 1996|1997|reason=divorced}} | {{M",
+  "active_from": 1977,
+  "films": 45,
+  "films_src": "Jim Carrey filmography / Film"
+ },
+ "Ben Stiller": {
+  "title": "Ben Stiller",
+  "birth_year": 1965,
+  "birth_name": "Benjamin Edward Meara Stiller",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Christine Taylor]]|May 13, 2000}}",
+  "active_from": 1975,
+  "films": 96,
+  "films_src": "Ben Stiller filmography / Film"
+ },
+ "Steve Carell": {
+  "title": "Steve Carell",
+  "birth_year": 1962,
+  "birth_name": "Steven John Carell",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Nancy Walls]]|1995}}",
+  "active_from": 1989,
+  "films": 50,
+  "films_src": "Steve Carell / Film"
+ },
+ "Kevin Hart": {
+  "title": "Kevin Hart",
+  "birth_year": 1979,
+  "birth_name": "Kevin Darnell Hart",
+  "marriages": 2,
+  "spouse_raw": "{{plainlist| * {{marriage|[[Torrei Hart|Torrei Skipper]]|2003|2011|end=div}} * {{marriage|Eniko Parrish|2016}} }}",
+  "active_from": 2001,
+  "films": 64,
+  "films_src": "main article / Filmography"
+ },
+ "Vin Diesel": {
+  "title": "Vin Diesel",
+  "birth_year": 1967,
+  "birth_name": "Mark Sinclair Vincent",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1990,
+  "films": 41,
+  "films_src": "Vin Diesel / Filmography"
+ },
+ "Jason Statham": {
+  "title": "Jason Statham",
+  "birth_year": 1967,
+  "birth_name": "<!--- Leave this blank per format as he does not use a stage name --->",
+  "marriages": 0,
+  "spouse_raw": "| partner = [[Rosie Huntington-Whiteley]]<br />(2010–present; engaged)",
+  "active_from": 1993,
+  "films": 58,
+  "films_src": "Jason Statham / Filmography"
+ },
+ "Mark Wahlberg": {
+  "title": "Mark Wahlberg",
+  "birth_year": 1971,
+  "birth_name": "",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Rhea Durham]]|August 1, 2009}}",
+  "active_from": 1989,
+  "films": 67,
+  "films_src": "Mark Wahlberg filmography / Film"
+ },
+ "Ryan Gosling": {
+  "title": "Ryan Gosling",
+  "birth_year": 1980,
+  "birth_name": "Ryan Thomas Gosling",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1992,
+  "films": 37,
+  "films_src": "Ryan Gosling filmography / Films"
+ },
+ "Bradley Cooper": {
+  "title": "Bradley Cooper",
+  "birth_year": 1975,
+  "birth_name": "Bradley Charles Cooper",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Jennifer Esposito]]|2006|2007|end=divorced}}",
+  "active_from": 1999,
+  "films": null,
+  "films_src": ""
+ },
+ "Timothée Chalamet": {
+  "title": "Timothée Chalamet",
+  "birth_year": 1995,
+  "birth_name": "Timothée Hal Chalamet",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 2007,
+  "films": 27,
+  "films_src": "List of Timothée Chalamet performances / Filmography"
+ },
+ "Tom Holland": {
+  "title": "Tom Holland",
+  "birth_year": 1996,
+  "birth_name": "Thomas Stanley Holland",
+  "marriages": 1,
+  "spouse_raw": "{{Marriage|[[Zendaya]]|2026}}",
+  "active_from": 2008,
+  "films": 28,
+  "films_src": "List of roles and awards of Tom Holland / Filmography"
+ },
+ "Robert Pattinson": {
+  "title": "Robert Pattinson",
+  "birth_year": 1986,
+  "birth_name": "Robert Douglas Thomas Pattinson",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 2004,
+  "films": 40,
+  "films_src": "Robert Pattinson filmography / Film"
+ },
+ "Daniel Radcliffe": {
+  "title": "Daniel Radcliffe",
+  "birth_year": 1989,
+  "birth_name": "Daniel Jacob Radcliffe",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 2001,
+  "films": 32,
+  "films_src": "Daniel Radcliffe on screen and stage / Film"
+ },
+ "Emma Watson": {
+  "title": "Emma Watson",
+  "birth_year": 1990,
+  "birth_name": "Emma Charlotte Duerre Watson",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1999,
+  "films": 0,
+  "films_src": ""
+ },
+ "Emma Stone": {
+  "title": "Emma Stone",
+  "birth_year": 1988,
+  "birth_name": "Emily Jean Stone",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Dave McCary]]|2020}}",
+  "active_from": 2004,
+  "films": 34,
+  "films_src": "List of Emma Stone performances / Film"
+ },
+ "Jennifer Lawrence": {
+  "title": "Jennifer Lawrence",
+  "birth_year": 1990,
+  "birth_name": "Jennifer Shrader Lawrence",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Cooke Maroney]]|2019}}",
+  "active_from": 2006,
+  "films": 33,
+  "films_src": "Jennifer Lawrence / Filmography"
+ },
+ "Anne Hathaway": {
+  "title": "Anne Hathaway",
+  "birth_year": 1982,
+  "birth_name": "Anne Jacqueline Hathaway",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Adam Shulman|2012}}",
+  "active_from": 1999,
+  "films": 56,
+  "films_src": "List of Anne Hathaway performances / Film"
+ },
+ "Natalie Portman": {
+  "title": "Natalie Portman",
+  "birth_year": 1981,
+  "birth_name": "Natalie Hershlag",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Benjamin Millepied]]|2012|2024|end=divorced}}",
+  "active_from": 1993,
+  "films": 64,
+  "films_src": "Natalie Portman filmography / Film"
+ },
+ "Cate Blanchett": {
+  "title": "Cate Blanchett",
+  "birth_year": 1969,
+  "birth_name": "Catherine Élise Blanchett",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Andrew Upton]]|1997}}",
+  "active_from": 1990,
+  "films": null,
+  "films_src": ""
+ },
+ "Charlize Theron": {
+  "title": "Charlize Theron",
+  "birth_year": 1975,
+  "birth_name": "",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1995,
+  "films": 57,
+  "films_src": "Charlize Theron filmography / Film"
+ },
+ "Reese Witherspoon": {
+  "title": "Reese Witherspoon",
+  "birth_year": 1976,
+  "birth_name": "Laura Jeanne Reese Witherspoon",
+  "marriages": 2,
+  "spouse_raw": "{{unbulleted list |{{marriage|[[Ryan Phillippe]]|June 5, 1999|October 5, 2007|end=divorced}} |{{marriage|Jim Toth|March 26, 2011|March 24, 2023|end=divorced}} }",
+  "active_from": 1991,
+  "films": null,
+  "films_src": ""
+ },
+ "Amy Adams": {
+  "title": "Amy Adams",
+  "birth_year": 1974,
+  "birth_name": "<!--Valid citation required for full name for BLP. (WP:BLPPRIVACY)-->",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Darren Le Gallo]]|2015}}",
+  "active_from": 1994,
+  "films": null,
+  "films_src": ""
+ },
+ "Jessica Chastain": {
+  "title": "Jessica Chastain",
+  "birth_year": 1977,
+  "birth_name": "Jessica Michelle Chastain",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Gian Luca Passi de Preposulo|2017}}",
+  "active_from": 1998,
+  "films": 47,
+  "films_src": "List of Jessica Chastain performances / Film"
+ },
+ "Gal Gadot": {
+  "title": "Gal Gadot",
+  "birth_year": 1985,
+  "birth_name": "",
+  "marriages": 1,
+  "spouse_raw": "<!-- See note. Both \"Yaron\" and \"Jaron\" have been given as the spelling of his name. \"Jaron\" is used on his social media accounts, and his Instagram has been ta",
+  "active_from": 2004,
+  "films": 28,
+  "films_src": "Gal Gadot / Filmography"
+ },
+ "Zoe Saldaña": {
+  "title": "Zoe Saldaña",
+  "birth_year": 1978,
+  "birth_name": "Zoë Yadira Saldaña Nazario",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Marco Perego-Saldaña|2013}}",
+  "active_from": 1999,
+  "films": 58,
+  "films_src": "main article / Filmography"
+ },
+ "Salma Hayek": {
+  "title": "Salma Hayek",
+  "birth_year": 1966,
+  "birth_name": "Salma Valgarma Hayek Jiménez",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[François-Henri Pinault]]|2009}}",
+  "active_from": 1988,
+  "films": null,
+  "films_src": ""
+ },
+ "Penélope Cruz": {
+  "title": "Penélope Cruz",
+  "birth_year": 1974,
+  "birth_name": "Penélope Cruz Sánchez",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Javier Bardem]]|2010}}",
+  "active_from": 1989,
+  "films": 76,
+  "films_src": "Penélope Cruz filmography / Film"
+ },
+ "Lupita Nyong'o": {
+  "title": "Lupita Nyong'o",
+  "birth_year": 1983,
+  "birth_name": "Lupita Amondi Nyong'o",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 2005,
+  "films": 17,
+  "films_src": "main article / Film"
+ },
+ "Octavia Spencer": {
+  "title": "Octavia Spencer",
+  "birth_year": 1970,
+  "birth_name": "Octavia Lenora Spencer",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1996,
+  "films": 87,
+  "films_src": "Octavia Spencer / Filmography"
+ },
+ "Whoopi Goldberg": {
+  "title": "Whoopi Goldberg",
+  "birth_year": 1955,
+  "birth_name": "Caryn Elaine Johnson",
+  "marriages": 3,
+  "spouse_raw": "{{plainlist| * {{marriage|Alvin Martin<br />|1973|1979|end=divorced}} * {{marriage|[[David Claessen]]<br />|1986|1988|end=divorced}} * {{marriage|Lyle Trachtenb",
+  "active_from": 1982,
+  "films": 110,
+  "films_src": "Whoopi Goldberg on screen and stage / Film"
+ },
+ "Jodie Foster": {
+  "title": "Jodie Foster",
+  "birth_year": 1962,
+  "birth_name": "Alicia Christian Foster",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Alexandra Hedison]]|2014}}",
+  "active_from": 1965,
+  "films": 52,
+  "films_src": "Jodie Foster filmography / Film"
+ },
+ "Sigourney Weaver": {
+  "title": "Sigourney Weaver",
+  "birth_year": 1949,
+  "birth_name": "Susan Alexandra Weaver",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|Jim Simpson|1984}}",
+  "active_from": 1971,
+  "films": 72,
+  "films_src": "List of Sigourney Weaver performances / Filmography"
+ },
+ "Helen Mirren": {
+  "title": "Helen Mirren",
+  "birth_year": 1945,
+  "birth_name": "Ilyena Lydia Mironoff",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Taylor Hackford]]|31 December 1997}}",
+  "active_from": 1963,
+  "films": null,
+  "films_src": ""
+ },
+ "Judi Dench": {
+  "title": "Judi Dench",
+  "birth_year": 1934,
+  "birth_name": "Judith Olivia Dench",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Michael Williams (actor)|Michael Williams]]|1971|2001|end=died}}",
+  "active_from": 1957,
+  "films": 68,
+  "films_src": "List of Judi Dench performances / Filmography"
+ },
+ "Emily Blunt": {
+  "title": "Emily Blunt",
+  "birth_year": 1983,
+  "birth_name": "Emily Olivia Laura Blunt",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[John Krasinski]]|2010}}",
+  "active_from": 2001,
+  "films": 45,
+  "films_src": "List of Emily Blunt performances / Film"
+ },
+ "Kristen Stewart": {
+  "title": "Kristen Stewart",
+  "birth_year": 1990,
+  "birth_name": "Kristen Jaymes Stewart",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Dylan Meyer (screenwriter)|Dylan Meyer]]|2025}}",
+  "active_from": 1999,
+  "films": 55,
+  "films_src": "Kristen Stewart / Filmography"
+ },
+ "Anya Taylor-Joy": {
+  "title": "Anya Taylor-Joy",
+  "birth_year": 1996,
+  "birth_name": "Anya-Josephine Marie Taylor-Joy",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Malcolm McRae]]|1 April 2022}}",
+  "active_from": 2013,
+  "films": 0,
+  "films_src": ""
+ },
+ "Florence Pugh": {
+  "title": "Florence Pugh",
+  "birth_year": 1996,
+  "birth_name": "",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 2014,
+  "films": 27,
+  "films_src": "main article / Filmography"
+ },
+ "Pedro Pascal": {
+  "title": "Pedro Pascal",
+  "birth_year": 1975,
+  "birth_name": "José Pedro Balmaceda Pascal",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1996,
+  "films": 34,
+  "films_src": "Pedro Pascal on screen and stage / Film"
+ },
+ "Oscar Isaac": {
+  "title": "Oscar Isaac",
+  "birth_year": 1979,
+  "birth_name": "Óscar Isaac Hernández Estrada",
+  "marriages": 1,
+  "spouse_raw": "{{marriage|[[Elvira Lind]]|2017}}",
+  "active_from": 1998,
+  "films": 52,
+  "films_src": "List of roles and awards of Oscar Isaac / Filmography"
+ },
+ "Michael B. Jordan": {
+  "title": "Michael B. Jordan",
+  "birth_year": 1987,
+  "birth_name": "Michael Bakari Jordan",
+  "marriages": 0,
+  "spouse_raw": "",
+  "active_from": 1999,
+  "films": 0,
+  "films_src": ""
  }
 }

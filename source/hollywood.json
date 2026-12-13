@@ -324,6 +324,576 @@
    10,
    38,
    "Has won an Emmy, an Oscar, a Tony and a Grammy."
+  ],
+  [
+   "Johnny Depp",
+   "Johnny Depp",
+   1963,
+   72,
+   150000000,
+   21,
+   42,
+   "Played Captain Jack Sparrow in Pirates of the Caribbean."
+  ],
+  [
+   "Robert Downey Jr.",
+   "Robert Downey Jr.",
+   1965,
+   90,
+   300000000,
+   18,
+   56,
+   "Played Iron Man and won an Oscar for Oppenheimer."
+  ],
+  [
+   "Chris Hemsworth",
+   "Chris Hemsworth",
+   1983,
+   41,
+   130000000,
+   20,
+   24,
+   "Plays Thor in the Marvel films."
+  ],
+  [
+   "Chris Evans (actor)",
+   "Chris Evans",
+   1981,
+   56,
+   110000000,
+   22,
+   29,
+   "Played Captain America in the Marvel films."
+  ],
+  [
+   "Chris Pratt",
+   "Chris Pratt",
+   1979,
+   49,
+   100000000,
+   23,
+   26,
+   "Plays Star-Lord in Guardians of the Galaxy."
+  ],
+  [
+   "Mark Ruffalo",
+   "Mark Ruffalo",
+   1967,
+   74,
+   35000000,
+   15,
+   37,
+   "Plays Bruce Banner, the Hulk."
+  ],
+  [
+   "Jeremy Renner",
+   "Jeremy Renner",
+   1971,
+   40,
+   80000000,
+   15,
+   31,
+   "Plays the archer Hawkeye."
+  ],
+  [
+   "Hugh Jackman",
+   "Hugh Jackman",
+   1968,
+   51,
+   100000000,
+   18,
+   32,
+   "Has played Wolverine for more than two decades."
+  ],
+  [
+   "Christian Bale",
+   "Christian Bale",
+   1974,
+   52,
+   120000000,
+   26,
+   40,
+   "Played Batman in the Dark Knight trilogy."
+  ],
+  [
+   "Matt Damon",
+   "Matt Damon",
+   1970,
+   99,
+   170000000,
+   17,
+   39,
+   "Won an Oscar for writing Good Will Hunting."
+  ],
+  [
+   "Matthew McConaughey",
+   "Matthew McConaughey",
+   1969,
+   61,
+   200000000,
+   23,
+   35,
+   "Won the Best Actor Oscar for Dallas Buyers Club."
+  ],
+  [
+   "Joaquin Phoenix",
+   "Joaquin Phoenix",
+   1974,
+   45,
+   80000000,
+   19,
+   44,
+   "Won the Best Actor Oscar for Joker."
+  ],
+  [
+   "Anthony Hopkins",
+   "Anthony Hopkins",
+   1937,
+   98,
+   160000000,
+   20,
+   66,
+   "Won Oscars for The Silence of the Lambs and The Father."
+  ],
+  [
+   "Al Pacino",
+   "Al Pacino",
+   1940,
+   67,
+   120000000,
+   18,
+   59,
+   "Played Michael Corleone in The Godfather."
+  ],
+  [
+   "Jack Nicholson",
+   "Jack Nicholson",
+   1937,
+   65,
+   400000000,
+   19,
+   71,
+   "Has won three acting Oscars."
+  ],
+  [
+   "Clint Eastwood",
+   "Clint Eastwood",
+   1930,
+   68,
+   375000000,
+   17,
+   72,
+   "A Western star who became an Oscar-winning director."
+  ],
+  [
+   "Sylvester Stallone",
+   "Sylvester Stallone",
+   1946,
+   94,
+   400000000,
+   26,
+   58,
+   "Wrote and starred in Rocky."
+  ],
+  [
+   "Bruce Willis",
+   "Bruce Willis",
+   1955,
+   125,
+   250000000,
+   17,
+   46,
+   "Played John McClane in Die Hard."
+  ],
+  [
+   "Mel Gibson",
+   "Mel Gibson",
+   1956,
+   75,
+   425000000,
+   24,
+   50,
+   "Starred in Mad Max and directed Braveheart."
+  ],
+  [
+   "Liam Neeson",
+   "Liam Neeson",
+   1952,
+   105,
+   145000000,
+   17,
+   50,
+   "Starred in Schindler’s List and Taken."
+  ],
+  [
+   "Daniel Craig",
+   "Daniel Craig",
+   1968,
+   50,
+   160000000,
+   20,
+   34,
+   "Played James Bond in five films."
+  ],
+  [
+   "Idris Elba",
+   "Idris Elba",
+   1972,
+   68,
+   40000000,
+   16,
+   32,
+   "Known for Luther and for his work as a DJ."
+  ],
+  [
+   "Jamie Foxx",
+   "Jamie Foxx",
+   1967,
+   57,
+   170000000,
+   16,
+   38,
+   "Won the Best Actor Oscar for playing Ray Charles."
+  ],
+  [
+   "Eddie Murphy",
+   "Eddie Murphy",
+   1961,
+   50,
+   200000000,
+   17,
+   50,
+   "Voices Donkey in the Shrek films."
+  ],
+  [
+   "Adam Sandler",
+   "Adam Sandler",
+   1966,
+   93,
+   440000000,
+   18,
+   39,
+   "A comedy star who began on Saturday Night Live."
+  ],
+  [
+   "Jim Carrey",
+   "Jim Carrey",
+   1962,
+   45,
+   180000000,
+   17,
+   49,
+   "Known for The Mask and Ace Ventura."
+  ],
+  [
+   "Ben Stiller",
+   "Ben Stiller",
+   1965,
+   96,
+   200000000,
+   26,
+   51,
+   "Starred in Zoolander and Night at the Museum."
+  ],
+  [
+   "Steve Carell",
+   "Steve Carell",
+   1962,
+   50,
+   80000000,
+   16,
+   37,
+   "Played Michael Scott in The Office."
+  ],
+  [
+   "Kevin Hart",
+   "Kevin Hart",
+   1979,
+   64,
+   450000000,
+   16,
+   25,
+   "One of the world’s top-earning stand-up comedians."
+  ],
+  [
+   "Vin Diesel",
+   "Vin Diesel",
+   1967,
+   41,
+   225000000,
+   19,
+   36,
+   "Stars as Dominic Toretto in Fast & Furious."
+  ],
+  [
+   "Jason Statham",
+   "Jason Statham",
+   1967,
+   58,
+   90000000,
+   12,
+   33,
+   "Was a competitive diver before acting."
+  ],
+  [
+   "Mark Wahlberg",
+   "Mark Wahlberg",
+   1971,
+   67,
+   400000000,
+   25,
+   37,
+   "Started out as the rapper Marky Mark."
+  ],
+  [
+   "Ryan Gosling",
+   "Ryan Gosling",
+   1980,
+   37,
+   70000000,
+   17,
+   34,
+   "Played Ken in Barbie."
+  ],
+  [
+   "Timothée Chalamet",
+   "Timothée Chalamet",
+   1995,
+   27,
+   25000000,
+   19,
+   19,
+   "Plays Paul Atreides in Dune."
+  ],
+  [
+   "Tom Holland",
+   "Tom Holland",
+   1996,
+   28,
+   25000000,
+   20,
+   18,
+   "Plays Spider-Man in the Marvel films."
+  ],
+  [
+   "Robert Pattinson",
+   "Robert Pattinson",
+   1986,
+   40,
+   100000000,
+   28,
+   22,
+   "Went from Twilight to playing Batman."
+  ],
+  [
+   "Daniel Radcliffe",
+   "Daniel Radcliffe",
+   1989,
+   32,
+   110000000,
+   20,
+   25,
+   "Played Harry Potter in all eight films."
+  ],
+  [
+   "Emma Stone",
+   "Emma Stone",
+   1988,
+   34,
+   40000000,
+   14,
+   22,
+   "Won Best Actress Oscars for La La Land and Poor Things."
+  ],
+  [
+   "Jennifer Lawrence",
+   "Jennifer Lawrence",
+   1990,
+   33,
+   160000000,
+   23,
+   20,
+   "Played Katniss Everdeen in The Hunger Games."
+  ],
+  [
+   "Anne Hathaway",
+   "Anne Hathaway",
+   1982,
+   56,
+   80000000,
+   22,
+   27,
+   "Won an Oscar for Les Misérables."
+  ],
+  [
+   "Natalie Portman",
+   "Natalie Portman",
+   1981,
+   64,
+   90000000,
+   15,
+   33,
+   "Won the Best Actress Oscar for Black Swan."
+  ],
+  [
+   "Charlize Theron",
+   "Charlize Theron",
+   1975,
+   57,
+   170000000,
+   14,
+   31,
+   "Won the Best Actress Oscar for Monster."
+  ],
+  [
+   "Jessica Chastain",
+   "Jessica Chastain",
+   1977,
+   47,
+   50000000,
+   23,
+   28,
+   "Won the Best Actress Oscar for The Eyes of Tammy Faye."
+  ],
+  [
+   "Gal Gadot",
+   "Gal Gadot",
+   1985,
+   28,
+   30000000,
+   8,
+   22,
+   "Plays Wonder Woman."
+  ],
+  [
+   "Zoe Saldaña",
+   "Zoe Saldaña",
+   1978,
+   58,
+   40000000,
+   23,
+   27,
+   "Stars in both Avatar and Guardians of the Galaxy."
+  ],
+  [
+   "Penélope Cruz",
+   "Penélope Cruz",
+   1974,
+   76,
+   85000000,
+   19,
+   37,
+   "The first Spanish actress to win an Oscar."
+  ],
+  [
+   "Lupita Nyong'o",
+   "Lupita Nyong'o",
+   1983,
+   17,
+   10000000,
+   18,
+   21,
+   "Won an Oscar for 12 Years a Slave."
+  ],
+  [
+   "Octavia Spencer",
+   "Octavia Spencer",
+   1970,
+   87,
+   14000000,
+   20,
+   30,
+   "Won an Oscar for The Help."
+  ],
+  [
+   "Whoopi Goldberg",
+   "Whoopi Goldberg",
+   1955,
+   110,
+   60000000,
+   18,
+   44,
+   "Has won an Emmy, a Grammy, an Oscar and a Tony."
+  ],
+  [
+   "Jodie Foster",
+   "Jodie Foster",
+   1962,
+   52,
+   100000000,
+   21,
+   61,
+   "Won her first Oscar at the age of 26."
+  ],
+  [
+   "Sigourney Weaver",
+   "Sigourney Weaver",
+   1949,
+   72,
+   60000000,
+   20,
+   55,
+   "Played Ripley in the Alien films."
+  ],
+  [
+   "Judi Dench",
+   "Judi Dench",
+   1934,
+   68,
+   45000000,
+   17,
+   69,
+   "Played M in eight James Bond films."
+  ],
+  [
+   "Emily Blunt",
+   "Emily Blunt",
+   1983,
+   45,
+   80000000,
+   21,
+   25,
+   "Starred in A Quiet Place and Mary Poppins Returns."
+  ],
+  [
+   "Kristen Stewart",
+   "Kristen Stewart",
+   1990,
+   55,
+   70000000,
+   20,
+   27,
+   "Played Bella Swan in Twilight."
+  ],
+  [
+   "Florence Pugh",
+   "Florence Pugh",
+   1996,
+   27,
+   8000000,
+   12,
+   12,
+   "Was Oscar-nominated for Little Women."
+  ],
+  [
+   "Pedro Pascal",
+   "Pedro Pascal",
+   1975,
+   34,
+   10000000,
+   24,
+   30,
+   "Stars in The Mandalorian and The Last of Us."
+  ],
+  [
+   "Oscar Isaac",
+   "Oscar Isaac",
+   1979,
+   52,
+   12000000,
+   26,
+   28,
+   "Played Poe Dameron in Star Wars."
   ]
  ]
 }
