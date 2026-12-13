@@ -3,10 +3,6 @@
  "color": "#7a1f2b",
  "stats": [
   {
-   "k": "Year born",
-   "u": ""
-  },
-  {
    "k": "Magic",
    "u": "/100"
   },
@@ -27,12 +23,11 @@
    "u": ""
   }
  ],
- "note": "Birth years and pictures come from the Harry Potter Wiki (fan wiki). Magic, Courage, Cunning and Wisdom are this game’s own ratings out of 100, based on the books and films: there are no official numbers. Known spells counts the spells that the character’s Harry Potter Wiki page links to, across the books, films and video games, so teachers who appear in the games score high. Lucius Malfoy, Tonks, Cedric and Fleur have a birth window of two years in the books; the later year is used. Pictures are © Warner Bros., used here for a private fan game.",
+ "note": "Pictures come from the Harry Potter Wiki (fan wiki). Magic, Courage, Cunning and Wisdom are this game’s own ratings out of 100, based on the books and films: there are no official numbers. Known spells counts the spells that the character’s Harry Potter Wiki page links to, across the books, films and video games, so teachers who appear in the games score high. Pictures are © Warner Bros., used here for a private fan game.",
  "cards": [
   [
    "HP: Harry Potter",
    "Harry Potter",
-   1980,
    82,
    98,
    70,
@@ -43,7 +38,6 @@
   [
    "HP: Hermione Granger",
    "Hermione Granger",
-   1979,
    88,
    90,
    80,
@@ -54,7 +48,6 @@
   [
    "HP: Ronald Weasley",
    "Ron Weasley",
-   1980,
    68,
    84,
    55,
@@ -65,7 +58,6 @@
   [
    "HP: Albus Dumbledore",
    "Albus Dumbledore",
-   1881,
    100,
    92,
    95,
@@ -76,7 +68,6 @@
   [
    "HP: Severus Snape",
    "Severus Snape",
-   1960,
    93,
    95,
    97,
@@ -87,7 +78,6 @@
   [
    "HP: Tom Riddle",
    "Lord Voldemort",
-   1926,
    99,
    60,
    96,
@@ -98,7 +88,6 @@
   [
    "HP: Rubeus Hagrid",
    "Rubeus Hagrid",
-   1928,
    50,
    88,
    25,
@@ -109,7 +98,6 @@
   [
    "HP: Minerva McGonagall",
    "Minerva McGonagall",
-   1935,
    92,
    91,
    70,
@@ -120,7 +108,6 @@
   [
    "HP: Sirius Black",
    "Sirius Black",
-   1959,
    85,
    93,
    65,
@@ -131,7 +118,6 @@
   [
    "HP: Remus Lupin",
    "Remus Lupin",
-   1960,
    84,
    86,
    62,
@@ -142,7 +128,6 @@
   [
    "HP: Draco Malfoy",
    "Draco Malfoy",
-   1980,
    70,
    40,
    78,
@@ -153,7 +138,6 @@
   [
    "HP: Neville Longbottom",
    "Neville Longbottom",
-   1980,
    66,
    96,
    35,
@@ -164,7 +148,6 @@
   [
    "HP: Luna Lovegood",
    "Luna Lovegood",
-   1981,
    72,
    87,
    50,
@@ -175,7 +158,6 @@
   [
    "HP: Ginevra Weasley",
    "Ginny Weasley",
-   1981,
    78,
    90,
    66,
@@ -186,7 +168,6 @@
   [
    "HP: Fred Weasley",
    "Fred Weasley",
-   1978,
    74,
    88,
    84,
@@ -197,7 +178,6 @@
   [
    "HP: George Weasley",
    "George Weasley",
-   1978,
    73,
    87,
    83,
@@ -208,7 +188,6 @@
   [
    "HP: Bellatrix Lestrange",
    "Bellatrix Lestrange",
-   1951,
    94,
    75,
    72,
@@ -219,7 +198,6 @@
   [
    "HP: Lucius Malfoy",
    "Lucius Malfoy",
-   1954,
    80,
    35,
    88,
@@ -230,7 +208,6 @@
   [
    "HP: Nymphadora Tonks",
    "Tonks",
-   1973,
    79,
    89,
    58,
@@ -241,7 +218,6 @@
   [
    "HP: Cedric Diggory",
    "Cedric Diggory",
-   1977,
    76,
    85,
    48,
@@ -252,7 +228,6 @@
   [
    "HP: Fleur Delacour",
    "Fleur Delacour",
-   1977,
    75,
    80,
    59,
@@ -263,7 +238,6 @@
   [
    "HP: Viktor Krum",
    "Viktor Krum",
-   1976,
    77,
    82,
    45,
@@ -274,7 +248,6 @@
   [
    "HP: Molly Weasley",
    "Molly Weasley",
-   1949,
    83,
    91,
    57,
@@ -285,7 +258,6 @@
   [
    "HP: Arthur Weasley",
    "Arthur Weasley",
-   1950,
    69,
    83,
    42,
@@ -296,7 +268,6 @@
   [
    "HP: Gilderoy Lockhart",
    "Gilderoy Lockhart",
-   1964,
    30,
    10,
    90,
@@ -307,7 +278,6 @@
   [
    "HP: James Potter I",
    "James Potter",
-   1960,
    81,
    94,
    74,
@@ -318,7 +288,6 @@
   [
    "HP: Lily J. Potter",
    "Lily Potter",
-   1960,
    86,
    97,
    60,
@@ -329,7 +298,6 @@
   [
    "HP: Newton Scamander",
    "Newt Scamander",
-   1897,
    87,
    89,
    56,
@@ -340,7 +308,6 @@
   [
    "HP: Narcissa Malfoy",
    "Narcissa Malfoy",
-   1955,
    71,
    72,
    86,
@@ -351,7 +318,6 @@
   [
    "HP: Percy Weasley",
    "Percy Weasley",
-   1976,
    67,
    63,
    52,
@@ -362,7 +328,6 @@
   [
    "HP: William Weasley",
    "Bill Weasley",
-   1970,
    80,
    85,
    61,
@@ -373,13 +338,692 @@
   [
    "HP: Charles Weasley",
    "Charlie Weasley",
-   1972,
    75,
    90,
    44,
    63,
    6,
    "Works with dragons in Romania."
+  ],
+  [
+   "HP: Dolores Umbridge",
+   "Dolores Umbridge",
+   72,
+   45,
+   88,
+   40,
+   74,
+   "The pink-loving Ministry official everyone loves to hate."
+  ],
+  [
+   "HP: Alastor Moody",
+   "Mad-Eye Moody",
+   90,
+   94,
+   78,
+   74,
+   16,
+   "A battle-scarred Auror with a magical eye."
+  ],
+  [
+   "HP: Peter Pettigrew",
+   "Peter Pettigrew",
+   55,
+   12,
+   70,
+   30,
+   21,
+   "Betrayed the Potters and hid for years as a rat."
+  ],
+  [
+   "HP: Horace Slughorn",
+   "Horace Slughorn",
+   84,
+   50,
+   76,
+   75,
+   18,
+   "Potions master who collects talented students."
+  ],
+  [
+   "HP: Kingsley Shacklebolt",
+   "Kingsley Shacklebolt",
+   88,
+   90,
+   70,
+   85,
+   10,
+   "An Auror who becomes Minister for Magic."
+  ],
+  [
+   "HP: Sybill Trelawney",
+   "Sybill Trelawney",
+   45,
+   48,
+   28,
+   42,
+   9,
+   "Divination teacher who made the prophecy about Harry."
+  ],
+  [
+   "HP: Filius Flitwick",
+   "Filius Flitwick",
+   89,
+   82,
+   62,
+   84,
+   90,
+   "Charms master and former duelling champion."
+  ],
+  [
+   "HP: Cho Chang",
+   "Cho Chang",
+   64,
+   70,
+   48,
+   62,
+   5,
+   "Ravenclaw Seeker and member of Dumbledore’s Army."
+  ],
+  [
+   "HP: Garrick Ollivander",
+   "Ollivander",
+   70,
+   60,
+   55,
+   90,
+   12,
+   "Wandmaker who remembers every wand he has sold."
+  ],
+  [
+   "HP: Gellert Grindelwald",
+   "Gellert Grindelwald",
+   98,
+   72,
+   97,
+   80,
+   22,
+   "Dark wizard who was defeated by Dumbledore in 1945."
+  ],
+  [
+   "HP: Quirinus Quirrell",
+   "Professor Quirrell",
+   68,
+   30,
+   72,
+   52,
+   78,
+   "Hid Voldemort under his turban."
+  ],
+  [
+   "HP: Bartemius Crouch Junior",
+   "Barty Crouch Jr.",
+   86,
+   65,
+   94,
+   45,
+   75,
+   "Spent a year disguised as Mad-Eye Moody."
+  ],
+  [
+   "HP: Argus Filch",
+   "Argus Filch",
+   2,
+   35,
+   50,
+   30,
+   9,
+   "The Hogwarts caretaker, a Squib with no magic."
+  ],
+  [
+   "HP: Pomona Sprout",
+   "Pomona Sprout",
+   80,
+   84,
+   40,
+   78,
+   18,
+   "Herbology teacher and head of Hufflepuff."
+  ],
+  [
+   "HP: Dobby",
+   "Dobby",
+   75,
+   95,
+   52,
+   55,
+   9,
+   "A free house-elf who gave his life for his friends."
+  ],
+  [
+   "HP: Kreacher",
+   "Kreacher",
+   70,
+   68,
+   58,
+   45,
+   4,
+   "The Black family’s grumpy house-elf."
+  ],
+  [
+   "HP: Winky",
+   "Winky",
+   62,
+   30,
+   30,
+   35,
+   5,
+   "The Crouch family’s loyal house-elf."
+  ],
+  [
+   "HP: Dudley Dursley",
+   "Dudley Dursley",
+   0,
+   25,
+   30,
+   20,
+   3,
+   "Harry’s spoilt Muggle cousin."
+  ],
+  [
+   "HP: Vernon Dursley",
+   "Vernon Dursley",
+   0,
+   22,
+   35,
+   18,
+   5,
+   "Harry’s uncle, who hates anything magical."
+  ],
+  [
+   "HP: Petunia Dursley",
+   "Petunia Dursley",
+   0,
+   30,
+   48,
+   30,
+   4,
+   "Harry’s aunt and Lily’s sister."
+  ],
+  [
+   "HP: Seamus Finnigan",
+   "Seamus Finnigan",
+   58,
+   76,
+   42,
+   40,
+   11,
+   "Gryffindor known for making things explode."
+  ],
+  [
+   "HP: Dean Thomas",
+   "Dean Thomas",
+   60,
+   78,
+   45,
+   55,
+   11,
+   "Gryffindor and West Ham football fan."
+  ],
+  [
+   "HP: Lavender Brown",
+   "Lavender Brown",
+   52,
+   70,
+   38,
+   35,
+   8,
+   "Gryffindor who adored Divination."
+  ],
+  [
+   "HP: Parvati Patil",
+   "Parvati Patil",
+   58,
+   72,
+   44,
+   50,
+   10,
+   "Gryffindor twin and member of Dumbledore’s Army."
+  ],
+  [
+   "HP: Padma Patil",
+   "Padma Patil",
+   60,
+   64,
+   46,
+   62,
+   3,
+   "Ravenclaw twin and prefect."
+  ],
+  [
+   "HP: Oliver Wood",
+   "Oliver Wood",
+   62,
+   80,
+   40,
+   45,
+   0,
+   "Quidditch-mad Gryffindor captain."
+  ],
+  [
+   "HP: Angelina Johnson",
+   "Angelina Johnson",
+   66,
+   82,
+   46,
+   58,
+   10,
+   "Gryffindor Chaser and later captain."
+  ],
+  [
+   "HP: Katie Bell",
+   "Katie Bell",
+   60,
+   76,
+   41,
+   54,
+   14,
+   "Gryffindor Chaser who was cursed by a necklace."
+  ],
+  [
+   "HP: Lee Jordan",
+   "Lee Jordan",
+   57,
+   79,
+   61,
+   51,
+   8,
+   "Quidditch commentator and voice of Potterwatch."
+  ],
+  [
+   "HP: Colin Creevey",
+   "Colin Creevey",
+   42,
+   85,
+   28,
+   36,
+   10,
+   "Harry’s biggest fan, always carrying a camera."
+  ],
+  [
+   "HP: Vincent Crabbe",
+   "Vincent Crabbe",
+   40,
+   31,
+   22,
+   10,
+   10,
+   "One of Draco’s thuggish sidekicks."
+  ],
+  [
+   "HP: Gregory Goyle",
+   "Gregory Goyle",
+   38,
+   28,
+   20,
+   12,
+   13,
+   "One of Draco’s thuggish sidekicks."
+  ],
+  [
+   "HP: Pansy Parkinson",
+   "Pansy Parkinson",
+   50,
+   20,
+   63,
+   32,
+   7,
+   "Slytherin who wanted to hand Harry over."
+  ],
+  [
+   "HP: Blaise Zabini",
+   "Blaise Zabini",
+   61,
+   41,
+   67,
+   53,
+   1,
+   "A proud Slytherin in Draco’s year."
+  ],
+  [
+   "HP: Cornelius Fudge",
+   "Cornelius Fudge",
+   59,
+   24,
+   65,
+   28,
+   13,
+   "Minister for Magic who refused to believe Voldemort was back."
+  ],
+  [
+   "HP: Rufus Scrimgeour",
+   "Rufus Scrimgeour",
+   82,
+   88,
+   73,
+   67,
+   9,
+   "A former Auror who became Minister for Magic."
+  ],
+  [
+   "HP: Bartemius Crouch Senior",
+   "Barty Crouch Sr.",
+   81,
+   57,
+   75,
+   69,
+   10,
+   "A strict Ministry official who speaks over 200 languages."
+  ],
+  [
+   "HP: Ludovic Bagman",
+   "Ludo Bagman",
+   56,
+   46,
+   59,
+   29,
+   3,
+   "Former Quidditch star with a gambling problem."
+  ],
+  [
+   "HP: Rita Skeeter",
+   "Rita Skeeter",
+   65,
+   51,
+   92,
+   47,
+   11,
+   "A gossip reporter who can turn into a beetle."
+  ],
+  [
+   "HP: Igor Karkaroff",
+   "Igor Karkaroff",
+   77,
+   18,
+   81,
+   44,
+   7,
+   "Durmstrang headmaster and former Death Eater."
+  ],
+  [
+   "HP: Olympe Maxime",
+   "Madame Maxime",
+   82,
+   77,
+   57,
+   74,
+   6,
+   "The half-giant headmistress of Beauxbatons."
+  ],
+  [
+   "HP: Poppy Pomfrey",
+   "Madam Pomfrey",
+   78,
+   73,
+   46,
+   79,
+   24,
+   "The Hogwarts nurse who can mend almost anything."
+  ],
+  [
+   "HP: Rolanda Hooch",
+   "Madam Hooch",
+   70,
+   74,
+   43,
+   66,
+   11,
+   "Flying teacher and Quidditch referee."
+  ],
+  [
+   "HP: Aberforth Dumbledore",
+   "Aberforth Dumbledore",
+   85,
+   86,
+   59,
+   69,
+   10,
+   "Albus’s brother, who runs the Hog’s Head inn."
+  ],
+  [
+   "HP: Fenrir Greyback",
+   "Fenrir Greyback",
+   54,
+   61,
+   55,
+   19,
+   11,
+   "The most savage werewolf in Britain."
+  ],
+  [
+   "HP: Antonin Dolohov",
+   "Antonin Dolohov",
+   87,
+   59,
+   68,
+   39,
+   18,
+   "A powerful and cruel Death Eater."
+  ],
+  [
+   "HP: Xenophilius Lovegood",
+   "Xenophilius Lovegood",
+   63,
+   44,
+   49,
+   59,
+   8,
+   "Luna’s father and editor of The Quibbler."
+  ],
+  [
+   "HP: Andromeda Tonks",
+   "Andromeda Tonks",
+   77,
+   81,
+   61,
+   75,
+   4,
+   "Tonks’s mother, disowned for marrying a Muggle-born."
+  ],
+  [
+   "HP: Regulus Black",
+   "Regulus Black",
+   74,
+   91,
+   79,
+   67,
+   2,
+   "Sirius’s brother, who turned against Voldemort."
+  ],
+  [
+   "HP: Griphook",
+   "Griphook",
+   61,
+   54,
+   91,
+   62,
+   5,
+   "A Gringotts goblin who helped break into the bank."
+  ],
+  [
+   "HP: Firenze",
+   "Firenze",
+   51,
+   84,
+   47,
+   88,
+   0,
+   "A centaur who taught Divination."
+  ],
+  [
+   "HP: Myrtle Warren",
+   "Moaning Myrtle",
+   20,
+   29,
+   39,
+   34,
+   4,
+   "The ghost who haunts a girls’ bathroom."
+  ],
+  [
+   "HP: Nicholas de Mimsy-Porpington",
+   "Nearly Headless Nick",
+   25,
+   60,
+   42,
+   65,
+   7,
+   "The Gryffindor ghost."
+  ],
+  [
+   "HP: Peeves",
+   "Peeves",
+   46,
+   56,
+   85,
+   15,
+   9,
+   "The Hogwarts poltergeist who lives to cause chaos."
+  ],
+  [
+   "HP: Stanley Shunpike",
+   "Stan Shunpike",
+   35,
+   39,
+   31,
+   22,
+   6,
+   "Conductor of the Knight Bus."
+  ],
+  [
+   "HP: Mundungus Fletcher",
+   "Mundungus Fletcher",
+   48,
+   9,
+   84,
+   31,
+   11,
+   "A sneaky dealer in stolen goods."
+  ],
+  [
+   "HP: Augusta Longbottom",
+   "Augusta Longbottom",
+   79,
+   88,
+   60,
+   72,
+   3,
+   "Neville’s formidable grandmother."
+  ],
+  [
+   "HP: Porpentina Goldstein",
+   "Tina Goldstein",
+   80,
+   88,
+   62,
+   70,
+   14,
+   "An American Auror who marries Newt Scamander."
+  ],
+  [
+   "HP: Queenie Goldstein",
+   "Queenie Goldstein",
+   76,
+   62,
+   69,
+   56,
+   15,
+   "Can read minds without trying."
+  ],
+  [
+   "HP: Jacob Kowalski",
+   "Jacob Kowalski",
+   0,
+   86,
+   40,
+   61,
+   11,
+   "A Muggle baker caught up in the wizarding world."
+  ],
+  [
+   "HP: Credence Barebone",
+   "Credence Barebone",
+   89,
+   58,
+   45,
+   27,
+   10,
+   "A troubled young man with a dangerous hidden power."
+  ],
+  [
+   "HP: Leta Lestrange",
+   "Leta Lestrange",
+   74,
+   82,
+   64,
+   60,
+   11,
+   "Newt’s school friend from a dark family."
+  ],
+  [
+   "HP: Theseus Scamander",
+   "Theseus Scamander",
+   84,
+   90,
+   60,
+   72,
+   7,
+   "Newt’s brother, a war hero and Auror."
+  ],
+  [
+   "HP: Albus Potter",
+   "Albus Potter",
+   55,
+   78,
+   62,
+   50,
+   10,
+   "Harry’s son, sorted into Slytherin."
+  ],
+  [
+   "HP: Scorpius Malfoy",
+   "Scorpius Malfoy",
+   62,
+   80,
+   56,
+   76,
+   6,
+   "Draco’s kind and bookish son."
+  ],
+  [
+   "HP: Nicolas Flamel",
+   "Nicolas Flamel",
+   85,
+   60,
+   66,
+   95,
+   4,
+   "Made the Philosopher’s Stone and lived over 600 years."
+  ],
+  [
+   "HP: Godric Gryffindor",
+   "Godric Gryffindor",
+   96,
+   99,
+   71,
+   86,
+   2,
+   "Founder of Gryffindor house."
+  ],
+  [
+   "HP: Salazar Slytherin",
+   "Salazar Slytherin",
+   97,
+   64,
+   99,
+   81,
+   8,
+   "Founder of Slytherin house."
   ]
  ]
 }

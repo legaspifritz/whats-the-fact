@@ -114,12 +114,13 @@ decks={
  ["Andromeda Galaxy","Andromeda Galaxy",2.08e18,3.3e17,2.37e19,1e10,"Will collide with the Milky Way in about 4.5 billion years."]
 ]}}
 from more_cards import EXTRA
-PICK={'elements':{'Nickel','Zinc','Xenon','Plutonium'},'space':{'Europa (moon)','Eris (dwarf planet)','67P/Churyumov–Gerasimenko','Rigel','Antares','Alpha Centauri','Crab Nebula','TRAPPIST-1'}}
+CAP={'elements':100}
+PICK={'space':{'Europa (moon)','Eris (dwarf planet)','67P/Churyumov–Gerasimenko','Rigel','Antares','Alpha Centauri','Crab Nebula','TRAPPIST-1'}}
 for k,rows in EXTRA.items():
     have={c[0] for c in decks[k]['cards']}
     pick=PICK.get(k)
     rows=[r for r in rows if r[0] not in have and (not pick or r[0] in pick)]
-    decks[k]['cards']+=rows[:max(0,32-len(decks[k]['cards']))]  # about 32 cards per deck, like a classic pack
+    decks[k]['cards']+=rows[:max(0,CAP.get(k,32)-len(decks[k]['cards']))]  # about 32 cards per deck, like a classic pack
 decks['countries']=json.load(open('countries.json'))  # built by ct_deck.py from Wikipedia
 decks['history']=json.load(open('history.json'))  # built by hist_deck.py
 decks['stars']=json.load(open('hollywood.json'))  # built by hw_deck.py from Wikipedia

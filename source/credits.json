@@ -2092,5 +2092,737 @@
   "artist": "Harry Potter Wiki",
   "license": "\u00a9 Warner Bros.",
   "page": "https://harrypotter.fandom.com/wiki/File:Charlie%20PM.jpg"
+ },
+ "Beryllium": {
+  "img": "img/beryllium.jpg",
+  "artist": "Alchemist-hp = Alchemist-hp (pse-mendelejew.de)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Be-140g.jpg"
+ },
+ "Boron": {
+  "img": "img/boron.jpg",
+  "artist": "James L Marshall",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boron_R105.jpg"
+ },
+ "Fluorine": {
+  "img": "img/fluorine.jpg",
+  "artist": "Fulvio314",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fluoro_liquido_a_-196%C2%B0C_1.jpg"
+ },
+ "Phosphorus": {
+  "img": "img/phosphorus.jpg",
+  "artist": "Tomihahndorf",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Phosphor_rot.jpg"
+ },
+ "Argon": {
+  "img": "img/argon.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Argon_discharge_tube.jpg"
+ },
+ "Vanadium": {
+  "img": "img/vanadium.jpg",
+  "artist": "Alchemist-hp (pse-mendelejew.de).",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Vanadium_crystal_bar_and_1cm3_cube.jpg"
+ },
+ "Chromium": {
+  "img": "img/chromium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Chromium_crystals_and_1cm3_cube.jpg"
+ },
+ "Manganese": {
+  "img": "img/manganese.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Manganese_electrolytic_and_1cm3_cube.jpg"
+ },
+ "Cobalt": {
+  "img": "img/cobalt.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Kobalt_electrolytic_and_1cm3_cube.jpg"
+ },
+ "Gallium": {
+  "img": "img/gallium.jpg",
+  "artist": "Ar\u00f2nel123",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png"
+ },
+ "Germanium": {
+  "img": "img/germanium.jpg",
+  "artist": "Jurii",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Polycrystalline-germanium.jpg"
+ },
+ "Selenium": {
+  "img": "img/selenium.jpg",
+  "artist": "W. Oelen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SeBlackRed.jpg"
+ },
+ "Bromine": {
+  "img": "img/bromine.jpg",
+  "artist": "Alchemist-hp (pse-mendelejew.de)",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Bromine_vial_in_acrylic_cube.jpg"
+ },
+ "Krypton": {
+  "img": "img/krypton.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Krypton_discharge_tube.jpg"
+ },
+ "Rubidium": {
+  "img": "img/rubidium.jpg",
+  "artist": "\u8303\u7693\u7a0b",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rubidium_crystal.jpg"
+ },
+ "Strontium": {
+  "img": "img/strontium.jpg",
+  "artist": "\u8303\u7693\u7a0b",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Strontium_dome.jpg"
+ },
+ "Molybdenum": {
+  "img": "img/molybdenum.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Molybdenum_crystaline_fragment_and_1cm3_cube.jpg"
+ },
+ "Palladium": {
+  "img": "img/palladium.jpg",
+  "artist": "Hi-Res Images of\n\nChemical Elements",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palladium_(46_Pd).jpg"
+ },
+ "Cadmium": {
+  "img": "img/cadmium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadmium-crystal_bar.jpg"
+ },
+ "Antimony": {
+  "img": "img/antimony.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antimony-4.jpg"
+ },
+ "Caesium": {
+  "img": "img/caesium.jpg",
+  "artist": "Dnn87 Contact email: Dnn87yahoo.dk",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cesium.jpg"
+ },
+ "Barium": {
+  "img": "img/barium.jpg",
+  "artist": "\u8303\u7693\u7a0b",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barium_dome.jpg"
+ },
+ "Neodymium": {
+  "img": "img/neodymium.jpg",
+  "artist": "Hi-Res Images of\n\nChemical Elements",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ultrapure_neodymium_under_argon,_5_grams.jpg"
+ },
+ "Tantalum": {
+  "img": "img/tantalum.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Tantalum_single_crystal_and_1cm3_cube.jpg"
+ },
+ "Rhenium": {
+  "img": "img/rhenium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhenium_single_crystal_bar_and_1cm3_cube.jpg"
+ },
+ "Iridium": {
+  "img": "img/iridium.jpg",
+  "artist": "Hi-Res Images of\n\nChemical Elements",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Iridium_(77_Ir)_(cropped).jpg"
+ },
+ "Bismuth": {
+  "img": "img/bismuth.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Bismuth_crystals_and_1cm3_cube.jpg"
+ },
+ "Radon": {
+  "img": "img/radon.jpg",
+  "artist": "Boborama",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Radon-222_tube_cropped.png"
+ },
+ "Radium": {
+  "img": "img/radium.jpg",
+  "artist": "grenadier",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Radium226.jpg"
+ },
+ "Thorium": {
+  "img": "img/thorium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Thorium_sample_0.1g.jpg"
+ },
+ "Scandium": {
+  "img": "img/scandium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Scandium_sublimed_dendritic_and_1cm3_cube.jpg"
+ },
+ "Yttrium": {
+  "img": "img/yttrium.jpg",
+  "artist": "Alchemist-hp (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Yttrium_sublimed_dendritic_and_1cm3_cube.jpg"
+ },
+ "Zirconium": {
+  "img": "img/zirconium.jpg",
+  "artist": "Alchemist-hp (pse-mendelejew.de).",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Zirconium_crystal_bar_and_1cm3_cube.jpg"
+ },
+ "Niobium": {
+  "img": "img/niobium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Niobium_crystals_and_1cm3_cube.jpg"
+ },
+ "Technetium": {
+  "img": "img/technetium.jpg",
+  "artist": "Marco Cardin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Technetium-sample-cropped.jpg"
+ },
+ "Ruthenium": {
+  "img": "img/ruthenium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruthenium_a_half_bar.jpg"
+ },
+ "Rhodium": {
+  "img": "img/rhodium.jpg",
+  "artist": "Alchemist-hp (talk) www.pse-mendelejew.de\nderivative work: Purpy Puppl",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhodium_powder_pressed_melted.jpg"
+ },
+ "Indium": {
+  "img": "img/indium.jpg",
+  "artist": "Nerdtalker",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Indium.jpg"
+ },
+ "Tellurium": {
+  "img": "img/tellurium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tellurium2.jpg"
+ },
+ "Lanthanum": {
+  "img": "img/lanthanum.jpg",
+  "artist": "Jurii (Original uploader was Lanthanum-138 at en.wikipedia",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lanthanum-2.jpg"
+ },
+ "Cerium": {
+  "img": "img/cerium.jpg",
+  "artist": "Jurii",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cerium2.jpg"
+ },
+ "Praseodymium": {
+  "img": "img/praseodymium.jpg",
+  "artist": "Jurii",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Praseodymium.jpg"
+ },
+ "Samarium": {
+  "img": "img/samarium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Samarium-2.jpg"
+ },
+ "Europium": {
+  "img": "img/europium.jpg",
+  "artist": "Jurii",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Europium.jpg"
+ },
+ "Gadolinium": {
+  "img": "img/gadolinium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gadolinium-4.jpg"
+ },
+ "Terbium": {
+  "img": "img/terbium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Terbium-2.jpg"
+ },
+ "Dysprosium": {
+  "img": "img/dysprosium.jpg",
+  "artist": "Materialscientist at en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dy_chips.jpg"
+ },
+ "Holmium": {
+  "img": "img/holmium.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Holmium2.jpg"
+ },
+ "Erbium": {
+  "img": "img/erbium.jpg",
+  "artist": "Hi-Res Images of\n\nChemical Elements",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Erbium_(68_Er).jpg"
+ },
+ "Thulium": {
+  "img": "img/thulium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Thulium_sublimed_dendritic_and_1cm3_cube.jpg"
+ },
+ "Ytterbium": {
+  "img": "img/ytterbium.jpg",
+  "artist": "Jurii",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ytterbium-3.jpg"
+ },
+ "Lutetium": {
+  "img": "img/lutetium.jpg",
+  "artist": "Alchemist-hp (talk) (www.pse-mendelejew.de)",
+  "license": "FAL",
+  "page": "https://commons.wikimedia.org/wiki/File:Lutetium_sublimed_dendritic_and_1cm3_cube.jpg"
+ },
+ "Thallium": {
+  "img": "img/thallium.jpg",
+  "artist": "W. Oelen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thallium_pieces_in_ampoule.jpg"
+ },
+ "Polonium": {
+  "img": "img/polonium.jpg",
+  "artist": "\u8303\u7693\u7a0b",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Polonium_on_brass_sheet.jpg"
+ },
+ "HP: Dolores Umbridge": {
+  "img": "img/hp-dolores-umbridge.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Dolores%20Umbridge%20DHF1%20promotional%20image.jpg"
+ },
+ "HP: Alastor Moody": {
+  "img": "img/hp-mad-eye-moody.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:MoodyProfile.png"
+ },
+ "HP: Peter Pettigrew": {
+  "img": "img/hp-peter-pettigrew.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Peter%20Pettigrew%20GOFF.webp"
+ },
+ "HP: Horace Slughorn": {
+  "img": "img/hp-horace-slughorn.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Horace%20Slughorn%20%28HBP%20promo%29%201-1.jpg"
+ },
+ "HP: Kingsley Shacklebolt": {
+  "img": "img/hp-kingsley-shacklebolt.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Kingsley%20Shacklebolt%202.jpg"
+ },
+ "HP: Sybill Trelawney": {
+  "img": "img/hp-sybill-trelawney.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Sybill%20Trelawney.JPG"
+ },
+ "HP: Filius Flitwick": {
+  "img": "img/hp-filius-flitwick.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Flitwickarmourbattle.png"
+ },
+ "HP: Cho Chang": {
+  "img": "img/hp-cho-chang.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Cho%20Chang.jpg"
+ },
+ "HP: Garrick Ollivander": {
+  "img": "img/hp-ollivander.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Garrick%20Ollivander.png"
+ },
+ "HP: Gellert Grindelwald": {
+  "img": "img/hp-gellert-grindelwald.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Gellert%20Grindelwald%20SODM.jpeg"
+ },
+ "HP: Quirinus Quirrell": {
+  "img": "img/hp-professor-quirrell.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Quirinus%20Quirrell%20PS%20promo.jpg"
+ },
+ "HP: Bartemius Crouch Junior": {
+  "img": "img/hp-barty-crouch-jr.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Barty%20Crouch%20Junior.jpg"
+ },
+ "HP: Argus Filch": {
+  "img": "img/hp-argus-filch.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Filch-GOF.jpg"
+ },
+ "HP: Pomona Sprout": {
+  "img": "img/hp-pomona-sprout.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Pomona%20Sprout%20DHF2.jpg"
+ },
+ "HP: Dobby": {
+  "img": "img/hp-dobby.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Dobby.jpg"
+ },
+ "HP: Kreacher": {
+  "img": "img/hp-kreacher.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Kreacher%20HPE.jpg"
+ },
+ "HP: Winky": {
+  "img": "img/hp-winky.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Winky%20jim%20kay.webp"
+ },
+ "HP: Dudley Dursley": {
+  "img": "img/hp-dudley-dursley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Dudley%20DH.png"
+ },
+ "HP: Vernon Dursley": {
+  "img": "img/hp-vernon-dursley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Vernon%20Dursley.jpg"
+ },
+ "HP: Petunia Dursley": {
+  "img": "img/hp-petunia-dursley.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Petunia%20DH1.png"
+ },
+ "HP: Seamus Finnigan": {
+  "img": "img/hp-seamus-finnigan.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Seamus%20Finnigan%20GOFF%20promo.png"
+ },
+ "HP: Dean Thomas": {
+  "img": "img/hp-dean-thomas.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Dean%20Thomas%20DHF2.jpg"
+ },
+ "HP: Lavender Brown": {
+  "img": "img/hp-lavender-brown.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Lavender%20Brown%20HBP.jpg"
+ },
+ "HP: Parvati Patil": {
+  "img": "img/hp-parvati-patil.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Parvati%20Patil%20headshot.jpg"
+ },
+ "HP: Padma Patil": {
+  "img": "img/hp-padma-patil.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:PadmaPatil.png"
+ },
+ "HP: Oliver Wood": {
+  "img": "img/hp-oliver-wood.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Oliver%20WoodDH2.jpg"
+ },
+ "HP: Angelina Johnson": {
+  "img": "img/hp-angelina-johnson.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:GOF%20promo%20Angelina%20Johnson.jpg"
+ },
+ "HP: Katie Bell": {
+  "img": "img/hp-katie-bell.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Katie%20Bell%20infobox.jpg"
+ },
+ "HP: Lee Jordan": {
+  "img": "img/hp-lee-jordan.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:LeeJordan.jpg"
+ },
+ "HP: Colin Creevey": {
+  "img": "img/hp-colin-creevey.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Colin%20Creevey.jpg"
+ },
+ "HP: Vincent Crabbe": {
+  "img": "img/hp-vincent-crabbe.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Vincent%20Crabbe.jpg"
+ },
+ "HP: Gregory Goyle": {
+  "img": "img/hp-gregory-goyle.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Gregory%20Goyle%20DH2.jpg"
+ },
+ "HP: Pansy Parkinson": {
+  "img": "img/hp-pansy-parkinson.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Pansy%20Parkinson%20infobox.png"
+ },
+ "HP: Blaise Zabini": {
+  "img": "img/hp-blaise-zabini.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Blaise%20Zabini.png"
+ },
+ "HP: Cornelius Fudge": {
+  "img": "img/hp-cornelius-fudge.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Corneliushogwarts.jpg"
+ },
+ "HP: Rufus Scrimgeour": {
+  "img": "img/hp-rufus-scrimgeour.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Rufus%20Scrimgeour.jpg"
+ },
+ "HP: Bartemius Crouch Senior": {
+  "img": "img/hp-barty-crouch-sr.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Barty%20Crouch%20Senior%20GOFF%20promo.jpg"
+ },
+ "HP: Ludovic Bagman": {
+  "img": "img/hp-ludo-bagman.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Ludo%20Bagman%20HM.jpg"
+ },
+ "HP: Rita Skeeter": {
+  "img": "img/hp-rita-skeeter.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Rita%20Skeeter%202.jpg"
+ },
+ "HP: Igor Karkaroff": {
+  "img": "img/hp-igor-karkaroff.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Igor%20Karkaroff%20GoF.jpg"
+ },
+ "HP: Olympe Maxime": {
+  "img": "img/hp-madame-maxime.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Maxime%201.png"
+ },
+ "HP: Poppy Pomfrey": {
+  "img": "img/hp-madam-pomfrey.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Madam%20Pomfrey.png"
+ },
+ "HP: Rolanda Hooch": {
+  "img": "img/hp-madam-hooch.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:RolandaHooch.jpg"
+ },
+ "HP: Aberforth Dumbledore": {
+  "img": "img/hp-aberforth-dumbledore.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Aberforth%20Dumbledore.jpg"
+ },
+ "HP: Fenrir Greyback": {
+  "img": "img/hp-fenrir-greyback.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Fenrir%20Greyback.png"
+ },
+ "HP: Antonin Dolohov": {
+  "img": "img/hp-antonin-dolohov.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Dolohov-0.jpg"
+ },
+ "HP: Xenophilius Lovegood": {
+  "img": "img/hp-xenophilius-lovegood.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Xenophilius%20Lovegood%20Promo%20Shot.jpg"
+ },
+ "HP: Andromeda Tonks": {
+  "img": "img/hp-andromeda-tonks.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Andromeda%20Tonks%20%28Jessica%20Roux%29.png"
+ },
+ "HP: Regulus Black": {
+  "img": "img/hp-regulus-black.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Regulus%20PM.png"
+ },
+ "HP: Griphook": {
+  "img": "img/hp-griphook.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Griphook%20TDH%20SF.png"
+ },
+ "HP: Firenze": {
+  "img": "img/hp-firenze.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:B5C27%20Firenze%20PM%20cropped.jpg"
+ },
+ "HP: Myrtle Warren": {
+  "img": "img/hp-moaning-myrtle.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Myrtle%20Warren%20profile.png"
+ },
+ "HP: Nicholas de Mimsy-Porpington": {
+  "img": "img/hp-nearly-headless-nick.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Nicholas%20de%20Mimsy-Porpington.png"
+ },
+ "HP: Peeves": {
+  "img": "img/hp-peeves.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Peeves%20PSTV.png"
+ },
+ "HP: Stanley Shunpike": {
+  "img": "img/hp-stan-shunpike.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:StanShunpike.jpg"
+ },
+ "HP: Mundungus Fletcher": {
+  "img": "img/hp-mundungus-fletcher.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Fletcher%20DH1.jpg"
+ },
+ "HP: Augusta Longbottom": {
+  "img": "img/hp-augusta-longbottom.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Augusta%20and%20Neville.png"
+ },
+ "HP: Porpentina Goldstein": {
+  "img": "img/hp-tina-goldstein.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Porpentina%20Goldstein%20FB%203.jpeg"
+ },
+ "HP: Queenie Goldstein": {
+  "img": "img/hp-queenie-goldstein.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Queenie%20Goldstein%20SODM.jpeg"
+ },
+ "HP: Jacob Kowalski": {
+  "img": "img/hp-jacob-kowalski.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Jacob%20Kowalski%20SODM.jpeg"
+ },
+ "HP: Credence Barebone": {
+  "img": "img/hp-credence-barebone.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Secrets%20of%20Dumbledore%20-%20Aurelius%20Dumbledore.png"
+ },
+ "HP: Leta Lestrange": {
+  "img": "img/hp-leta-lestrange.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Leta%20Profile.png"
+ },
+ "HP: Theseus Scamander": {
+  "img": "img/hp-theseus-scamander.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Theseus%20Scamander%20SODM%202.jpeg"
+ },
+ "HP: Albus Potter": {
+  "img": "img/hp-albus-potter.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:AlbusPotterWand.jpeg"
+ },
+ "HP: Scorpius Malfoy": {
+  "img": "img/hp-scorpius-malfoy.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Scorpius%20Malfoy%20%28HPCC%29.png"
+ },
+ "HP: Nicolas Flamel": {
+  "img": "img/hp-nicolas-flamel.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Nicolas%20Flamel%20CoG.png"
+ },
+ "HP: Godric Gryffindor": {
+  "img": "img/hp-godric-gryffindor.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:Founders%20gryffindor1.jpg"
+ },
+ "HP: Salazar Slytherin": {
+  "img": "img/hp-salazar-slytherin.jpg",
+  "artist": "Harry Potter Wiki",
+  "license": "\u00a9 Warner Bros.",
+  "page": "https://harrypotter.fandom.com/wiki/File:PM%20SalazarSlytherin%20Founders.jpg"
  }
 }

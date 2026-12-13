@@ -247,6 +247,7 @@ details li{margin:4px 0}
       <li><b>Double</b>: raise the stakes. Win the round and you take one extra card from their pile; lose and they take one from yours.</li>
       <li><b>Win streak</b>: every 3 rounds in a row earns a random extra power-up. The gold dots show your streak.</li>
       <li><b>Play online</b>: tap Play online, create a room and share the invite link with a friend on another phone. The phones connect directly to each other, so keep the game open on both: if either phone locks or loses its connection, the online game ends. The host chooses the category and settings. After each round, the winner taps Next round.</li>
+      <li><b>Fresh cards</b>: in categories with 60 or more cards, each player gets 12 cards and the rest is a face-down draw pile. After every round both played cards leave the game, and the winner draws new cards from the pile, so the winner still ends up one card ahead. When the pile runs out, whoever holds more cards wins. A Shield still returns to its owner once, and the Legendary stays in play until both of its automatic wins are used. Special cards can be in your piles or waiting in the draw pile.</li>
       <li><b>Dice roll</b>: every new game starts with both players rolling a die. The higher roll picks first.</li>
       <li><b>Block</b>: when it’s the other player’s turn, tap one stat on your own card to block it for that round. They then have to pick a different stat. You get 5 blocks per game, one per round. Each turn starts with a 2-second head start for the blocker, then it’s a race. The computer blocks too. Blocking is not available in 2 players on one device.</li>
       <li><b>Blitz</b>: with a timer on, run out of time and a random stat is picked for you.</li>
@@ -279,7 +280,7 @@ details li{margin:4px 0}
     <label for="fxmode">Legendary effect</label><select id="fxmode"><option value="big">Over the top</option><option value="calm">Calm</option><option value="off">Off</option></select>
     <label for="blitz">Timer</label><select id="blitz"><option value="0">No timer</option><option value="10">Blitz: 10 seconds</option><option value="5">Blitz: 5 seconds</option></select>
   </div>
-  <p class="fine">Changing opponent, cards, length or special cards deals a new game. The timer applies right away.</p>
+  <p class="fine">Changing opponent, cards, length or special cards deals a new game. The timer applies right away. Categories with 60 or more cards use fresh cards: the undealt cards form a draw pile. Choose “Whole deck” for the classic rules.</p>
   <div class="row"><button class="main" id="setClose">Done</button></div>
 </div></div>
 <div class="overlay hidden" id="net"><div class="sheet">
@@ -420,7 +421,7 @@ function dealSpecials(ids){
   const pickIds=shuffle(ids.slice()),n=ids.length;S.sp[pickIds[0]]='legend';
   if(S.specials==='all'){
     // per game: 4 Reverse, 4 Shield, 2 Immune, 2 Treasure (fewer in a 16-card deal), never two on one card
-    const f=Math.min(1,n/24),list=[];
+    const f=n>=60?2:Math.min(1,n/24),list=[];
     [['flip',4],['shield',4],['immune',2],['gift',2]].forEach(([t,c])=>{for(let k=0;k<Math.max(1,Math.round(c*f));k++)list.push(t)});
     list.forEach((t,j)=>{if(pickIds[1+j]!==undefined)S.sp[pickIds[1+j]]=t});
   }
@@ -436,7 +437,9 @@ function newGame(){
      decks:[[],[]],pot:[],turn:0,phase:'dice',dice:[1,1],blocks:[5,5],blk:null,lock:0,round:1,pick:null,res:null,log:[],winner:null,
      pw:[{peek:1,swap:1,dbl:1},{peek:1,swap:1,dbl:1}],streak:[0,0],armed:null,dbl:false,peek:false,cpuSwapped:false,deadline:0,peekGot:[1,1],fxKey:''};
   const hand=pool.slice(0,n);hand.forEach((c,i)=>S.decks[i%2].push(c));
-  S.specials=$('specials').value;dealSpecials(hand);
+  // fresh-card rule: big decks keep the undealt cards as a draw pile. Played cards leave the game and the winner draws new ones
+  S.stock=pool.length>=60&&pool.length-n>=20?pool.slice(n):null;
+  S.specials=$('specials').value;dealSpecials(S.stock?pool:hand);
   // both players roll a die: the higher roll picks first
   do{S.dice=[1+Math.floor(Math.random()*6),1+Math.floor(Math.random()*6)]}while(S.dice[0]===S.dice[1]);
   S.turn=S.dice[0]>S.dice[1]?0:1;
@@ -552,8 +555,10 @@ function cont(remote){
     // the Legendary won automatically: first time it switches sides, second time it becomes a normal card
     const used=S.why==='legend'?(S.legUses=(S.legUses||0)+1):0,lw=used===1;
     if(used>=2){delete S.sp[wc];toastP(()=>'The Legendary has used up its power. It’s a normal card now')}
-    if(sp(lc)==='shield'){S.decks[w].push(...(lw?[]:[wc]),...S.pot);S.decks[l].push(lc);delete S.sp[lc];toastP(v=>`Shield! ${card(lc)[1]} goes back to ${v.you(l)?'you':v.N[l]}. The Shield is used up`)}
-    else S.decks[w].push(...(lw?[]:[wc]),lc,...S.pot);
+    // with a draw pile, each card the winner would take is swapped for a fresh one. A Legendary that still has power stays in play
+    const take=ids=>S.stock?ids.map(id=>sp(id)==='legend'?id:S.stock.shift()).filter(id=>id!==undefined):ids;
+    if(sp(lc)==='shield'){S.decks[w].push(...take([...(lw?[]:[wc]),...S.pot]));S.decks[l].push(lc);delete S.sp[lc];toastP(v=>`Shield! ${card(lc)[1]} goes back to ${v.you(l)?'you':v.N[l]}. The Shield is used up`)}
+    else S.decks[w].push(...take([...(lw?[]:[wc]),lc,...S.pot]));
     if(lw){const pl=S.decks[l];pl.splice(pl.length?1+Math.floor(Math.random()*pl.length):0,0,wc);toastP(v=>`The Legendary switches sides! It’s now hidden in ${v.you(l)?'your':v.N[l]+'’s'} pile`)}
     S.pot=[];S.turn=w;
     if(sp(wc)==='thief'&&S.decks[l].length){S.decks[w].push(S.decks[l].shift());toastP(v=>`Thief! ${v.you(w)?'You steal':v.N[w]+' steals'} an extra card`)}
@@ -564,7 +569,7 @@ function cont(remote){
   }
   S.round++;S.pick=null;S.res=null;S.dbl=false;S.peek=false;S.cpuSwapped=false;
   const n0=S.decks[0].length,n1=S.decks[1].length;
-  if(!n0||!n1||(S.max&&S.round>S.max)){
+  if(!n0||!n1||(S.max&&S.round>S.max)||(S.stock&&!S.stock.length)){
     S.phase='over';S.winner=n0===n1?-1:n0>n1?0:1;
     if(S.winner===1)cpuSay('gameWin',1);else if(S.winner===0)cpuSay('gameLose',1);
   }else S.phase=(S.mode==='pvp'&&S.turn!==prev)?'hand':'choose';
@@ -646,7 +651,7 @@ function render(){
   $('p0').className='pl'+(S.turn===0&&S.phase!=='over'?' on':'');$('p1').className='pl r'+(S.turn===1&&S.phase!=='over'?' on':'');
   $('p0').innerHTML=plHTML(0);$('p1').innerHTML=plHTML(1);
   $('round').textContent=S.max?`${Math.min(S.round,S.max)} / ${S.max}`:S.round;
-  $('pot').textContent=S.pot.length?`Pot: ${S.pot.length} cards`:'';
+  $('pot').textContent=[S.stock?`Deck: ${S.stock.length} left`:'',S.pot.length?`Pot: ${S.pot.length} cards`:''].filter(Boolean).join(' · ');
   $('sh0').style.width=n0/tot*100+'%';$('sh1').style.width=n1/tot*100+'%';
   $('s0').innerHTML=cardHTML(0)+`<div class="stackinfo">${solo()?'Your':N[0]+'’s'} pile</div>`;
   $('s1').innerHTML=cardHTML(1)+`<div class="stackinfo">${N[1]}’s pile</div>`;
@@ -674,7 +679,7 @@ function render(){
     const pc=card(S.decks[S.by][0])[1];
     m=`<p>${S.why==='legend'?`Legendary! ${esc(lc)} wins automatically`:S.why==='immune'?`Immune! ${esc(pc)} blocks the Legendary. ${S.res<0?'Tie':wn} on ${st.k}`:S.why==='flip'?`Reverse! ${esc(lc)} flipped the call. ${wn}`:S.res<0?`Tie on ${st.k}! Cards go to the pot`:`${wn} on ${st.k}!`}</p>${S.why==='legend'?`<div class="sub">The turn passes to ${solo()?(S.res===0?'you':oppN()):N[S.res]}. ${(S.legUses||0)>=1?'That was its last use: the Legendary is now a normal card.':`Then the Legendary switches sides: it gets shuffled into ${solo()?(S.res===0?oppN()+'’s':'your'):N[1-S.res]+'’s'} pile.`}</div>`:''}${S.mode==='net'&&nextBy()!==0?`<div class="sub waitnext">Waiting for ${esc(N[1])} to tap Next round…</div>`:`<button class="main" id="next">Next round</button>`}`}
   else if(S.phase==='over'){const w=S.winner;
-    m=`<p>${w<0?'It’s a draw!':solo()?(w===0?'You win the game!':S.mode==='net'?N[1]+' wins the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
+    m=`<p>${w<0?'It’s a draw!':solo()?(w===0?'You win the game!':S.mode==='net'?N[1]+' wins the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${S.stock&&!S.stock.length&&n0&&n1?'The deck ran out. ':''}${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
   $('msg').innerHTML=m;
   $('hand').classList.toggle('hidden',S.phase!=='hand');
   $('handT').textContent=`${N[S.turn]}’s turn`;

@@ -981,5 +981,1033 @@
    "Fire-Making Spell",
    "Freezing Spell"
   ]
+ },
+ "Dobby": {
+  "title": "Dobby",
+  "bytes": 61594,
+  "name": "Dobby",
+  "born": "[[28 June]]<ref name=lexicon>[http://www.hp-lexicon.org/about/sources/jkr.com/jkr-com-timeline.html J.K.Rowling - Official Site Timeline]</ref> pre-[[1973]]<ref name=\"age\">{{HM|9|A Knight Out}} - \"Dobby worked for the Malfoy family for decades!\" {{See video|url=https://youtu.be/DDvmr7ADYeA?si=lKM-veQEY5uvjtkE&t=450}}</ref>",
+  "died": "Late [[March]] [[1998]]<br/>[[Shell Cottage]], [[Tinworth]], [[Cornwall]], [[England]], [[Great Britain]]<ref name=\"DH23\"/>",
+  "wand": "",
+  "house": "",
+  "height": "3 feet<ref name=\"COS2\"/>",
+  "image": "Dobby.jpg",
+  "spells": 9,
+  "spell_sample": [
+   "Bludger targeting charm",
+   "Brackium Emendo",
+   "Charm",
+   "Cruciatus Curse",
+   "Disarming Charm",
+   "Hover Charm"
+  ]
+ },
+ "Kreacher": {
+  "title": "Kreacher",
+  "bytes": 34967,
+  "name": "Kreacher",
+  "born": "Between [[2 May]] [[1331]] and [[1979]]<ref name=\"age\">Although likely [[Controversy over the Harry Potter franchise#Mark of the beast|joking]], [[J. K. Rowling]] said in [https://twitter.com/jk_rowling/status/827296712561659905 a tweet] that Kreacher died after the books, age 666. As such, he could have been born anywhere from 1331 (1998-666-1) to 1979, the earliest date we know for certain he was alive, when he aided Regulus in [[The Cave]]. The latest date he could have died is 2645, 666 years after the first skirmish in the Horcrux cave.</ref>",
+  "died": "Between [[2 May]] [[1998]] and [[After 2026|2645]] (aged 666)<ref name=\"age\"/>",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Kreacher HPE.jpg",
+  "spells": 4,
+  "spell_sample": [
+   "Fidelius Charm",
+   "Imperius Curse",
+   "Nonverbal spell",
+   "Water-Making Spell"
+  ]
+ },
+ "Winky": {
+  "title": "Winky",
+  "bytes": 25208,
+  "name": "Winky",
+  "born": "Before [[1981]]",
+  "died": "",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Winky jim kay.webp",
+  "spells": 5,
+  "spell_sample": [
+   "Imperius Curse",
+   "Memory Charm",
+   "Nonverbal spell",
+   "Reviving Spell",
+   "Stunning Spell"
+  ]
+ },
+ "Dudley Dursley": {
+  "title": "Dudley Dursley",
+  "bytes": 50612,
+  "name": "Dudley Dursley",
+  "born": "[[23 June]] [[1980]]<ref name=\"lexicontimeline\">[http://www.hp-lexicon.org/timelines/timeline_dudley.html#1 Harry Potter Lexicon - Timeline - Dudley Dursley]</ref>",
+  "died": "",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Dudley DH.png",
+  "spells": 3,
+  "spell_sample": [
+   "Human to pig spell",
+   "Killing Curse",
+   "Patronus Charm"
+  ]
+ },
+ "Vernon Dursley": {
+  "title": "Vernon Dursley",
+  "bytes": 55314,
+  "name": "Vernon Dursley",
+  "born": "In or before [[1961]], most likely in or before [[1959]].<ref name=\"GrunningsAward\">In {{OOTP|FA}}, an award prop was included on the [[4 Privet Drive]] set saying \"AWARDING VERNON DURSLEY FOR HIS 20TH YEAR OF EMPLOYMENT AT \"GRUNNINGS\" DRILL FACTORY\" {{See image 2|File:Vernon Grunnings Trophy.png|File:DudleyBeingSickIntoFlowerpotAfterDementorAttack.png}}. As the scene is set in 1995, this means [[Vernon Dursley|Vernon]] had been working at Grunnings since 1975 or before (it is impossible to determine, since the award itself is not dated). British child labour laws at the time ([http://www.legislation.gov.uk/ukpga/1963/37#reference-c6539721 Children and Young Persons Act 1963]) stated minimum working age was fourteen years, meaning his latest possible birth year is 14 years prior to 1975: 1961.</ref><ref name=\"MarriageAge\">Vernon \"proposed to [[Petunia Dursley|Petunia]] in [[Dursley siblings' mother|his mother's]] sitting room.\" Vernon proposed sometime after he was working at Grunnings in 1975, but before Vernon and Petunia settled at [[4 Privet Drive]] in 1977. The legal British marriage age in 1975 and 1977 was 16 with parental consent, therefore, Vernon must have been born before 1959-1961.</ref>",
+  "died": "",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Vernon Dursley.jpg",
+  "spells": 5,
+  "spell_sample": [
+   "Hover Charm",
+   "Human to pig spell",
+   "Inflating Charm",
+   "Memory Charm",
+   "Patronus Charm"
+  ]
+ },
+ "Petunia Dursley": {
+  "title": "Petunia Dursley",
+  "bytes": 51648,
+  "name": "Petunia Dursley (née Evans)",
+  "born": "In or before [[1959]]<br/>[[Great Britain]]",
+  "died": "Between [[3 May]] [[1998]] and [[31 August]] [[2020]] (aged at least 38–61)<ref name=\"CC\">{{CC|B|1|7}} - Petunia's death is first mentioned on the night before the start of Albus's fourth year.</ref>",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Petunia DH1.png",
+  "spells": 4,
+  "spell_sample": [
+   "Human to pig spell",
+   "Inflating Charm",
+   "Memory Charm",
+   "Transfiguration"
+  ]
+ },
+ "Seamus Finnigan": {
+  "title": "Seamus Finnigan",
+  "bytes": 46055,
+  "name": "Seamus Finnigan",
+  "born": "Between [[1 September]] [[1979]] and [[22 April]] [[1980]]<ref>For Seamus to have attended Hogwarts on [[1 September]] [[1991]], he would have needed to be 11 at that time, and for him to have participated in the [[Apparition (class)|Apparition exam]] on [[21 April]] [[1997]], he would have needed to be 17 then.</ref>",
+  "died": "",
+  "wand": "[[Seamus Finnigan's wand|Unknown length, wood and core]]<ref name=\"PS10\"/>",
+  "house": "[[Gryffindor]]<ref name=\"PS7\"/>",
+  "height": "",
+  "image": "Seamus Finnigan GOFF promo.png",
+  "spells": 11,
+  "spell_sample": [
+   "Boggart-Banishing Spell",
+   "Charm",
+   "Charms (class)",
+   "Ebublio Jinx",
+   "Eye of rabbit, harp string hum, turn this water into rum",
+   "Leg-Locker Curse"
+  ]
+ },
+ "Dean Thomas": {
+  "title": "Dean Thomas",
+  "bytes": 51554,
+  "name": "Dean Thomas",
+  "born": "Between [[2 September]] [[1979]] and [[1 September]] [[1980]]<br/>[[London]], [[England]]<ref>[http://web.archive.org/web/20110827094932/http://www.jkrowling.com/textonly/en/extrastuff_view.cfm?id=2| J.K. Rowling Official Site (archive)]: ''When it came to the casting on the film version of 'Philosopher's Stone', however, I told the director, Chris, that Dean was a black Londoner.''</ref>",
+  "died": "",
+  "wand": "*[[Dean Thomas's first wand|Unknown length, wood and core]] (formerly)\n*Unknown length, wood and core",
+  "house": "[[Gryffindor]]<ref name=\"PS\"/>",
+  "height": "",
+  "image": "Dean Thomas DHF2.jpg",
+  "spells": 11,
+  "spell_sample": [
+   "Boggart-Banishing Spell",
+   "Charm",
+   "Charms (class)",
+   "Cruciatus Curse",
+   "Curse",
+   "Full Body-Bind Curse"
+  ]
+ },
+ "Lavender Brown": {
+  "title": "Lavender Brown",
+  "bytes": 40198,
+  "name": "Lavender Brown",
+  "born": "Between [[1 September]] [[1979]] and [[22 April]] [[1980]]<ref>For Lavender to have attended Hogwarts on [[1 September]] [[1991]], she would have needed to be 11 at that time, and for her to have participated in the [[Apparition (class)|Apparition exam]] on [[21 April]] [[1997]], she would have needed to be 17 then.</ref>",
+  "died": "[[2 May]] [[1998]] (aged 18)<br/>[[Hogwarts Castle]], [[Highlands]], [[Scotland]], [[Great Britain]]<!-- Lavender's death has been deemed canon, per this Wiki's canon policy. Please do not remove this or other references to her death. (See associated talk page comments.) --><ref name=\"PageToScreen\">{{HPPS}}, page 215 - \"Jessie Cave was also happy to come back, even knowing that Lavender Brown wasn't going to survive the final film. \"She's not very lucky,\" the actress understates. \"She doesn't meet a nice ending. She gets eaten by Fenrir Greyback.\" Cave recalls her death scene, which took several nights of shooting. \"I had the most amazing prosthetic of a scar that looks so scary, it looked like I was actually mauled to death.\"</ref>",
+  "wand": "[[Lavender Brown's wand|Unknown length, wood and core]]",
+  "house": "[[Gryffindor]]<ref name=\"PS7\">{{PS|B|7}}</ref>",
+  "height": "",
+  "image": "Lavender Brown HBP.jpg",
+  "spells": 8,
+  "spell_sample": [
+   "Charm",
+   "Charms (class)",
+   "Disarming Charm",
+   "Imperius Curse",
+   "Locomotion Charm",
+   "Patronus Charm"
+  ]
+ },
+ "Parvati Patil": {
+  "title": "Parvati Patil",
+  "bytes": 38171,
+  "name": "Parvati Patil",
+  "born": "Between [[1 September]] [[1979]] and [[22 April]] [[1980]]<ref>{{HBP}} — based on the fact that Padma Patil didn't attend [[Potions (class)|Potions]] on [[21 April]] [[1997]], she was currently of age and could take her [[Apparition (class)|Apparition]] test. This means that Parvati, Padma's twin sister, was most likely of age, too. However, as their birth order is unknown, there is a chance Padma was the older twin and Parvati was only born the following day if Padma was born shortly before midnight, giving a slight chance Parvati was still 16 years old and would only turn 17 the following day.</ref>",
+  "died": "",
+  "wand": "[[Parvati Patil's wand|Unknown length, wood and core]]",
+  "house": "[[Gryffindor]]<ref name=\"PS7\"/>",
+  "height": "",
+  "image": "Parvati Patil headshot.jpg",
+  "spells": 10,
+  "spell_sample": [
+   "Boggart-Banishing Spell",
+   "Charm",
+   "Charms (class)",
+   "Full Body-Bind Curse",
+   "Locomotion Charm",
+   "Patronus Charm"
+  ]
+ },
+ "Padma Patil": {
+  "title": "Padma Patil",
+  "bytes": 24540,
+  "name": "Padma Patil",
+  "born": "Between [[1 September]] [[1979]] and [[21 April]] [[1980]]<ref name=\"age\">{{HBP}} — based on the fact Padma didn't attend in [[Potions (class)|Potions]] on [[21 April]] [[1997]], she was currently of age and could take her [[Apparition (class)|Apparition]] test.</ref>",
+  "died": "",
+  "wand": "Unknown length, wood, and core<ref name=\"POAF\">{{POA|F}}</ref>",
+  "house": "[[Ravenclaw]]<ref name=\"PS7\">{{PS|B|7}}</ref>",
+  "height": "",
+  "image": "PadmaPatil.png",
+  "spells": 3,
+  "spell_sample": [
+   "Charm",
+   "Patronus Charm",
+   "Spell"
+  ]
+ },
+ "Oliver Wood": {
+  "title": "Oliver Wood",
+  "bytes": 27820,
+  "name": "Oliver Wood",
+  "born": "Between [[1 September]] [[1975]] and [[31 August]] [[1976]]<ref name=\"born\">{{POA|B|8}} - \"Oliver Wood was a burly seventeen-year-old, now in his seventh and final year at Hogwarts.\"\nThis statement is made between 1 October and 15 October 1993.</ref>",
+  "died": "",
+  "wand": "[[Oliver Wood's wand|Unknown length, wood and core]]",
+  "house": "[[Gryffindor]]",
+  "height": "",
+  "image": "Oliver WoodDH2.jpg",
+  "spells": 0,
+  "spell_sample": []
+ },
+ "Angelina Johnson": {
+  "title": "Angelina Johnson",
+  "bytes": 40258,
+  "name": "Angelina Weasley (née Johnson)",
+  "born": "Between [[24 October|24]] and [[30 October]]<ref>{{GOF|B|16}} - \"'I had my birthday last week,' said Angelina.\" This is mentioned on Saturday 31 October (Hallowe'en) 1994; her 17th birthday was the week before.</ref> [[1977]]",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"LEGOY1\"/>",
+  "house": "[[Gryffindor]]",
+  "height": "",
+  "image": "GOF promo Angelina Johnson.jpg",
+  "spells": 10,
+  "spell_sample": [
+   "Disarming Charm",
+   "Dumbledore's Army parchment jinx",
+   "Impediment Jinx",
+   "Impervius Charm",
+   "Meteolojinx recanto",
+   "Patronus Charm"
+  ]
+ },
+ "Katie Bell": {
+  "title": "Katie Bell",
+  "bytes": 31478,
+  "name": "Katie Bell",
+  "born": "Between [[1 September]] [[1978]] and [[31 August]] [[1979]]",
+  "died": "",
+  "wand": "[[Katie Bell's wand|Unknown length, wood and core]]",
+  "house": "[[Gryffindor]]",
+  "height": "",
+  "image": "Katie Bell infobox.jpg",
+  "spells": 14,
+  "spell_sample": [
+   "Charm",
+   "Cruciatus Curse",
+   "Curse",
+   "Dangling Jinx",
+   "Full Body-Bind Curse",
+   "Imperius Curse"
+  ]
+ },
+ "Lee Jordan": {
+  "title": "Lee Jordan",
+  "bytes": 36033,
+  "name": "Lee Jordan",
+  "born": "Between [[1 September]] [[1977]] and [[31 August]] [[1978]]<br/> [[Great Britain]]<ref name=\"accio\">[http://www.accio-quote.org/articles/2000/0700-swns-alfie.htm/ Accio Quote!]</ref>",
+  "died": "",
+  "wand": "",
+  "house": "[[Gryffindor]]<ref name=\"PS\"/>",
+  "height": "",
+  "image": "LeeJordan.jpg",
+  "spells": 8,
+  "spell_sample": [
+   "Age Line",
+   "Charm",
+   "Charms (class)",
+   "Cruciatus Curse",
+   "Engorgement Charm",
+   "Levitation Charm"
+  ]
+ },
+ "Colin Creevey": {
+  "title": "Colin Creevey",
+  "bytes": 29514,
+  "name": "Colin Creevey",
+  "born": "Between [[2 May]] and [[31 August]] [[1981]]<ref>Based on the fact that he started attending Hogwarts in 1992 and wasn't of age yet during the Battle of Hogwarts, which started on 1 May 1998.</ref>",
+  "died": "[[2 May]] [[1998]] (aged 16)\n[[Hogwarts Castle]], [[Highlands]], [[Scotland]], [[Great Britain]]",
+  "wand": "",
+  "house": "[[Gryffindor]]<ref name=\"COS6\">{{COS|B|6}}</ref>",
+  "height": "",
+  "image": "Colin Creevey.jpg",
+  "spells": 10,
+  "spell_sample": [
+   "Charm",
+   "Curse",
+   "Disarming Charm",
+   "Fire-Making Spell",
+   "Full Body-Bind Curse",
+   "Impediment Jinx"
+  ]
+ },
+ "Vincent Crabbe": {
+  "title": "Vincent Crabbe",
+  "bytes": 30735,
+  "name": "Vincent Crabbe",
+  "born": "Between [[1 September]] [[1979]] and [[31 August]] [[1980]]",
+  "died": "[[2 May]] [[1998]] (aged 17/18)<br/>[[Room of Requirement]], [[Hogwarts Castle]], [[Highlands]], [[Scotland]], [[Great Britain]]",
+  "wand": "[[Vincent Crabbe's wand|Unknown length, wood and core]]",
+  "house": "[[Slytherin]]",
+  "height": "",
+  "image": "Vincent Crabbe.jpg",
+  "spells": 10,
+  "spell_sample": [
+   "Charm",
+   "Cruciatus Curse",
+   "Curse",
+   "Descending Charm",
+   "Disillusionment Charm",
+   "Fiendfyre"
+  ]
+ },
+ "Gregory Goyle": {
+  "title": "Gregory Goyle",
+  "bytes": 31346,
+  "name": "Gregory Goyle",
+  "born": "Between [[1 September]] [[1979]] and [[31 August]] [[1980]]",
+  "died": "",
+  "wand": "[[Gregory Goyle's wand|Unknown length, wood and core]]",
+  "house": "[[Slytherin]]",
+  "height": "",
+  "image": "Gregory Goyle DH2.jpg",
+  "spells": 13,
+  "spell_sample": [
+   "Charm",
+   "Cruciatus Curse",
+   "Curse",
+   "Densaugeo",
+   "Disarming Charm",
+   "Disillusionment Charm"
+  ]
+ },
+ "Pansy Parkinson": {
+  "title": "Pansy Parkinson",
+  "bytes": 35414,
+  "name": "Pansy Parkinson",
+  "born": "Between [[1 September]] [[1979]] and [[21 April]] [[1980]]<ref>She has to be 17 on 21 April 1997 to be at the Apparition exam that day.</ref>",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"OOTPF 20\">{{OOTP|F}} -Chapter 20 (''Unquiet Escape'')</ref>",
+  "house": "[[Slytherin]]<ref name=\"PS9\"/>",
+  "height": "",
+  "image": "Pansy Parkinson infobox.png",
+  "spells": 7,
+  "spell_sample": [
+   "Anteoculatia",
+   "Curse",
+   "Densaugeo",
+   "Hex",
+   "Imperius Curse",
+   "Jinx"
+  ]
+ },
+ "Blaise Zabini": {
+  "title": "Blaise Zabini",
+  "bytes": 17464,
+  "name": "Blaise Zabini",
+  "born": "Between [[1 September]] [[1979]] and [[21 April]] [[1980]]<ref>{{HBP}} — based on the fact Blaise didn't attend in [[Potions (class)|Potions]] on 21 April 1997, he was currently of age and could take his [[Apparition (class)|Apparition]] test.</ref>",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"DHF2\">{{DH|F2}}</ref><ref name=\"LEGOY2\">{{LEGO|Y2}}</ref>",
+  "house": "[[Slytherin]]<ref name=\"PS7\"/>",
+  "height": "",
+  "image": "Blaise Zabini.png",
+  "spells": 1,
+  "spell_sample": [
+   "Bat-Bogey Hex"
+  ]
+ },
+ "Cornelius Fudge": {
+  "title": "Cornelius Fudge",
+  "bytes": 90684,
+  "name": "Cornelius Oswald Fudge",
+  "born": "Pre-[[1964]]<ref name=\"DOB\">Fudge also says that he was a Junior minister of the [[Department of Magical Accidents and Catastrophes]] in 1981; he had to have been at least seventeen at the time (the wizarding age of majority), so he cannot have been born after 1964.</ref>",
+  "died": "",
+  "wand": "[[Cornelius Fudge's wand|Unknown length, wood and core]]<ref name=\"OOTP27\"/>",
+  "house": "",
+  "height": "",
+  "image": "Corneliushogwarts.jpg",
+  "spells": 13,
+  "spell_sample": [
+   "Charm",
+   "Confundus Charm",
+   "Counter-jinx",
+   "Cruciatus Curse",
+   "Dumbledore's Army parchment jinx",
+   "Imperius Curse"
+  ]
+ },
+ "Rufus Scrimgeour": {
+  "title": "Rufus Scrimgeour",
+  "bytes": 35112,
+  "name": "Rufus Scrimgeour",
+  "born": "Before [[1968]]<ref>According to J.K. Rowling, Harry became the ''youngest'' Head of the Auror Office in 2007 at the age of 27. Scrimgeour, who was the Head of the Auror Office before becoming Minister for Magic cannot, therefore, be ''younger'' than twenty eight at the time he becomes Minister.</ref>",
+  "died": "[[1 August]] [[1997]],<ref name=\"DH8\">{{DH|B|8}}</ref> [[Great Britain]]",
+  "wand": "[[Rufus Scrimgeour's wand|Unknown length, wood and core]]<ref name=\"HBP1\"/><ref name=\"DH7\">{{DH|B|7}}</ref>",
+  "house": "",
+  "height": "",
+  "image": "Rufus Scrimgeour.jpg",
+  "spells": 9,
+  "spell_sample": [
+   "Charm",
+   "Charms (class)",
+   "Cruciatus Curse",
+   "Imperius Curse",
+   "Killing Curse",
+   "Locking Spell"
+  ]
+ },
+ "Bartemius Crouch Senior": {
+  "title": "Bartemius Crouch Senior",
+  "bytes": 72925,
+  "name": "Bartemius Crouch Senior",
+  "born": "Before [[1942]] (likely)<ref name=\"age\"> Barty Jnr was born in c.1962, by which time Barty Snr was married to his wife, who he was known to be older than. He had to have been at least 20 years old, having graduated from his magical school at 18, adding this with it being known that one must work in the The Department of Magical Law enforcement for at least two years to receive a promotion.</ref>",
+  "died": "[[27 May]] [[1995]]<ref name=\"deathdate\">[https://web.archive.org/web/20161007134914/http://www.pottermore.com/explore-the-story/barty-crouch-sr Barty Crouch Senior fact file] from {{PM}} (via Internet Archive)</ref><ref name=\"deathdate2\">{{GOF|B|16}} - \"“The third and final task will take place at dusk on the twenty-fourth of June,” continued Bagman. “The champions will be notified of what is coming precisely one month beforehand.\" 27 May is precisely 4 weeks before 24 June.</ref>\n[[Forbidden Forest]], [[Hogwarts Castle|Hogwarts grounds]], [[Highlands]], [[Scotland]], [[Great Britain]]",
+  "wand": "[[Bartemius Crouch Senior's wand|Unknown length, wood and core]]<ref name=\"GoF9\"/>",
+  "house": "",
+  "height": "",
+  "image": "Barty Crouch Senior GOFF promo.jpg",
+  "spells": 10,
+  "spell_sample": [
+   "Charm",
+   "Cruciatus Curse",
+   "Human to bone spell",
+   "Imperius Curse",
+   "Memory Charm",
+   "Morsmordre"
+  ]
+ },
+ "Ludovic Bagman": {
+  "title": "Ludovic Bagman",
+  "bytes": 19081,
+  "name": "",
+  "born": "Before [[1964]] (most likely)",
+  "died": "",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Ludo Bagman HM.jpg",
+  "spells": 3,
+  "spell_sample": [
+   "Amplifying Charm",
+   "Charm",
+   "Patronus Charm"
+  ]
+ },
+ "Rita Skeeter": {
+  "title": "Rita Skeeter",
+  "bytes": 55204,
+  "name": "Rita Skeeter",
+  "born": "Between [[January]] and [[November]] [[1951]]<ref name=\"PM\">{{PM}}</ref>",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"GOF18\"/>",
+  "house": "",
+  "height": "",
+  "image": "Rita Skeeter 2.jpg",
+  "spells": 11,
+  "spell_sample": [
+   "Charm",
+   "Charms (class)",
+   "Curse",
+   "Fire-Making Spell",
+   "Jinx",
+   "Levitation Charm"
+  ]
+ },
+ "Igor Karkaroff": {
+  "title": "Igor Karkaroff",
+  "bytes": 41663,
+  "name": "Igor Karkaroff",
+  "born": "Before [[1965]]<ref>While it is unknown exactly when Karkaroff was born, he would have to have been born by [[1964]] to have been of age for his trial in [[1981]].</ref>",
+  "died": "Between [[24 June]] and [[31 July]] [[1996]]<ref name=\"HBP6\">{{HBP|B|6}} - 'And they've found Igor Karkaroff's body in a shack up north. The [[Dark Mark]] had been set over it — well, frankly, I'm surprised he stayed alive for even a year after deserting the [[Death Eaters]]; [[Sirius Black|Sirius's]] brother, [[Regulus Black|Regulus]], only managed a few days as far as I can remember.' He fled after the Triwizard Tournament's conclusion on 24 June 1995.</ref><br/>[[Unidentified shack|Shack]], Northern [[England]]<ref name=\"Death place\">{{HBP|B|6}} - 'And they've found Igor Karkaroff's body in a shack up north.' - [[Remus Lupin]] said this, and was in [[The Burrow]] in [[Devon]] when he said it, implying he meant north England.</ref>",
+  "wand": "[[Igor Karkaroff's wand|Unknown length, wood and core]]",
+  "house": "",
+  "height": "",
+  "image": "Igor Karkaroff GoF.jpg",
+  "spells": 7,
+  "spell_sample": [
+   "Confundus Charm",
+   "Cruciatus Curse",
+   "Imperius Curse",
+   "Morsmordre",
+   "Nonverbal spell",
+   "Patronus Charm"
+  ]
+ },
+ "Olympe Maxime": {
+  "title": "Olympe Maxime",
+  "bytes": 22381,
+  "name": "Olympe Maxime",
+  "born": "Before [[1 September]] [[1968]]<ref>She would have to be of age, 17, at the start of the 1985-1986 school year, as she was the Headmistress when she visited Hogwarts.</ref>",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"GOF20\"/>",
+  "house": "",
+  "height": "Between 11'5\" and 11'7\"<ref>[[Rubeus Hagrid's file]], as created for {{DH|F1}} and seen in {{HPLE}}, states that he is 11'6\". Harry claims in {{GOF}} that there was only roughly an inch difference at most in the heights of Maxime and Hagrid.</ref>",
+  "image": "Maxime 1.png",
+  "spells": 6,
+  "spell_sample": [
+   "Conjunctivitis Curse",
+   "Knockback Jinx",
+   "Morsmordre",
+   "Nonverbal spell",
+   "Spell",
+   "Transfiguration"
+  ]
+ },
+ "Poppy Pomfrey": {
+  "title": "Poppy Pomfrey",
+  "bytes": 39111,
+  "name": "",
+  "born": "Pre [[1954]]<ref name=\"age\">As Madam Pomfrey was already working at Hogwarts in 1971, having led [[Remus Lupin]] to the Whomping Willow to transform, she must have been ''at least'' seventeen years old to be working there.</ref>",
+  "died": "",
+  "wand": "[[Poppy Pomfrey's wand|Unknown length, wood and core]]<ref name=\"GOF20\"/>",
+  "house": "",
+  "height": "",
+  "image": "File:Madam Pomfrey.png",
+  "spells": 24,
+  "spell_sample": [
+   "Age Line",
+   "Antonin Dolohov's curse",
+   "Bandaging Charm",
+   "Brackium Emendo",
+   "Chair-conjuring spell",
+   "Cruciatus Curse"
+  ]
+ },
+ "Rolanda Hooch": {
+  "title": "Rolanda Hooch",
+  "bytes": 37859,
+  "name": "Rolanda Hooch",
+  "born": "Before [[1918]]<ref name=\"GreatWar\">In {{PS|G}} - GBA version, Hooch says her broomstick was singed during the Great War. It should also be noted that, according to {{POA|B|13}}, she learnt to fly on a [[Silver Arrow]] broomstick, which production started sometime after the [[Moontrimmer]] (itself first created in [[1901]]) — cf. {{QTA|B|9}}.</ref>",
+  "died": "",
+  "wand": "[[Rolanda Hooch's wand|Unknown length, wood and core]]<ref name=\"PSf15\"/>",
+  "house": "",
+  "height": "",
+  "image": "File:RolandaHooch.jpg",
+  "spells": 11,
+  "spell_sample": [
+   "Broom jinx",
+   "Charm",
+   "Colour Change Charm",
+   "Curse",
+   "Dark charm",
+   "Gripping Charm"
+  ]
+ },
+ "Aberforth Dumbledore": {
+  "title": "Aberforth Dumbledore",
+  "bytes": 56206,
+  "name": "Aberforth Dumbledore",
+  "born": "Between [[1 September]] [[1883]] and [[31 August]] [[1884]]<ref name=\"Age\">His brother, Albus, was born in 1881. {{DH}} states that Aberforth entered Hogwarts three years after his brother, indicating a birth year of 1883-1884.</ref><br/>[[Mould-on-the-Wold]], [[England]], [[Great Britain]] (presumably)<ref>His older brother was born in Mould-on-the-Wold, and his family were stilling living there until around 1892, so he was presumably born there as well.</ref>",
+  "died": "",
+  "wand": "[[Aberforth Dumbledore's wand|Unknown length, wood and core]]<ref name=\"DH C28\"/>",
+  "house": "[[Gryffindor]]<ref name=\"AbDuFF\">''[[Wizarding World (website)|Wizarding World]]'' - [https://www.harrypotter.com/fact-file/characters-and-pets/aberforth-dumbledore-fact-file Aberforth Dumbledore Fact File]</ref>",
+  "height": "",
+  "image": "Aberforth Dumbledore.jpg",
+  "spells": 10,
+  "spell_sample": [
+   "Aberforth Dumbledore's goat charm",
+   "Blood pact",
+   "Caterwauling Charm",
+   "Charm",
+   "Cruciatus Curse",
+   "Nonverbal spell"
+  ]
+ },
+ "Fenrir Greyback": {
+  "title": "Fenrir Greyback",
+  "bytes": 45386,
+  "name": "Fenrir Greyback",
+  "born": "[[1947]] or earlier<ref name=\"birth\">Considering [[Remus Lupin]] was four when he was bitten by Greyback, who must've been an adult as he was working with [[Tom Riddle|Lord Voldemort]], then Greyback must have been at least 17 years of age.</ref>",
+  "died": "",
+  "wand": "[[Fenrir Greyback's wand|Unknown length, wood and core]]<ref name=\"DH23\"/>",
+  "house": "",
+  "height": "",
+  "image": "Fenrir Greyback.png",
+  "spells": 11,
+  "spell_sample": [
+   "Curse",
+   "Full Body-Bind Curse",
+   "Homorphus Charm",
+   "Imperius Curse",
+   "Killing Curse",
+   "Memory Charm"
+  ]
+ },
+ "Antonin Dolohov": {
+  "title": "Antonin Dolohov",
+  "bytes": 25987,
+  "name": "Antonin Dolohov",
+  "born": "",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"OOTP35\"/>",
+  "house": "",
+  "height": "",
+  "image": "Dolohov-0.jpg",
+  "spells": 18,
+  "spell_sample": [
+   "Antonin Dolohov's curse",
+   "Charm",
+   "Cruciatus Curse",
+   "Dancing Feet Spell",
+   "Dark charm",
+   "Expulso Curse"
+  ]
+ },
+ "Xenophilius Lovegood": {
+  "title": "Xenophilius Lovegood",
+  "bytes": 24421,
+  "name": "Xenophilius Lovegood",
+  "born": "Before [[1964]] (most likely)<ref name=\"age\">Assuming he had already graduated from Hogwarts when his daughter was born.</ref>",
+  "died": "",
+  "wand": "[[Xenophilius Lovegood's wand|Unknown length, wood and core]]",
+  "house": "[[Ravenclaw]]<ref>In {{HPV|A}}, an officially licenced book, Xenophillius, in the chapter about Ravenclaw's diadem, is described as being a Ravenclaw like his daughter. Details in the book are considered canon unless contradicted by higher sources. </ref>",
+  "height": "",
+  "image": "Xenophilius Lovegood Promo Shot.jpg",
+  "spells": 8,
+  "spell_sample": [
+   "Charm",
+   "Greenhouse Charm",
+   "Hover Charm",
+   "Human-presence-revealing Spell",
+   "Memory Charm",
+   "Patronus Charm"
+  ]
+ },
+ "Andromeda Tonks": {
+  "title": "Andromeda Tonks",
+  "bytes": 30582,
+  "name": "Andromeda Tonks (née Black)",
+  "born": "Between [[1951]] and [[1955]]<ref name=\"birth\">The Black family tapestry shows that Andromeda is younger than [[Bellatrix Lestrange|Bellatrix]], who was born in [[1951]], and older than [[Narcissa Malfoy|Narcissa]], who was born in [[1955]].</ref><br/>[[Great Britain]]",
+  "died": "",
+  "wand": "Unknown length, wood and core<ref name=\"AHH\"/>",
+  "house": "[[Slytherin]]<ref name=\"slytherin\">{{HBP|B|4}} - [[Horace Slughorn]] states: \"The whole Black family had been in my house, but Sirius ended up in [[Gryffindor]]!\" This implies that all Blacks except Sirius were Sorted into [[Slytherin]] while Slughorn was Head of House. Andromeda presumably attended Hogwarts from the mid-[[1960s]] to early [[1970s]], and thus would have been a student of Slughorn, who was stated to have begun teaching at Hogwarts around the same time as [[Albus Dumbledore]] in {{HBP|B|5}}, in [[1938]] or earlier. [[Sirius Black]] also states \"My whole family have been in Slytherin\" and in {{DH|B|23}}, confirming that at least those Blacks closely related to Sirius were in [[Slytherin]].</ref>",
+  "height": "",
+  "image": "Andromeda Tonks (Jessica Roux).png",
+  "spells": 4,
+  "spell_sample": [
+   "Charms (class)",
+   "Cruciatus Curse",
+   "Curse",
+   "Pack Charm"
+  ]
+ },
+ "Regulus Black": {
+  "title": "Regulus Black",
+  "bytes": 29617,
+  "name": "Regulus Arcturus Black",
+  "born": "[[1961]]<ref name=\"Tree\">{{HPFW}} {{See image|File:JKRBlackFamilyTree.jpg}}</ref><br/> [[Great Britain]]",
+  "died": "Between [[7 August]]<ref name=\"OOTP6Age\">{{OOTP|B|6}} — \"Sirius jabbed a finger at the very bottom of the tree, at the name REGULUS BLACK. A date of death (some fifteen years previously) followed the date of birth.\" As the chapter begins on [[6 August]] [[1995]], Regulus must have died after [[6 August]].</ref> and [[31 December]] [[1979]]<ref name=\"Tree\"/> (aged 17/18)<br/>[[The Cave]], [[Great Britain]]",
+  "wand": "",
+  "house": "[[Slytherin]]<ref name=\"Slytherin\"/>",
+  "height": "",
+  "image": "Regulus PM.png",
+  "spells": 2,
+  "spell_sample": [
+   "Imperius Curse",
+   "Patronus Charm"
+  ]
+ },
+ "Griphook": {
+  "title": "Griphook",
+  "bytes": 17290,
+  "name": "",
+  "born": "Pre-[[1990]]",
+  "died": "[[1 May]] [[1998]]<br/>\n[[Malfoy Manor]], [[Wiltshire]], [[England]]<ref name=\"DHF2\"/>",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Griphook TDH SF.png",
+  "spells": 5,
+  "spell_sample": [
+   "Cruciatus Curse",
+   "Doubling Charm",
+   "Killing Curse",
+   "Reductor Curse",
+   "Taboo"
+  ]
+ },
+ "Firenze": {
+  "title": "Firenze",
+  "bytes": 20956,
+  "name": "Firenze",
+  "born": "",
+  "died": "",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "B5C27 Firenze PM cropped.jpg",
+  "spells": 0,
+  "spell_sample": []
+ },
+ "Myrtle Warren": {
+  "title": "Myrtle Warren",
+  "bytes": 44524,
+  "name": "Myrtle Elizabeth Warren",
+  "born": "Between [[1 September]] [[1928]]<ref name=\"MA-S18\">{{MA|AA|RMB}} {{See image|File:RecordsDisciplinaryAction AA MA.jpg}}</ref> and [[13 June]] [[1929]]<ref name=\"age\">''[https://www.the-leaky-cauldron.org/2004/3/7/shirley-henderson-coming-back-for-gof/ Shirley Henderson Coming Back for GoF]'' from The Leaky Cauldron - Myrtle is said to be 14 years old, so her birthday falls between these dates in order to reach that age by her death in June 1943.</ref>",
+  "died": "Between [[1 June]] and [[13 June]]<ref name=\"death2\">The pages stop at [[13 June]] [[1943]]. Eventually, the book says her death was ''recent'', meaning it couldn't have been 13 June.</ref> [[1943]]<ref name=\"death\">{{COS|B|13}} - The pages of the diary began to blow as though caught in a high wind, stopping halfway through the month of June. Mouth hanging open, Harry saw that the little square for June thirteenth seemed to have turned into a minuscule television screen.</ref> (aged 14)<ref name=\"age\"/>\n[[Moaning Myrtle's Bathroom]], [[Hogwarts Castle]], [[Highlands]], [[Scotland]], [[Great Britain]]<ref name=\"COS16\"/>",
+  "wand": "",
+  "house": "[[Ravenclaw]]<ref name=\"house\">[http://web.archive.org/web/20110808205444/http://www.jkrowling.com/textonly/en/faq_view.cfm?id=117 F.A.Q. question] on J. K. Rowling's Official Site</ref>",
+  "height": "",
+  "image": "Myrtle Warren profile.png",
+  "spells": 4,
+  "spell_sample": [
+   "Bombardment Spell",
+   "Laceration Curse",
+   "Levitation Charm",
+   "Spell"
+  ]
+ },
+ "Nicholas de Mimsy-Porpington": {
+  "title": "Nicholas de Mimsy-Porpington",
+  "bytes": 40012,
+  "name": "Nicholas de Mimsy-Porpington",
+  "born": "Between [[1 January]] [[1401]] and [[31 October]] [[1475]]<ref name=\"birth\">{{PM}} gives his century of birth as the [[15th century]] (https://www.pottermore.com/features/the-secret-lives-of-the-hogwarts-ghosts). He was already an adult when he died.</ref>",
+  "died": "[[31 October]] [[1492]]<ref name=\"CS8\">{{COS|B|8}}</ref> (aged 17–91)",
+  "wand": "Unknown length, wood and core<ref name=\"TBB\">{{TBB|R}}, ''Albus Dumbledore on \"''The Wizard and the Hopping Pot''\"''</ref>",
+  "house": "[[Gryffindor]]<ref name=\"house\">[http://www.jkrowling.com/textonly/en/faq_view.cfm?id=62 \"If a teacher is head of a house, can we assume that they were Sorted into those houses when they were students at Hogwarts? Is that also true for the house ghosts? So was Snape a Slytherin?\"] on {{JKRS}}</ref>",
+  "height": "",
+  "image": "Nicholas de Mimsy-Porpington.png",
+  "spells": 7,
+  "spell_sample": [
+   "Charm",
+   "Charms (class)",
+   "Fan-conjuring spell",
+   "Foundables Spell",
+   "Portrait curse",
+   "Teeth-straightening spell"
+  ]
+ },
+ "Peeves": {
+  "title": "Peeves",
+  "bytes": 43861,
+  "name": "Peeves",
+  "born": "[[Amortality|Amortal]]<ref name=\"amortal\">{{HPcom|boggart}}</ref>",
+  "died": "Amortal<ref name=\"amortal\"/>",
+  "wand": "",
+  "house": "",
+  "height": "",
+  "image": "Peeves PSTV.png",
+  "spells": 9,
+  "spell_sample": [
+   "Containment Charm",
+   "Freezing Spell",
+   "Knockback Jinx",
+   "Langlock",
+   "Projectile Jinx",
+   "Seize and pull charm"
+  ]
+ },
+ "Stanley Shunpike": {
+  "title": "Stanley Shunpike",
+  "bytes": 16847,
+  "name": "Stanley Shunpike",
+  "born": "Between [[15 September]] [[1974]] and [[13 September]] [[1975]]<ref name=\"DOB\">In {{HBP|B|11}}, the Daily Prophet reports \"Mr Shunpike, 21, was taken into custody late last night\". This happens on 14 September as it is one week after Harry's and Dumbledore's first private lesson (\"Now Harry came to think of it, he had not seen Dumbledore since their private lesson a week ago.\") which we know was on Saturday after the first week of class. ({{HBP|B|10}} - \"Ah, good evening, Harry. Sit down,” said Dumbledore, smiling. “I hope you’ve had an enjoyable first week back at school?”\"). As 1 September 1996 falls on a Sunday then the second Saturday of term would be the 14th, and Stan would have to be 21 years old by this date.</ref>",
+  "died": "",
+  "wand": "Unknown length, wood, and core<ref name=\"DH4\" />",
+  "house": "",
+  "height": "",
+  "image": "StanShunpike.jpg",
+  "spells": 6,
+  "spell_sample": [
+   "Charm",
+   "Curse",
+   "Disarming Charm",
+   "Imperius Curse",
+   "Patronus Charm",
+   "Stunning Spell"
+  ]
+ },
+ "Mundungus Fletcher": {
+  "title": "Mundungus Fletcher",
+  "bytes": 36074,
+  "name": "Mundungus Fletcher",
+  "born": "Before [[1962]]<ref name=\"birthday\">[[Sirius Black]] noted in [[1995]] that Mundungus had been banned from the [[Hog's Head Inn]] twenty years earlier (1975), and only [[third year]]s (thirteen years old) and above are allowed at Hogsmeade.</ref>",
+  "died": "",
+  "wand": "[[Mundungus Fletcher's wand|Unknown length, wood and core]]",
+  "house": "Unknown<ref name=\"HPLE\"/>",
+  "height": "5'4\"<ref name=\"HPLE\"/>",
+  "image": "Fletcher DH1.jpg",
+  "spells": 11,
+  "spell_sample": [
+   "Charm",
+   "Confundus Charm",
+   "Greenhouse Charm",
+   "Hex",
+   "Inn Charm",
+   "Killing Curse"
+  ]
+ },
+ "Augusta Longbottom": {
+  "title": "Augusta Longbottom",
+  "bytes": 22424,
+  "name": "Augusta Longbottom",
+  "born": "Before [[1947]]<ref name=\"QH\"/><ref>[http://www.accio-quote.org/articles/2000/0700-swns-alfie.htm World Exclusive Interview with J K Rowling]</ref>",
+  "died": "",
+  "wand": "",
+  "house": "",
+  "height": "Tall<ref name=\"OOTP23\"/>",
+  "image": "Augusta and Neville.png",
+  "spells": 3,
+  "spell_sample": [
+   "Charms (class)",
+   "Cruciatus Curse",
+   "Transfiguration"
+  ]
+ },
+ "Porpentina Goldstein": {
+  "title": "Porpentina Goldstein",
+  "bytes": 49830,
+  "name": "Porpentina Esther Scamander <br/>(née Goldstein)",
+  "born": "[[19 August]] [[1901]]<ref name=\"macusaid\">See [[:File:PorpentinaGoldsteinsID.jpg|this image]] of Porpentina Goldstein's [[Magical Congress of the United States of America|MACUSA]] identification card on display as part of a prop exhibition in [[Japan]].</ref><br/>[[United States of America]]",
+  "died": "",
+  "wand": "[[Porpentina Goldstein's wand|Unknown length, wood and core]]",
+  "house": "[[Thunderbird (House)|Thunderbird]]<ref name=\"house\">{{X post|jk_rowling|J.K. Rowling|809156500023341057|Tina: Thunderbird. Queenie: Pukwudgie.}}</ref>",
+  "height": "5'8\"<ref name=\"macusaid\" />",
+  "image": "Porpentina Goldstein FB 3.jpeg",
+  "spells": 14,
+  "spell_sample": [
+   "Chadwick's Charms",
+   "Charm",
+   "Disarming Charm",
+   "General Counter-Spell",
+   "Incarcerous Spell",
+   "Locomotion Charm"
+  ]
+ },
+ "Queenie Goldstein": {
+  "title": "Queenie Goldstein",
+  "bytes": 37509,
+  "name": "Queenie Goldstein",
+  "born": "[[6 January]] [[1903]]<ref name=\"ID\">{{COG}} {{see image|File:QueenieGoldsteinsID.jpg}} of Queenie Goldstein's [[Magical Congress of the United States of America|MACUSA]] identification card.</ref><br/>[[United States of America]]",
+  "died": "",
+  "wand": "[[Queenie Goldstein's wand|Unknown wood, length and core]]<ref name=\"Pottermore: Benhind the Scenes\">\"[https://www.harrypotter.com/features/behind-the-scenes-of-fantastic-beasts-the-wands-of-the-characters Behind the scenes: the wands of the Fantastic Beasts characters]' from ''Pottermore''</ref>",
+  "house": "[[Pukwudgie (House)|Pukwudgie]]<ref name=\"house\" />",
+  "height": "5ft 5in (165cm)<ref name=\"ID\" />",
+  "image": "Queenie Goldstein SODM.jpeg",
+  "spells": 15,
+  "spell_sample": [
+   "Chadwick's Charms",
+   "Charm",
+   "Charms (class)",
+   "Counter-jinx",
+   "Cruciatus Curse",
+   "Entrancing Enchantments"
+  ]
+ },
+ "Jacob Kowalski": {
+  "title": "Jacob Kowalski",
+  "bytes": 48231,
+  "name": "Jacob Kowalski",
+  "born": "Between [[6 December]] [[1899]] and [[5 December]] [[1900]]<ref name=\"bankloan\">{{CB}} {{See image|File:Jacob Kowalski's loan application.png}}</ref><br/>[[Poland]]<ref name=\"poland\">{{FBMMH}} {{See image|File:Jacob Kowalski background - movie handbook.png}}</ref>",
+  "died": "",
+  "wand": "[[Jacob Kowalski's wand|Unknown length, snakewood, no core]]<ref name=\"SOD\"/>",
+  "house": "",
+  "height": "5'7\"<ref name=\"wanted\">{{FB|F}} {{See image|File:Wanted for Bank Robbery.png}}</ref>",
+  "image": "Jacob Kowalski SODM.jpeg",
+  "spells": 11,
+  "spell_sample": [
+   "Cruciatus Curse",
+   "Entrancing Enchantments",
+   "Full Body-Bind Curse",
+   "Imperius Curse",
+   "Memory Charm",
+   "Mending Charm"
+  ]
+ },
+ "Credence Barebone": {
+  "title": "Aurelius Dumbledore",
+  "bytes": 65633,
+  "name": "Aurelius Dumbledore",
+  "born": "c. Spring [[1900]]<ref name=\"birth\">Credence's father, Aberforth, met his mother in the summer of 1899, meaning Credence was likely born nine months later, around spring 1900. {{COG|S|105}} sets the ship voyage to be in [[1901]], although Credence's adoption certificate gives the date [[9 November]] [[1904]] {{see image|File:Credence Barebones adoption certificate.png}}</ref><br/>[[England]] or [[France]] {{C|possibly}}<ref name=\"france\"/>",
+  "died": "In or after [[1932]] (aged at least 31)<ref name=\"fate\">In {{SOD}}, Credence was poisoned by his own nature and close to death. However, he was taken away by Aberforth and doesn't appear to die, leaving Credence's death unclear. Nevertheless, Dumbledore stated that Credence couldn't be saved meaning that his time was limited even if he survived for the moment. However, it is unknown if he died in 1932, as the state of when Obscurus's death sentence is unknown in the character's case, as Credence survived past his 10th birthday.</ref>",
+  "wand": "[[Aurelius Dumbledore's wand|Unknown length, ebony and unknown core]]<ref name=\"COG 118\">{{COG|S|118}}</ref><ref name=\"SODM\">{{SODMM}}</ref>",
+  "house": "",
+  "height": "",
+  "image": "Secrets of Dumbledore - Aurelius Dumbledore.png",
+  "spells": 10,
+  "spell_sample": [
+   "Blood pact",
+   "Imperius Curse",
+   "Killing Curse",
+   "Memory Charm",
+   "Nonverbal spell",
+   "Protego Diabolica"
+  ]
+ },
+ "Leta Lestrange": {
+  "title": "Leta Lestrange",
+  "bytes": 28814,
+  "name": "Leta Lestrange",
+  "born": "Between [[1 September]] [[1896]] and late [[April]] [[1897]]<ref name=\"s101\">{{COG|S|101}} specifies Leta was conceived in 1896, meaning she must have been born in the year's ninth month or later.</ref><ref>{{COG|S|67}} - Leta is revealed as being already 13 towards the end of the 1910 winter term, thus she can't have been born any later than April 1897.</ref><br/>[[Lestrange Manor]]",
+  "died": "Early [[September]] [[1927]] (aged 30/31)<br/>[[Lestrange Mausoleum]], [[Père Lachaise Cemetery]], [[Paris]], [[France]]",
+  "wand": "[[Leta Lestrange's wand|Unknown length, Ebony, unknown core]]<ref name=\"WW\">{{HPcom}} {{See image|File:Leta Lestrange WW profile.jpg}}</ref>",
+  "house": "[[Slytherin]]<ref>''[[Fantastic Beasts: The Crimes of Grindelwald: Magical Movie Handbook]]''</ref>",
+  "height": "",
+  "image": "Leta Profile.png",
+  "spells": 11,
+  "spell_sample": [
+   "Boggart-Banishing Spell",
+   "Charm",
+   "Circumrota",
+   "Dark charm",
+   "Oscausi",
+   "Protego Diabolica"
+  ]
+ },
+ "Theseus Scamander": {
+  "title": "Theseus Scamander",
+  "bytes": 38102,
+  "name": "Theseus Scamander",
+  "born": "Between [[25 February]] [[1888]] and [[23 February]] [[1889]]<ref name=\"age\">\"Eight years Newt's senior [...]\" Newt was born 1897. See [https://images-na.ssl-images-amazon.com/images/I/71r5aPrqchL.jpg this image] from ''[[Lights, Camera, Magic!: The Making of Fantastic Beasts: The Crimes of Grindelwald]]''.</ref><ref>His brother's birthday was on 24 February, so he could not have been born before late February 1888, or else he would be 9 years older.</ref>",
+  "died": "",
+  "wand": "[[Theseus Scamander's wand|Unknown length, wood and core]]",
+  "house": "[[Hufflepuff]]<ref name=\"SnitchSeeker\">SnitchSeeker: [https://web.archive.org/web/20201122151019/https://www.youtube.com/watch?v=kI9kerfW6T4 \"Fantastic Beasts: The Crimes of Grindelwald cast on the final trailer and major spoilers\"]</ref>",
+  "height": "",
+  "image": "Theseus Scamander SODM 2.jpeg",
+  "spells": 7,
+  "spell_sample": [
+   "Charm",
+   "Counter-spell",
+   "General Counter-Spell",
+   "Killing Curse",
+   "Protego Diabolica",
+   "Shield Charm"
+  ]
+ },
+ "Albus Potter": {
+  "title": "Albus Potter",
+  "bytes": 55422,
+  "name": "Albus Severus Potter",
+  "born": "Between [[1 September]] [[2005]] and [[31 August]] [[2006]]<ref name=\"born\">Albus has to have been born between these dates, otherwise he would be too old or too young to be starting Hogwarts on 1 September [[2017]]</ref>",
+  "died": "",
+  "wand": "[[Albus Potter's wand|Cherry, unknown length and core]]",
+  "house": "[[Slytherin]]<ref name=\"CC14\">{{CC|B|1|4}}</ref>",
+  "height": "",
+  "image": "AlbusPotterWand.jpeg",
+  "spells": 10,
+  "spell_sample": [
+   "Charm",
+   "Cruciatus Curse",
+   "Cushioning Charm",
+   "Disarming Charm",
+   "Engorgement Charm",
+   "Fire-Making Spell"
+  ]
+ },
+ "Scorpius Malfoy": {
+  "title": "Scorpius Malfoy",
+  "bytes": 30726,
+  "name": "Scorpius Hyperion Malfoy",
+  "born": "Between [[1 September]] [[2005]] and [[31 August]] [[2006]]",
+  "died": "",
+  "wand": "[[Scorpius Malfoy's wand|Unknown length, willow, and unknown core]]",
+  "house": "[[Slytherin]]<ref name=\"CC14\">{{CC|B|1|4}}</ref>",
+  "height": "",
+  "image": "Scorpius Malfoy (HPCC).png",
+  "spells": 6,
+  "spell_sample": [
+   "Blood malediction",
+   "Charm",
+   "Cushioning Charm",
+   "Engorgement Charm",
+   "Shield Charm",
+   "Unlocking Charm"
+  ]
+ },
+ "Nicolas Flamel": {
+  "title": "Nicolas Flamel",
+  "bytes": 31834,
+  "name": "Nicolas Flamel",
+  "born": "Between [[1300]] and [[1309]]<ref name=\"birthyear\">{{PS|B|13}}\n- \"Mr Flamel, who celebrated his six hundred and sixty-fifth birthday last year, enjoys a quiet life in Devon with his wife, Perenelle (six hundred and fifty-eight).\" Note the book being quoted is described to be old in 1992, so she and her husband are in fact older. In an early draft of the book, Harry read in Alchemy: Ancient Art and Science that Nicolas was born in the 1300s</ref>",
+  "died": "Between [[1992]] and [[1996]] (aged between 683 and 696)<ref name=\"death\">Rowling stated on her [http://web.archive.org/web/20110623030719/http://www.jkrowling.com/textonly/en/rumours_view.cfm?id=32 website] shortly before the publication of {{HBP|B}} that Nicolas had died by the start of the book, which makes their date of deaths between 1992 when the stone was destroyed and 1996 when the sixth book starts.</ref>",
+  "wand": "[[Nicolas Flamel's wand|Unknown length, wood and core]]<ref name=\"COGS\">{{COG|S}}</ref>",
+  "house": "",
+  "height": "",
+  "image": "Nicolas Flamel CoG.png",
+  "spells": 4,
+  "spell_sample": [
+   "General Counter-Spell",
+   "Nonverbal spell",
+   "Protective enchantment",
+   "Protego Diabolica"
+  ]
+ },
+ "Godric Gryffindor": {
+  "title": "Godric Gryffindor",
+  "bytes": 17560,
+  "name": "Godric Gryffindor",
+  "born": "Pre-[[First millennium A.D.|976]]<ref name=\"founding\">{{COS|B|9}} - \"You all know, of course, that Hogwarts was founded over a thousand years ago - the precise date is uncertain - by the four greatest witches and wizards of the age.\" Binns says this late in the year 1992. Given that Gryffindor would be of age by the school's founding, the latest he could be born is 976.</ref>\n[[Godric's Hollow]], [[West Country]], [[England]], [[Great Britain]]",
+  "died": "[[11th century]] {{C|possibly}}",
+  "wand": "",
+  "house": "[[Gryffindor]]",
+  "height": "",
+  "image": "Founders gryffindor1.jpg",
+  "spells": 2,
+  "spell_sample": [
+   "Charm",
+   "Patronus Charm"
+  ]
+ },
+ "Salazar Slytherin": {
+  "title": "Salazar Slytherin",
+  "bytes": 29760,
+  "name": "Salazar Slytherin",
+  "born": "Before [[First millennium A.D.|976]]<ref name=\"founding\">{{COS|B|9}} - \"You all know, of course, that Hogwarts was founded over a thousand years ago - the precise date is uncertain - by the four greatest witches and wizards of the age.\" Binns says this late in the year 1992. Given that Slytherin would be of age by the school's founding, the latest he could be born is 976.</ref>",
+  "died": "",
+  "wand": "[[Salazar Slytherin's wand|Unknown length, Snakewood, Basilisk horn]]<ref name=\"PM-ilvermorny\"/>",
+  "house": "[[Slytherin]]<ref name=\"COS9\"/>",
+  "height": "",
+  "image": "PM SalazarSlytherin Founders.jpg",
+  "spells": 8,
+  "spell_sample": [
+   "Charm",
+   "Cruciatus Curse",
+   "Curse",
+   "Imperius Curse",
+   "Killing Curse",
+   "Legilimency Spell"
+  ]
  }
 }

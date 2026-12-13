@@ -43,12 +43,13 @@ icon(192).save(f'{A}/icons/icon-192.png');icon(512).save(f'{A}/icons/icon-512.pn
 icon(512,.18).save(f'{A}/icons/maskable-512.png');icon(180).save(f'{A}/icons/apple-touch-icon.png')
 json.dump({"name":"What’s the Fact?!","short_name":"What’s the Fact","description":"A trump-card game with real photos and real facts.","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#2b1635","theme_color":"#2b1635",
  "icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(f'{A}/manifest.webmanifest','w'),indent=1)
-files=['./','index.html','manifest.webmanifest','vendor/peerjs.min.js']+sorted(f'{dp}/{f}'[len(A)+1:] for dp,_,fs in os.walk(A) for f in fs if not f.endswith(('.js','.webmanifest','.html')) and dp!=A)
+files=['./','index.html','manifest.webmanifest','vendor/peerjs.min.js']+sorted(f'{dp}/{f}'[len(A)+1:] for dp,_,fs in os.walk(A) for f in fs if not f.endswith(('.js','.webmanifest','.html')) and dp!=A and not dp.endswith('/img'))
 ver=hashlib.sha1(html.encode()).hexdigest()[:8]
 sw=f"""const CACHE='fact-duel-{ver}';
 const ASSETS={json.dumps(files)};
 self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))}});
-self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))}});
+const IMG='wtf-img-1';
+self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&k!==IMG).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))}});
 self.addEventListener('fetch',e=>{{
   if(e.request.method!=='GET'||new URL(e.request.url).pathname.includes('/blackmere/'))return;
   if(e.request.mode==='navigate'){{
@@ -56,7 +57,7 @@ self.addEventListener('fetch',e=>{{
     return;
   }}
   e.respondWith(caches.match(e.request,{{ignoreSearch:true}}).then(hit=>hit||fetch(e.request).then(res=>{{
-    if(res.ok&&new URL(e.request.url).origin===location.origin){{const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy))}}
+    if(res.ok&&new URL(e.request.url).origin===location.origin){{const copy=res.clone();caches.open(e.request.url.includes('/img/')?IMG:CACHE).then(c=>c.put(e.request,copy))}}
     return res}}).catch(()=>e.request.mode==='navigate'?caches.match('index.html'):Response.error())));
 }});
 """
