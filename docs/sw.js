@@ -1,4 +1,4 @@
-const CACHE='fact-duel-524863ce';
+const CACHE='fact-duel-4a947bcc';
 const ASSETS=["./", "index.html", "manifest.webmanifest", "vendor/peerjs.min.js", "fonts/lilita-one-latin-400-normal.woff2", "fonts/nunito-latin-600-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 const IMG='wtf-img-1';
