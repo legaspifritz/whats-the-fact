@@ -247,7 +247,7 @@ details li{margin:4px 0}
       <li><b>Double</b>: raise the stakes. Win the round and you take one extra card from their pile; lose and they take one from yours.</li>
       <li><b>Win streak</b>: every 3 rounds in a row earns a random extra power-up. The gold dots show your streak.</li>
       <li><b>Play online</b>: tap Play online, create a room and share the invite link with a friend on another phone. The phones connect directly to each other, so keep the game open on both: if either phone locks or loses its connection, the online game ends. The host chooses the category and settings. After each round, the winner taps Next round.</li>
-      <li><b>Fresh cards</b>: in categories with 60 or more cards, each player gets 12 cards and the rest is a face-down draw pile. After every round both played cards leave the game, and the winner draws new cards from the pile, so the winner still ends up one card ahead. When the pile runs out, whoever holds more cards wins. A Shield still returns to its owner once, and the Legendary stays in play until both of its automatic wins are used. Special cards can be in your piles or waiting in the draw pile.</li>
+      <li><b>Fresh cards</b>: in categories with 60 or more cards, each player gets 12 cards and the rest is a face-down draw pile. After every round both played cards leave the game, and the winner draws new cards from the pile, so the winner still ends up one card ahead. When the pile runs out, the player who won that round goes on a final run: they keep picking, and the winner of each round takes both cards. The run ends as soon as they lose a round or one pile is empty, and then whoever holds more cards wins. A Shield still returns to its owner once, and the Legendary stays in play until both of its automatic wins are used. Special cards can be in your piles or waiting in the draw pile.</li>
       <li><b>Dice roll</b>: every new game starts with both players rolling a die. The higher roll picks first.</li>
       <li><b>Block</b>: when it’s the other player’s turn, tap one stat on your own card to block it for that round. They then have to pick a different stat. You get 5 blocks per game, one per round. Each turn starts with a 2-second head start for the blocker, then it’s a race. The computer blocks too. Blocking is not available in 2 players on one device.</li>
       <li><b>Blitz</b>: with a timer on, run out of time and a random stat is picked for you.</li>
@@ -556,7 +556,7 @@ function cont(remote){
     const used=S.why==='legend'?(S.legUses=(S.legUses||0)+1):0,lw=used===1;
     if(used>=2){delete S.sp[wc];toastP(()=>'The Legendary has used up its power. It’s a normal card now')}
     // with a draw pile, each card the winner would take is swapped for a fresh one. A Legendary that still has power stays in play
-    const take=ids=>S.stock?ids.map(id=>sp(id)==='legend'?id:S.stock.shift()).filter(id=>id!==undefined):ids;
+    const take=ids=>S.stock?ids.map(id=>sp(id)==='legend'||!S.stock.length?id:S.stock.shift()):ids;
     if(sp(lc)==='shield'){S.decks[w].push(...take([...(lw?[]:[wc]),...S.pot]));S.decks[l].push(lc);delete S.sp[lc];toastP(v=>`Shield! ${card(lc)[1]} goes back to ${v.you(l)?'you':v.N[l]}. The Shield is used up`)}
     else S.decks[w].push(...take([...(lw?[]:[wc]),lc,...S.pot]));
     if(lw){const pl=S.decks[l];pl.splice(pl.length?1+Math.floor(Math.random()*pl.length):0,0,wc);toastP(v=>`The Legendary switches sides! It’s now hidden in ${v.you(l)?'your':v.N[l]+'’s'} pile`)}
@@ -569,7 +569,13 @@ function cont(remote){
   }
   S.round++;S.pick=null;S.res=null;S.dbl=false;S.peek=false;S.cpuSwapped=false;
   const n0=S.decks[0].length,n1=S.decks[1].length;
-  if(!n0||!n1||(S.max&&S.round>S.max)||(S.stock&&!S.stock.length)){
+  // final run: when the draw pile runs out, the player who won that round keeps playing until they lose a round
+  let runOver=false;
+  if(S.stock&&!S.stock.length&&n0&&n1){
+    if(S.final==null){S.final=S.turn;toastP(v=>`The deck is out! Final run: ${v.you(S.final)?'you keep':v.N[S.final]+' keeps'} playing until ${v.you(S.final)?'you lose':'they lose'} a round`)}
+    else if(S.turn!==S.final)runOver=true;   // the turn passes only when the run player loses a round
+  }
+  if(!n0||!n1||(S.max&&S.round>S.max)||runOver){
     S.phase='over';S.winner=n0===n1?-1:n0>n1?0:1;
     if(S.winner===1)cpuSay('gameWin',1);else if(S.winner===0)cpuSay('gameLose',1);
   }else S.phase=(S.mode==='pvp'&&S.turn!==prev)?'hand':'choose';
@@ -651,7 +657,7 @@ function render(){
   $('p0').className='pl'+(S.turn===0&&S.phase!=='over'?' on':'');$('p1').className='pl r'+(S.turn===1&&S.phase!=='over'?' on':'');
   $('p0').innerHTML=plHTML(0);$('p1').innerHTML=plHTML(1);
   $('round').textContent=S.max?`${Math.min(S.round,S.max)} / ${S.max}`:S.round;
-  $('pot').textContent=[S.stock?`Deck: ${S.stock.length} left`:'',S.pot.length?`Pot: ${S.pot.length} cards`:''].filter(Boolean).join(' · ');
+  $('pot').textContent=[S.stock?(S.final!=null&&S.phase!=='over'?'Final run':`Deck: ${S.stock.length} left`):'',S.pot.length?`Pot: ${S.pot.length} cards`:''].filter(Boolean).join(' · ');
   $('sh0').style.width=n0/tot*100+'%';$('sh1').style.width=n1/tot*100+'%';
   $('s0').innerHTML=cardHTML(0)+`<div class="stackinfo">${solo()?'Your':N[0]+'’s'} pile</div>`;
   $('s1').innerHTML=cardHTML(1)+`<div class="stackinfo">${N[1]}’s pile</div>`;
@@ -662,7 +668,7 @@ function render(){
   turnKey=tk;
   const DIE=['','⚀','⚁','⚂','⚃','⚄','⚅'],bkN=S.blk!=null?esc(D().stats[S.blk].k):'';
   $('call').innerHTML=S.phase==='dice'?`<div class="dice"><div><i class="die">${DIE[S.dice[0]]}</i><small>${esc(solo()?'You':N[0])}</small></div><div><i class="die d2">${DIE[S.dice[1]]}</i><small>${esc(N[1])}</small></div></div><strong class="turn ${solo()&&S.turn!==0?'wait':'me'} dres">${solo()&&S.turn===0?'You go first!':esc(N[S.turn])+' goes first'}</strong>`
-    :myTurn()?`<strong class="turn me">${solo()?'Your turn':esc(N[S.turn])+'’s turn'}</strong><span>${bkN?bkN+' is blocked. Pick another stat':locked()?'Get ready… the other player may block one stat':'Tap a stat, then choose Higher or Lower'}</span>`
+    :myTurn()?`<strong class="turn me">${solo()?'Your turn':esc(N[S.turn])+'’s turn'}</strong><span>${bkN?bkN+' is blocked. Pick another stat':locked()?'Get ready… the other player may block one stat':S.final!=null?'Final run: keep winning to keep playing':'Tap a stat, then choose Higher or Lower'}</span>`
     :S.phase==='choose'?`<strong class="turn wait">${esc(N[S.turn])}’s turn</strong><span>${bkN?'You blocked '+bkN:solo()&&S.blocks[0]>0?`Quick: tap one of your stats to block it (${S.blocks[0]} block${S.blocks[0]===1?'':'s'} left)`:S.mode==='net'?'Wait for their pick':'Thinking…'}</span>`
     :S.phase==='reveal'?`<strong class="turn ${S.res<0?'tie':solo()&&S.res===0?'me':solo()?'lost':'me'}">${S.res<0?'It’s a tie!':solo()&&S.res===0?'You won this round!':esc(N[S.res])+' won this round'}</strong><span>${who} call:</span><b>${hi?'Higher wins':'Lower wins'}${S.dbl?' · Double':''}</b>`:'';
   if(myTurn()){
@@ -679,7 +685,7 @@ function render(){
     const pc=card(S.decks[S.by][0])[1];
     m=`<p>${S.why==='legend'?`Legendary! ${esc(lc)} wins automatically`:S.why==='immune'?`Immune! ${esc(pc)} blocks the Legendary. ${S.res<0?'Tie':wn} on ${st.k}`:S.why==='flip'?`Reverse! ${esc(lc)} flipped the call. ${wn}`:S.res<0?`Tie on ${st.k}! Cards go to the pot`:`${wn} on ${st.k}!`}</p>${S.why==='legend'?`<div class="sub">The turn passes to ${solo()?(S.res===0?'you':oppN()):N[S.res]}. ${(S.legUses||0)>=1?'That was its last use: the Legendary is now a normal card.':`Then the Legendary switches sides: it gets shuffled into ${solo()?(S.res===0?oppN()+'’s':'your'):N[1-S.res]+'’s'} pile.`}</div>`:''}${S.mode==='net'&&nextBy()!==0?`<div class="sub waitnext">Waiting for ${esc(N[1])} to tap Next round…</div>`:`<button class="main" id="next">Next round</button>`}`}
   else if(S.phase==='over'){const w=S.winner;
-    m=`<p>${w<0?'It’s a draw!':solo()?(w===0?'You win the game!':S.mode==='net'?N[1]+' wins the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${S.stock&&!S.stock.length&&n0&&n1?'The deck ran out. ':''}${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
+    m=`<p>${w<0?'It’s a draw!':solo()?(w===0?'You win the game!':S.mode==='net'?N[1]+' wins the game!':'The computer wins the game'):N[w]+' wins the game!'}</p><div class="sub">${S.final!=null&&n0&&n1?'The final run is over. ':''}${n0} cards to ${n1}.</div><button class="main" id="again">Deal a new set</button>`}
   $('msg').innerHTML=m;
   $('hand').classList.toggle('hidden',S.phase!=='hand');
   $('handT').textContent=`${N[S.turn]}’s turn`;
@@ -885,7 +891,7 @@ function netMsg(m){
 function netState(m){
   const st=m.S;if(!DECKS[st.deck]||!st.decks||!st.names)return;
   st.decks.reverse();st.pw.reverse();if(st.blocks)st.blocks.reverse();if(st.dice)st.dice.reverse();st.lock=m.lockLeft>0?Date.now()+m.lockLeft:0;st.streak.reverse();st.peekGot.reverse();st.names.reverse();
-  st.turn=1-st.turn;if(st.by!=null)st.by=1-st.by;if(st.res!=null&&st.res>=0)st.res=1-st.res;if(st.winner!=null&&st.winner>=0)st.winner=1-st.winner;
+  st.turn=1-st.turn;if(st.final!=null)st.final=1-st.final;if(st.by!=null)st.by=1-st.by;if(st.res!=null&&st.res>=0)st.res=1-st.res;if(st.winner!=null&&st.winner>=0)st.winner=1-st.winner;
   const gf=st.gf||{};delete st.gf;st.flipMine=!!gf.mine;st.flipOpp=st.phase==='reveal'?!!st.flipOpp:!!gf.opp;
   st.fxKey=S&&S.mode==='net'?S.fxKey:'';st.deadline=m.left>0?Date.now()+m.left:0;
   const first=!S||S.mode!=='net';S=st;
