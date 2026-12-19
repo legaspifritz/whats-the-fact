@@ -3166,5 +3166,425 @@
   "artist": "LucaFazPhoto",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Oscar_Isaac_at_82nd_Venice_International_Film_Festival-1_(cropped).jpg"
+ },
+ "Chile": {
+  "img": "img/flag-chile.jpg",
+  "artist": "See file history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg"
+ },
+ "Colombia": {
+  "img": "img/flag-colombia.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg"
+ },
+ "Peru": {
+  "img": "img/flag-peru.jpg",
+  "artist": "David Benbennick",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+ },
+ "Venezuela": {
+  "img": "img/flag-venezuela.jpg",
+  "artist": "Various, see File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Venezuela.svg"
+ },
+ "Cuba": {
+  "img": "img/flag-cuba.jpg",
+  "artist": "Miguel Teurbe Tol\u00f3n and Narciso L\u00f3pez",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg"
+ },
+ "Jamaica": {
+  "img": "img/flag-jamaica.jpg",
+  "artist": "The SVG code is valid.\u00a0This vector image was created with Inkscape by ",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg"
+ },
+ "Costa Rica": {
+  "img": "img/flag-costa-rica.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Costa_Rica.svg"
+ },
+ "Panama": {
+  "img": "img/flag-panama.jpg",
+  "artist": "Zscout370 et al.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Panama.svg"
+ },
+ "Ecuador": {
+  "img": "img/flag-ecuador.jpg",
+  "artist": "President of the Republic of Ecuador, first uploaded by Denelson83 as ",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ecuador.svg"
+ },
+ "Bolivia": {
+  "img": "img/flag-bolivia.jpg",
+  "artist": "See file history' below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bolivia.svg"
+ },
+ "Uruguay": {
+  "img": "img/flag-uruguay.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Uruguay.svg"
+ },
+ "Haiti": {
+  "img": "img/flag-haiti.jpg",
+  "artist": "(colours and size changes of the now deleted versions) Madden, Vzb83, ",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg"
+ },
+ "Portugal": {
+  "img": "img/flag-portugal.jpg",
+  "artist": "Original: Columbano Bordalo Pinheiro\u2002Vector:  V\u00edtor Lu\u00eds Rodrigues, An",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal_(official).svg"
+ },
+ "Netherlands": {
+  "img": "img/flag-netherlands.jpg",
+  "artist": "Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg"
+ },
+ "Belgium": {
+  "img": "img/flag-belgium.jpg",
+  "artist": "Dbenbenn and others",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg"
+ },
+ "Austria": {
+  "img": "img/flag-austria.jpg",
+  "artist": "Bundesministerium f\u00fcr Landesverteidigung",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+ },
+ "Sweden": {
+  "img": "img/flag-sweden.jpg",
+  "artist": "Jon Harald S\u00f8by and others.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg"
+ },
+ "Denmark": {
+  "img": "img/flag-denmark.jpg",
+  "artist": "Madden and others",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg"
+ },
+ "Finland": {
+  "img": "img/flag-finland.jpg",
+  "artist": "Unknown",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg"
+ },
+ "Republic of Ireland": {
+  "img": "img/flag-republic-of-ireland.jpg",
+  "artist": "\u00c9ire",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg"
+ },
+ "Poland": {
+  "img": "img/flag-poland.jpg",
+  "artist": "See below.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg"
+ },
+ "Czech Republic": {
+  "img": "img/flag-czech-republic.jpg",
+  "artist": "Jaroslav Kursa",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg"
+ },
+ "Hungary": {
+  "img": "img/flag-hungary.jpg",
+  "artist": "SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg"
+ },
+ "Romania": {
+  "img": "img/flag-romania.jpg",
+  "artist": "AdiJapan",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg"
+ },
+ "Croatia": {
+  "img": "img/flag-croatia.jpg",
+  "artist": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minest",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg"
+ },
+ "Ukraine": {
+  "img": "img/flag-ukraine.jpg",
+  "artist": "Government of Ukraine",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+ },
+ "Luxembourg": {
+  "img": "img/flag-luxembourg.jpg",
+  "artist": "Drawn by User:SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Luxembourg.svg"
+ },
+ "Malta": {
+  "img": "img/flag-malta.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Malta.svg"
+ },
+ "Vietnam": {
+  "img": "img/flag-vietnam.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg"
+ },
+ "Thailand": {
+  "img": "img/flag-thailand.jpg",
+  "artist": "Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+ },
+ "Malaysia": {
+  "img": "img/flag-malaysia.jpg",
+  "artist": "MapGrid (old version SKopp, Zscout370  and  Ranking Update)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg"
+ },
+ "Pakistan": {
+  "img": "img/flag-pakistan.jpg",
+  "artist": "User:Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Pakistan.svg"
+ },
+ "Bangladesh": {
+  "img": "img/flag-bangladesh.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg"
+ },
+ "Sri Lanka": {
+  "img": "img/flag-sri-lanka.jpg",
+  "artist": "Original:  Sri Lanka\nVectorization:  Zscout370, Mike Rohsopht",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sri_Lanka.svg"
+ },
+ "Nepal": {
+  "img": "img/flag-nepal.jpg",
+  "artist": "Drawn by Pumbaa80, Achim1999",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Nepal.svg"
+ },
+ "Bhutan": {
+  "img": "img/flag-bhutan.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bhutan.svg"
+ },
+ "Mongolia": {
+  "img": "img/flag-mongolia.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Mongolia.svg"
+ },
+ "Kazakhstan": {
+  "img": "img/flag-kazakhstan.jpg",
+  "artist": "Shaken Niyazbekop",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg"
+ },
+ "Uzbekistan": {
+  "img": "img/flag-uzbekistan.jpg",
+  "artist": "Farhod Yo\u02bbldoshev",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Uzbekistan.svg"
+ },
+ "Iran": {
+  "img": "img/flag-iran.jpg",
+  "artist": "SVG file: SiBr4Designer: Hamid NadimiConstruction: ISIRI",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Iran_(official).svg"
+ },
+ "Iraq": {
+  "img": "img/flag-iraq.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Iraq.svg"
+ },
+ "United Arab Emirates": {
+  "img": "img/flag-united-arab-emirates.jpg",
+  "artist": "Abdulla Mohammed Al Maainah",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Arab_Emirates.svg"
+ },
+ "Israel": {
+  "img": "img/flag-israel.jpg",
+  "artist": "Israel Belkind and Fanny Abramovitch (original)\n\u201cThe Provisional Counc",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg"
+ },
+ "Jordan": {
+  "img": "img/flag-jordan.jpg",
+  "artist": "Unknown",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Jordan.svg"
+ },
+ "Qatar": {
+  "img": "img/flag-qatar.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Qatar.svg"
+ },
+ "Myanmar": {
+  "img": "img/flag-myanmar.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg"
+ },
+ "Cambodia": {
+  "img": "img/flag-cambodia.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cambodia.svg"
+ },
+ "Laos": {
+  "img": "img/flag-laos.jpg",
+  "artist": "SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Laos.svg"
+ },
+ "Maldives": {
+  "img": "img/flag-maldives.jpg",
+  "artist": "See File history, below, for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg"
+ },
+ "Georgia (country)": {
+  "img": "img/flag-georgia-country.jpg",
+  "artist": "Last update by MapGrid\n\nSKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Georgia.svg"
+ },
+ "Armenia": {
+  "img": "img/flag-armenia.jpg",
+  "artist": "Original: Stepan Malkhasyants\u2002Vector:  SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+ },
+ "Lebanon": {
+  "img": "img/flag-lebanon.jpg",
+  "artist": "Henri Pharaon",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg"
+ },
+ "Ethiopia": {
+  "img": "img/flag-ethiopia.jpg",
+  "artist": "Drawn by User:SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ethiopia.svg"
+ },
+ "Ghana": {
+  "img": "img/flag-ghana.jpg",
+  "artist": "Theodosia Okoh",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ghana.svg"
+ },
+ "Morocco": {
+  "img": "img/flag-morocco.jpg",
+  "artist": "Denelson83, Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg"
+ },
+ "Algeria": {
+  "img": "img/flag-algeria.jpg",
+  "artist": "Original: National Liberation Front of Algeria\u2002Vector:  SKopp",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg"
+ },
+ "Tunisia": {
+  "img": "img/flag-tunisia.jpg",
+  "artist": "Various Wikimedia Commons' contributors",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tunisia.svg"
+ },
+ "Tanzania": {
+  "img": "img/flag-tanzania.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tanzania.svg"
+ },
+ "Uganda": {
+  "img": "img/flag-uganda.jpg",
+  "artist": "tobias",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Uganda.svg"
+ },
+ "Democratic Republic of the Congo": {
+  "img": "img/flag-democratic-republic-of-the-congo.jpg",
+  "artist": "Nightstallion",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg"
+ },
+ "Senegal": {
+  "img": "img/flag-senegal.jpg",
+  "artist": "Original upload by Nightstallion",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg"
+ },
+ "Madagascar": {
+  "img": "img/flag-madagascar.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg"
+ },
+ "Zimbabwe": {
+  "img": "img/flag-zimbabwe.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Zimbabwe.svg"
+ },
+ "Botswana": {
+  "img": "img/flag-botswana.jpg",
+  "artist": "SKopp, Gabbe, Madden",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg"
+ },
+ "Namibia": {
+  "img": "img/flag-namibia.jpg",
+  "artist": "SVG by Vzb83~commonswiki et al.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Namibia.svg"
+ },
+ "Rwanda": {
+  "img": "img/flag-rwanda.jpg",
+  "artist": "Original: Unknown\u2002Vector:  Zscout370",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Rwanda.svg"
+ },
+ "Sudan": {
+  "img": "img/flag-sudan.jpg",
+  "artist": "See File history below for details.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sudan.svg"
+ },
+ "Fiji": {
+  "img": "img/flag-fiji.jpg",
+  "artist": "Tessa Mackenzie",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Fiji.svg"
+ },
+ "Papua New Guinea": {
+  "img": "img/flag-papua-new-guinea.jpg",
+  "artist": "User:Nightstallion",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Papua_New_Guinea.svg"
+ },
+ "Samoa": {
+  "img": "img/flag-samoa.jpg",
+  "artist": "Original: Malietoa Tanumafili II and Tupua Tamasese Mea\u02bbole\u2002Vector:  S",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg"
  }
 }

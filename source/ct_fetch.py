@@ -8,7 +8,7 @@ def get(u, tries=6):
             if e.code == 429: w = int(e.headers.get('Retry-After') or 0) or 10 * (i + 1); print('  429, waiting', w); time.sleep(w); continue
             raise
     raise Exception('gave up ' + u)
-C = ['Egypt', 'Nigeria', 'South Africa', 'Kenya', 'Australia', 'New Zealand']
+C = ['United Arab Emirates','Israel','Jordan','Qatar','Kuwait','Myanmar','Cambodia','Laos','Maldives','Georgia (country)','Armenia','Lebanon','Oman','Ethiopia','Ghana','Morocco','Algeria','Tunisia','Tanzania','Uganda','Democratic Republic of the Congo','Senegal','Madagascar','Zimbabwe','Botswana','Namibia','Rwanda','Angola','Sudan','Fiji','Papua New Guinea','Samoa']
 out = json.load(open('ct_raw.json')) if os.path.exists('ct_raw.json') else {}
 KEYS = ['image_flag', 'area_km2', 'population_estimate', 'population_census', 'GDP_nominal_per_capita', 'GDP_PPP_per_capita', 'HDI', 'common_name', 'capital', 'largest_city']
 for c in C:

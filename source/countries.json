@@ -324,6 +324,706 @@
    0.938,
    20.2,
    "The first country to give women the vote, in 1893."
+  ],
+  [
+   "Chile",
+   "Chile",
+   19629588,
+   756102,
+   19961,
+   0.897,
+   26.0,
+   "The longest north-to-south country, about 4,300 km."
+  ],
+  [
+   "Colombia",
+   "Colombia",
+   52695952,
+   1141748,
+   10726,
+   0.788,
+   46.2,
+   "Named after Christopher Columbus."
+  ],
+  [
+   "Peru",
+   "Peru",
+   34352720,
+   1285216,
+   11498,
+   0.802,
+   26.7,
+   "Home of Machu Picchu, the lost city of the Incas."
+  ],
+  [
+   "Venezuela",
+   "Venezuela",
+   31800000,
+   916445,
+   4355,
+   0.719,
+   34.7,
+   "Has the world’s highest waterfall, Angel Falls."
+  ],
+  [
+   "Cuba",
+   "Cuba",
+   9434593,
+   110860,
+   22957,
+   0.761,
+   85.1,
+   "The largest island in the Caribbean."
+  ],
+  [
+   "Jamaica",
+   "Jamaica",
+   2824913,
+   10991,
+   7487,
+   0.73,
+   257.0,
+   "The birthplace of reggae music."
+  ],
+  [
+   "Costa Rica",
+   "Costa Rica",
+   5160700,
+   51180,
+   21282,
+   0.838,
+   101.0,
+   "Has had no army since 1949."
+  ],
+  [
+   "Panama",
+   "Panama",
+   4571189,
+   75417,
+   20877,
+   0.839,
+   60.6,
+   "Its canal links the Atlantic and Pacific oceans."
+  ],
+  [
+   "Ecuador",
+   "Ecuador",
+   17483326,
+   283561,
+   7575,
+   0.784,
+   61.7,
+   "Named after the equator, which runs through it."
+  ],
+  [
+   "Bolivia",
+   "Bolivia",
+   12749291,
+   1098581,
+   4223,
+   0.742,
+   11.6,
+   "Has the world’s largest salt flat."
+  ],
+  [
+   "Uruguay",
+   "Uruguay",
+   3499451,
+   176215,
+   27339,
+   0.859,
+   19.9,
+   "Hosted and won the first football World Cup, in 1930."
+  ],
+  [
+   "Haiti",
+   "Haiti",
+   11906096,
+   27700,
+   2670,
+   0.554,
+   430.0,
+   "The first country founded by formerly enslaved people."
+  ],
+  [
+   "Portugal",
+   "Portugal",
+   11424031,
+   92225,
+   34815,
+   0.892,
+   124.0,
+   "Once ruled an empire that stretched from Brazil to Macau."
+  ],
+  [
+   "Netherlands",
+   "Netherlands",
+   18130208,
+   41865,
+   78535,
+   0.96,
+   433.0,
+   "About a quarter of it lies below sea level."
+  ],
+  [
+   "Belgium",
+   "Belgium",
+   11867634,
+   30689,
+   64774,
+   0.956,
+   387.0,
+   "Famous for chocolate, waffles and fries."
+  ],
+  [
+   "Austria",
+   "Austria",
+   9219113,
+   83879,
+   67020,
+   0.926,
+   110.0,
+   "The birthplace of Mozart."
+  ],
+  [
+   "Sweden",
+   "Sweden",
+   10613531,
+   450295,
+   69244,
+   0.962,
+   23.6,
+   "Gave the world the Nobel Prizes."
+  ],
+  [
+   "Denmark",
+   "Denmark",
+   6031699,
+   43094,
+   82714,
+   0.964,
+   140.0,
+   "The home of LEGO."
+  ],
+  [
+   "Finland",
+   "Finland",
+   5652881,
+   338455,
+   60156,
+   0.95,
+   16.7,
+   "Has about 188,000 lakes."
+  ],
+  [
+   "Republic of Ireland",
+   "Ireland",
+   5525600,
+   70273,
+   127837,
+   0.956,
+   78.6,
+   "Known as the Emerald Isle."
+  ],
+  [
+   "Poland",
+   "Poland",
+   37212000,
+   312696,
+   31186,
+   0.918,
+   119.0,
+   "The homeland of Marie Curie and Chopin."
+  ],
+  [
+   "Czech Republic",
+   "Czech Republic",
+   10915839,
+   78871,
+   39614,
+   0.915,
+   138.0,
+   "Prague’s astronomical clock has run since 1410."
+  ],
+  [
+   "Hungary",
+   "Hungary",
+   9489000,
+   93030,
+   27884,
+   0.878,
+   102.0,
+   "The Rubik’s Cube was invented here."
+  ],
+  [
+   "Romania",
+   "Romania",
+   19041322,
+   238397,
+   24741,
+   0.847,
+   79.9,
+   "Home of Transylvania and the Dracula legend."
+  ],
+  [
+   "Croatia",
+   "Croatia",
+   3874993,
+   56561,
+   29860,
+   0.893,
+   68.5,
+   "Has more than a thousand islands."
+  ],
+  [
+   "Ukraine",
+   "Ukraine",
+   32423000,
+   603628,
+   7075,
+   0.807,
+   53.7,
+   "The largest country entirely in Europe."
+  ],
+  [
+   "Luxembourg",
+   "Luxembourg",
+   696268,
+   2586,
+   155733,
+   0.938,
+   269.0,
+   "One of the smallest and richest countries in the world."
+  ],
+  [
+   "Malta",
+   "Malta",
+   588254,
+   316,
+   52149,
+   0.936,
+   1862.0,
+   "Its stone temples are older than the pyramids."
+  ],
+  [
+   "Vietnam",
+   "Vietnam",
+   102300000,
+   331345,
+   5259,
+   0.766,
+   309.0,
+   "One of the world’s biggest coffee exporters."
+  ],
+  [
+   "Thailand",
+   "Thailand",
+   65975198,
+   513120,
+   8372,
+   0.796,
+   129.0,
+   "The only Southeast Asian country never colonised by Europeans."
+  ],
+  [
+   "Malaysia",
+   "Malaysia",
+   34374300,
+   330803,
+   15981,
+   0.819,
+   104.0,
+   "Split between a peninsula and the island of Borneo."
+  ],
+  [
+   "Pakistan",
+   "Pakistan",
+   241499431,
+   881913,
+   1840,
+   0.56,
+   274.0,
+   "Home to K2, the world’s second-highest mountain."
+  ],
+  [
+   "Bangladesh",
+   "Bangladesh",
+   179300000,
+   148460,
+   2886,
+   0.681,
+   1208.0,
+   "Sits on the world’s largest river delta."
+  ],
+  [
+   "Sri Lanka",
+   "Sri Lanka",
+   21756000,
+   67240,
+   5062,
+   0.779,
+   324.0,
+   "Famous for its Ceylon tea."
+  ],
+  [
+   "Nepal",
+   "Nepal",
+   31122387,
+   147181,
+   1473,
+   0.622,
+   211.0,
+   "Home of Mount Everest; its flag is not a rectangle."
+  ],
+  [
+   "Bhutan",
+   "Bhutan",
+   727145,
+   38395,
+   4710,
+   0.71,
+   18.9,
+   "Measures success by Gross National Happiness."
+  ],
+  [
+   "Mongolia",
+   "Mongolia",
+   3591120,
+   1564116,
+   7200,
+   0.771,
+   2.3,
+   "The most sparsely populated country in the world."
+  ],
+  [
+   "Kazakhstan",
+   "Kazakhstan",
+   20604819,
+   2724910,
+   19311,
+   0.863,
+   7.6,
+   "The largest landlocked country."
+  ],
+  [
+   "Uzbekistan",
+   "Uzbekistan",
+   39047321,
+   448978,
+   4575,
+   0.766,
+   87.0,
+   "Home of the Silk Road city of Samarkand."
+  ],
+  [
+   "Iran",
+   "Iran",
+   92417681,
+   1648195,
+   3548,
+   0.804,
+   56.1,
+   "Known as Persia until 1935."
+  ],
+  [
+   "Iraq",
+   "Iraq",
+   47020774,
+   438317,
+   5258,
+   0.696,
+   107.0,
+   "Lies on the land of ancient Mesopotamia."
+  ],
+  [
+   "United Arab Emirates",
+   "United Arab Emirates",
+   11027129,
+   83600,
+   57109,
+   0.94,
+   132.0,
+   "Home of the Burj Khalifa, the world’s tallest building."
+  ],
+  [
+   "Israel",
+   "Israel",
+   10147200,
+   22072,
+   72441,
+   0.912,
+   460.0,
+   "Borders the Dead Sea, the lowest place on land."
+  ],
+  [
+   "Jordan",
+   "Jordan",
+   11484805,
+   89342,
+   5598,
+   0.76,
+   129.0,
+   "Home of Petra, a city carved into rock."
+  ],
+  [
+   "Qatar",
+   "Qatar",
+   3214609,
+   11581,
+   63634,
+   0.898,
+   278.0,
+   "Hosted the 2022 football World Cup."
+  ],
+  [
+   "Myanmar",
+   "Myanmar",
+   51316756,
+   676579,
+   1507,
+   0.614,
+   75.8,
+   "Also known as Burma."
+  ],
+  [
+   "Cambodia",
+   "Cambodia",
+   17816143,
+   181035,
+   3027,
+   0.629,
+   98.4,
+   "Home of Angkor Wat, the largest religious monument."
+  ],
+  [
+   "Laos",
+   "Laos",
+   7241800,
+   236800,
+   2100,
+   0.616,
+   30.6,
+   "The only landlocked country in Southeast Asia."
+  ],
+  [
+   "Maldives",
+   "Maldives",
+   601269,
+   298,
+   17287,
+   0.78,
+   2018.0,
+   "The lowest-lying country in the world."
+  ],
+  [
+   "Georgia (country)",
+   "Georgia",
+   3657000,
+   69700,
+   11234,
+   0.854,
+   52.5,
+   "One of the oldest wine-making regions in the world."
+  ],
+  [
+   "Armenia",
+   "Armenia",
+   3100100,
+   29743,
+   10662,
+   0.811,
+   104.0,
+   "The first country to adopt Christianity as its state religion."
+  ],
+  [
+   "Lebanon",
+   "Lebanon",
+   5364482,
+   10452,
+   3283,
+   0.752,
+   513.0,
+   "Has a cedar tree on its flag."
+  ],
+  [
+   "Ethiopia",
+   "Ethiopia",
+   138902185,
+   1104300,
+   1131,
+   0.533,
+   126.0,
+   "The birthplace of coffee."
+  ],
+  [
+   "Ghana",
+   "Ghana",
+   35039451,
+   240000,
+   3604,
+   0.64,
+   146.0,
+   "One of the world’s biggest cocoa producers."
+  ],
+  [
+   "Morocco",
+   "Morocco",
+   37254695,
+   446550,
+   5141,
+   0.722,
+   83.4,
+   "Just 14 km from Spain across the Strait of Gibraltar."
+  ],
+  [
+   "Algeria",
+   "Algeria",
+   47400000,
+   2381741,
+   6910,
+   0.775,
+   19.9,
+   "The largest country in Africa."
+  ],
+  [
+   "Tunisia",
+   "Tunisia",
+   11972169,
+   163610,
+   4530,
+   0.746,
+   73.2,
+   "Site of the ancient city of Carthage."
+  ],
+  [
+   "Tanzania",
+   "Tanzania",
+   67462121,
+   947303,
+   1325,
+   0.57,
+   71.2,
+   "Home of Mount Kilimanjaro, Africa’s highest peak."
+  ],
+  [
+   "Uganda",
+   "Uganda",
+   45905417,
+   241038,
+   1340,
+   0.585,
+   190.0,
+   "Home to about half the world’s mountain gorillas."
+  ],
+  [
+   "Democratic Republic of the Congo",
+   "DR Congo",
+   116452000,
+   2345409,
+   1111,
+   0.534,
+   49.7,
+   "Has the world’s second-largest rainforest."
+  ],
+  [
+   "Senegal",
+   "Senegal",
+   18847519,
+   196722,
+   1811,
+   0.543,
+   95.8,
+   "The westernmost country on mainland Africa."
+  ],
+  [
+   "Madagascar",
+   "Madagascar",
+   31964956,
+   592796,
+   652,
+   0.48,
+   53.9,
+   "Most of its wildlife is found nowhere else."
+  ],
+  [
+   "Zimbabwe",
+   "Zimbabwe",
+   17166852,
+   390757,
+   3070,
+   0.626,
+   43.9,
+   "Shares Victoria Falls with Zambia."
+  ],
+  [
+   "Botswana",
+   "Botswana",
+   2359609,
+   581730,
+   7380,
+   0.733,
+   4.1,
+   "Home of the Okavango Delta."
+  ],
+  [
+   "Namibia",
+   "Namibia",
+   3022401,
+   825615,
+   4660,
+   0.738,
+   3.7,
+   "Has some of the world’s tallest sand dunes."
+  ],
+  [
+   "Rwanda",
+   "Rwanda",
+   14418145,
+   26338,
+   1198,
+   0.593,
+   547.0,
+   "Known as the land of a thousand hills."
+  ],
+  [
+   "Sudan",
+   "Sudan",
+   51767437,
+   1886068,
+   624,
+   0.489,
+   27.4,
+   "Has more pyramids than Egypt."
+  ],
+  [
+   "Fiji",
+   "Fiji",
+   936000,
+   18274,
+   6024,
+   0.764,
+   51.2,
+   "Made up of more than 300 islands."
+  ],
+  [
+   "Papua New Guinea",
+   "Papua New Guinea",
+   11781559,
+   462840,
+   2560,
+   0.576,
+   25.5,
+   "More than 800 languages are spoken here."
+  ],
+  [
+   "Samoa",
+   "Samoa",
+   205557,
+   2831,
+   4420,
+   0.73,
+   72.6,
+   "Among the first countries to see each new day."
   ]
  ]
 }
