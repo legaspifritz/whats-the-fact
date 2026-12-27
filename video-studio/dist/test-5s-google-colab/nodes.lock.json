@@ -1,0 +1,11 @@
+{
+ "comfyui": {
+  "repo": "https://github.com/comfyanonymous/ComfyUI",
+  "commit": "42fcf290e59d10fc02f0ffeda9a2be8232402b88"
+ },
+ "packs": {
+  "https://github.com/city96/ComfyUI-GGUF": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a",
+  "https://github.com/filliptm/ComfyUI_Fill-ChatterBox": "f7d7a16187430abcaf91a3039b9c83aa9960816a"
+ },
+ "bundled": []
+}

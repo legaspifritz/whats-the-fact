@@ -1,0 +1,142 @@
+{
+ "schema_version": "1.0",
+ "created": "2026-12-27T00:00:00",
+ "id": "test-5s",
+ "brief": {
+  "prompt": "five-second test: Mayon Volcano at sunrise",
+  "kind": "explainer",
+  "length_s": 5,
+  "aspect": "9:16",
+  "fps": 24,
+  "style": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame",
+  "audio": {
+   "narration": true,
+   "music": false,
+   "sfx": false,
+   "lip_sync": false,
+   "music_file": null,
+   "language": "en"
+  },
+  "captions": "burned",
+  "deliverables": [
+   "9:16"
+  ],
+  "commercial_use": true,
+  "territory": "PH",
+  "annual_revenue_usd": null,
+  "defaults_used": [
+   "fps 24",
+   "faceless: no on-camera people",
+   "narration language en",
+   "annual revenue not stated"
+  ]
+ },
+ "target": {
+  "kind": "google_colab",
+  "url": "http://127.0.0.1:8188",
+  "gpu": "T4",
+  "vram_gb": 16,
+  "budget": {
+   "max_gpu_minutes": 60,
+   "max_credits": 0,
+   "credit_unit": "Colab compute units (free tier only)",
+   "deadline_minutes": null
+  }
+ },
+ "tier": "standard",
+ "tier_reason": "packaged for draft (free T4) and standard (L4); the notebook picks by GPU",
+ "caps": {
+  "still_retries": 1,
+  "still_variants": 1,
+  "video_retries": 1,
+  "continuity_regens": 0,
+  "pass_mean": 3.5,
+  "pass_min": 3,
+  "max_gpu_minutes": 60,
+  "max_renders": 8
+ },
+ "gates": {
+  "bible": "approved",
+  "plan": "approved",
+  "spend": "human",
+  "final": "human"
+ },
+ "stages": {
+  "intake": "done",
+  "preflight": "pending",
+  "bible": "pending",
+  "plan": "pending",
+  "stills": "pending",
+  "video": "pending",
+  "continuity": "pending",
+  "audio": "pending",
+  "post": "pending",
+  "assembly": "pending",
+  "critique": "pending"
+ },
+ "bible": {
+  "path": "productions/test-5s/bible.md",
+  "logline": "five-second test: Mayon Volcano at sunrise",
+  "cast": [],
+  "style": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame",
+  "lut": "nature_doc.cube",
+  "voice": "warm, clear documentary narrator, medium pace"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "beat": "test",
+   "start_s": 0.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "wide",
+   "camera": "slow push-in",
+   "cast": [],
+   "location": "mayon",
+   "narration": "This is Mayon, the world's most perfect volcano cone.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Wide establishing shot of Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines, at sunrise, warm orange light on the eastern slope, low mist drifting over the fields, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in toward the volcano. Mist drifts across the rice fields, palm fronds sway gently, the steam plume rises and bends in the wind.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  }
+ ],
+ "audio": {
+  "voiceover": {
+   "route": "audio.voice",
+   "status": "pending",
+   "params": {},
+   "seed": 7
+  },
+  "sfx": []
+ },
+ "post": [],
+ "assembly": {
+  "status": "pending",
+  "xfade": 0.0,
+  "beats_file": null,
+  "captions": "burned",
+  "exports": [],
+  "output": null
+ },
+ "cost": {
+  "renders": 0,
+  "estimate_gpu_minutes": null,
+  "actual_gpu_minutes": 0,
+  "rates_s_per_render": {},
+  "rates_note": "unverified assumptions"
+ },
+ "log": []
+}

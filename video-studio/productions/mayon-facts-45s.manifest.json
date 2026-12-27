@@ -1,0 +1,382 @@
+{
+ "schema_version": "1.0",
+ "created": "2026-12-27T00:00:00",
+ "id": "mayon-facts-45s",
+ "brief": {
+  "prompt": "45-second faceless facts short: three facts about Mayon Volcano",
+  "kind": "explainer",
+  "length_s": 45,
+  "aspect": "9:16",
+  "fps": 24,
+  "style": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame",
+  "audio": {
+   "narration": true,
+   "music": true,
+   "sfx": false,
+   "lip_sync": false,
+   "music_file": null,
+   "language": "en"
+  },
+  "captions": "burned",
+  "deliverables": [
+   "9:16"
+  ],
+  "commercial_use": true,
+  "territory": "PH",
+  "annual_revenue_usd": null,
+  "defaults_used": [
+   "fps 24",
+   "faceless: no on-camera people",
+   "narration language en",
+   "annual revenue not stated"
+  ]
+ },
+ "target": {
+  "kind": "google_colab",
+  "url": "http://127.0.0.1:8188",
+  "gpu": "T4",
+  "vram_gb": 16,
+  "budget": {
+   "max_gpu_minutes": 60,
+   "max_credits": 0,
+   "credit_unit": "Colab compute units (free tier only)",
+   "deadline_minutes": null
+  }
+ },
+ "tier": "standard",
+ "tier_reason": "packaged for draft (free T4) and standard (L4); the notebook picks by GPU",
+ "caps": {
+  "still_retries": 1,
+  "still_variants": 1,
+  "video_retries": 1,
+  "continuity_regens": 0,
+  "pass_mean": 3.5,
+  "pass_min": 3,
+  "max_gpu_minutes": 60,
+  "max_renders": 40
+ },
+ "gates": {
+  "bible": "approved",
+  "plan": "approved",
+  "spend": "human",
+  "final": "human"
+ },
+ "stages": {
+  "intake": "done",
+  "preflight": "pending",
+  "bible": "pending",
+  "plan": "pending",
+  "stills": "pending",
+  "video": "pending",
+  "continuity": "pending",
+  "audio": "pending",
+  "post": "pending",
+  "assembly": "pending",
+  "critique": "pending"
+ },
+ "bible": {
+  "path": "productions/mayon-facts-45s/bible.md",
+  "logline": "45-second faceless facts short: three facts about Mayon Volcano",
+  "cast": [],
+  "style": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame",
+  "lut": "nature_doc.cube",
+  "voice": "warm, clear documentary narrator, medium pace"
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "beat": "hook",
+   "start_s": 0.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "wide",
+   "camera": "slow push-in",
+   "cast": [],
+   "location": "mayon",
+   "narration": "This volcano looks almost too perfect to be real.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Wide establishing shot of Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines, at sunrise, warm orange light, low mist over the fields, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in toward the volcano. Mist drifts over the fields, the steam plume bends in the wind.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s02",
+   "beat": "where",
+   "start_s": 5.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "aerial",
+   "camera": "slow aerial drift right",
+   "cast": [],
+   "location": "mayon",
+   "narration": "It's Mayon, in Albay, in the Philippines.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. High aerial view of Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines, with a small provincial city and a blue gulf beyond, clear morning light, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow aerial drift to the right. Cloud shadows slide over the slopes.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s03",
+   "beat": "fact 1",
+   "start_s": 10.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "low angle",
+   "camera": "slow tilt up",
+   "cast": [],
+   "location": "mayon",
+   "narration": "Its cone rises about two thousand four hundred sixty meters.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Low-angle shot from a rice paddy looking up at Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines, water reflections in the foreground, towering scale, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow tilt up from the paddy water to the summit. Ripples move across the reflection.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s04",
+   "beat": "fact 1b",
+   "start_s": 15.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "medium",
+   "camera": "static locked-off",
+   "cast": [],
+   "location": "mayon",
+   "narration": "Layers of lava and ash built that near-perfect shape.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Medium shot of the upper slopes of Mayon Volcano, dark hardened lava channels and grey ash gullies running down a symmetrical cone, thin steam at the summit, overcast soft light, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. Steam rolls slowly off the summit, thin clouds pass behind the peak.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s05",
+   "beat": "fact 2",
+   "start_s": 20.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "wide",
+   "camera": "slow push-in",
+   "cast": [],
+   "location": "mayon",
+   "narration": "It is also the most active volcano in the country.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Dusk wide shot of Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines, a faint red glow at the crater and a darker ash plume, deep blue sky, village lights far below, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow push-in. The crater glow pulses softly and the plume thickens and drifts.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s06",
+   "beat": "fact 2b",
+   "start_s": 25.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "telephoto",
+   "camera": "static locked-off",
+   "cast": [],
+   "location": "mayon",
+   "narration": "It has erupted more than fifty times in five centuries.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Telephoto night shot of the summit of Mayon Volcano, glowing orange lava threads sliding down the upper cone, stars above, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Static camera. Lava threads creep downhill, embers flicker, smoke drifts left.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s07",
+   "beat": "fact 3",
+   "start_s": 30.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "wide",
+   "camera": "slow dolly forward",
+   "cast": [],
+   "location": "mayon",
+   "narration": "In eighteen fourteen, an eruption buried the town of Cagsawa.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Wide shot of an old weathered stone church bell tower standing alone in a grassy field of black volcanic boulders, with Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines directly behind it, late afternoon light, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow dolly forward toward the bell tower. Grass ripples, clouds move behind the volcano.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s08",
+   "beat": "fact 3b",
+   "start_s": 35.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "close",
+   "camera": "slow orbit left",
+   "cast": [],
+   "location": "mayon",
+   "narration": "Only the church's bell tower still stands today.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Close shot of a weathered volcanic-stone bell tower with moss and ferns growing from its cracks, the grey-green cone of Mayon Volcano soft in the background, warm side light, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow orbit to the left around the tower. Ferns tremble in the breeze.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  },
+  {
+   "id": "s09",
+   "beat": "outro",
+   "start_s": 40.0,
+   "duration_s": 5,
+   "type": "establishing",
+   "framing": "wide",
+   "camera": "slow pull-back",
+   "cast": [],
+   "location": "mayon",
+   "narration": "Beautiful and dangerous. Follow for more facts.",
+   "sfx": null,
+   "chain_from": null,
+   "transition_in": "cut",
+   "still": {
+    "route": "still.klein",
+    "status": "pending",
+    "prompt": "cinematic nature documentary, 35mm film still, golden-hour light, rich teal and amber palette, shallow haze, vertical 9:16 frame. Wide golden-hour shot of Mayon Volcano, a near-perfectly symmetrical grey-green cone with a thin white steam plume at its summit, rising above green rice fields and coconut palms in Albay, Philippines, mirrored in a still flooded rice field, pink and amber sky, no people.",
+    "seed": null
+   },
+   "video": {
+    "route": "video.i2v",
+    "status": "pending",
+    "prompt": "Slow pull-back. The reflection shimmers, birds cross the sky far away.",
+    "seed": null
+   },
+   "status": "pending",
+   "extra": []
+  }
+ ],
+ "audio": {
+  "voiceover": {
+   "route": "audio.voice",
+   "status": "pending",
+   "params": {},
+   "seed": 7
+  },
+  "music": {
+   "route": "audio.music_ace15",
+   "status": "pending",
+   "params": {
+    "tags": "cinematic documentary underscore, warm strings and soft piano, 90 bpm, hopeful, no vocals",
+    "lyrics": "[instrumental]"
+   }
+  },
+  "sfx": []
+ },
+ "post": [],
+ "assembly": {
+  "status": "pending",
+  "xfade": 0.4,
+  "beats_file": null,
+  "captions": "burned",
+  "exports": [],
+  "output": null
+ },
+ "cost": {
+  "renders": 0,
+  "estimate_gpu_minutes": null,
+  "actual_gpu_minutes": 0,
+  "rates_s_per_render": {},
+  "rates_note": "unverified assumptions"
+ },
+ "log": []
+}
