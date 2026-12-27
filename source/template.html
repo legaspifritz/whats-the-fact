@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What’s the Fact?!</title>
-<meta name="claude:search" content="A stat-comparison card game in the style of Super Trumps or Top Trumps, with real photos and real figures. Choose a deck of animals, cars, aircraft, chemical elements, space objects, countries, historical figures, Hollywood stars, Naruto or Harry Potter characters, call higher or lower, and use power-ups like Peek, Swap and Double. Random special cards include a Legendary trump card that wins automatically when defending. Includes win-streak bonuses, a blitz timer, editable taunt messages, and play against the computer or pass-and-play.">
+<meta name="claude:search" content="A stat-comparison card game in the style of Super Trumps or Top Trumps, with real photos and real figures. Choose a deck of animals, cars, aircraft, chemical elements, space objects, countries, Philippine provinces and cities, volcanoes, historical figures, Hollywood stars, Naruto or Harry Potter characters, call higher or lower, and use power-ups like Peek, Swap and Double. Random special cards include a Legendary trump card that wins automatically when defending. Includes win-streak bonuses, a blitz timer, editable taunt messages, and play against the computer or pass-and-play.">
 <meta name="theme-color" content="#2b1635">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -315,7 +315,7 @@ const DECKS=/*DECKS*/null, CRED=/*CREDITS*/null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const rnd=a=>a[Math.floor(Math.random()*a.length)];
-const ORDER=['animals','cars','jets','elements','space','countries','history','stars','naruto','potter'];
+const ORDER=['animals','cars','jets','elements','space','volcano','countries','ph','history','stars','naruto','potter'];
 const PW=[['peek','Peek'],['swap','Swap'],['dbl','Double']];
 const SP={
   legend:{n:'Legendary',c:'#f5b83d',k:'#3a2600',r:'Wins automatically when the other player picks, then switches sides'},
@@ -375,9 +375,9 @@ function num(v){
 function fmt(st,v){
   if(isYear(st))return v<0?(-v)+' BC':String(v);
   if(st.k==='Distance from Sun'&&v>=9.461e12)return num(v/9.461e12)+' light-years';
-  if(st.u==='$')return '$'+num(v);
+  if(st.u==='$'||st.u==='₱')return st.u+num(v);
   if(st.u==='kg'&&v<1)return num(v*1000)+' g';
-  return num(v)+(st.u?(st.u[0]==='°'||st.u[0]==='/'?'':' ')+st.u:'');
+  return num(v)+(st.u?(st.u[0]==='°'||st.u[0]==='/'||st.u==='%'?'':' ')+st.u:'');
 }
 // percentile of a value within its deck, for the bars and the computer's choices
 const INFO={};

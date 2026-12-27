@@ -1,0 +1,925 @@
+{
+ "name": "Volcanoes",
+ "color": "#c0392b",
+ "stats": [
+  {
+   "k": "Height",
+   "u": "m"
+  },
+  {
+   "k": "Year of last eruption",
+   "u": ""
+  },
+  {
+   "k": "Distance from equator",
+   "u": "km"
+  },
+  {
+   "k": "Letters in name",
+   "u": ""
+  }
+ ],
+ "note": "From each volcano’s English Wikipedia page as of 2026. Height is above sea level. A volcano that is erupting now shows 2026 as its last eruption, and very old eruptions are rounded estimates. Distance from the equator is worked out from the volcano’s latitude.",
+ "cards": [
+  [
+   "Mayon",
+   "Mayon",
+   2463,
+   2026,
+   1474,
+   5,
+   "Famous for its almost perfect cone shape."
+  ],
+  [
+   "Taal Volcano",
+   "Taal",
+   311,
+   2026,
+   1558,
+   4,
+   "A volcano inside a lake, with a lake inside its crater."
+  ],
+  [
+   "Kanlaon",
+   "Kanlaon",
+   2465,
+   2026,
+   1158,
+   7,
+   "A stratovolcano in the Philippines."
+  ],
+  [
+   "Mount Bulusan",
+   "Mount Bulusan",
+   1565,
+   2025,
+   1420,
+   12,
+   "A stratovolcano in the Philippines."
+  ],
+  [
+   "Mount Hibok-Hibok",
+   "Mount Hibok-Hibok",
+   1332,
+   1953,
+   1023,
+   15,
+   "A stratovolcano in the Philippines."
+  ],
+  [
+   "Sakurajima",
+   "Sakurajima",
+   1117,
+   2026,
+   3512,
+   10,
+   "Erupts hundreds of times a year."
+  ],
+  [
+   "Mount Unzen",
+   "Mount Unzen",
+   1473,
+   1996,
+   3643,
+   10,
+   "A complex stratovolcano in Japan."
+  ],
+  [
+   "Mount Ontake",
+   "Mount Ontake",
+   3067,
+   2014,
+   3991,
+   11,
+   "A stratovolcano in Japan."
+  ],
+  [
+   "Mount Asama",
+   "Mount Asama",
+   2568,
+   2019,
+   4048,
+   10,
+   "A complex volcano in Japan."
+  ],
+  [
+   "Mount Tambora",
+   "Mount Tambora",
+   2722,
+   1967,
+   917,
+   12,
+   "Its 1815 eruption was the largest in recorded history."
+  ],
+  [
+   "Mount Merapi",
+   "Mount Merapi",
+   2968,
+   2026,
+   839,
+   11,
+   "A stratovolcano in Indonesia."
+  ],
+  [
+   "Mount Bromo",
+   "Mount Bromo",
+   2329,
+   2026,
+   883,
+   10,
+   "A somma volcano in Indonesia."
+  ],
+  [
+   "Mount Agung",
+   "Mount Agung",
+   3031,
+   2022,
+   928,
+   10,
+   "A stratovolcano in Indonesia."
+  ],
+  [
+   "Mount Rinjani",
+   "Mount Rinjani",
+   3726,
+   2016,
+   936,
+   12,
+   "A somma in Indonesia."
+  ],
+  [
+   "Semeru",
+   "Semeru",
+   3676,
+   2026,
+   902,
+   6,
+   "A stratovolcano in Indonesia."
+  ],
+  [
+   "Kelud",
+   "Kelud",
+   1731,
+   2014,
+   882,
+   5,
+   "A stratovolcano in Indonesia."
+  ],
+  [
+   "Mount Sinabung",
+   "Mount Sinabung",
+   2460,
+   2026,
+   353,
+   13,
+   "A stratovolcano in Indonesia."
+  ],
+  [
+   "Mount Vesuvius",
+   "Mount Vesuvius",
+   1281,
+   1944,
+   4539,
+   13,
+   "Buried the Roman city of Pompeii in AD 79."
+  ],
+  [
+   "Mount Etna",
+   "Mount Etna",
+   3403,
+   2026,
+   4198,
+   9,
+   "Europe’s most active volcano."
+  ],
+  [
+   "Santorini caldera",
+   "Santorini caldera",
+   367,
+   1950,
+   4047,
+   16,
+   "Its ancient eruption may have inspired the legend of Atlantis."
+  ],
+  [
+   "Teide",
+   "Teide",
+   3715,
+   1909,
+   3144,
+   5,
+   "The highest point in Spain."
+  ],
+  [
+   "Cumbre Vieja",
+   "Cumbre Vieja",
+   1949,
+   2021,
+   3177,
+   11,
+   "A stratovolcano in Spain."
+  ],
+  [
+   "Eyjafjallajökull",
+   "Eyjafjallajökull",
+   1651,
+   2010,
+   7075,
+   16,
+   "Its 2010 ash cloud grounded flights across Europe."
+  ],
+  [
+   "Hekla",
+   "Hekla",
+   1488,
+   2000,
+   7116,
+   5,
+   "A volcano in Iceland."
+  ],
+  [
+   "Katla (volcano)",
+   "Katla",
+   1512,
+   1999,
+   7076,
+   5,
+   "A subglacial volcano in Iceland."
+  ],
+  [
+   "Grímsvötn",
+   "Grímsvötn",
+   1725,
+   2011,
+   7164,
+   9,
+   "A volcanic caldera in Iceland."
+  ],
+  [
+   "Askja",
+   "Askja",
+   1516,
+   1961,
+   7232,
+   5,
+   "A caldera in Iceland."
+  ],
+  [
+   "Krafla",
+   "Krafla",
+   800,
+   1984,
+   7310,
+   6,
+   "A caldera in Iceland."
+  ],
+  [
+   "Fagradalsfjall",
+   "Fagradalsfjall",
+   385,
+   2023,
+   7106,
+   14,
+   "A tuya and fissure system in Iceland."
+  ],
+  [
+   "Mount Elbrus",
+   "Mount Elbrus",
+   5642,
+   50,
+   4821,
+   11,
+   "The highest mountain in Europe."
+  ],
+  [
+   "Mount Ararat",
+   "Mount Ararat",
+   5137,
+   1840,
+   4415,
+   11,
+   "By tradition, where Noah’s Ark came to rest."
+  ],
+  [
+   "Mount Damavand",
+   "Mount Damavand",
+   5610,
+   -5350,
+   3998,
+   13,
+   "A stratovolcano in Iran."
+  ],
+  [
+   "Mount Kilimanjaro",
+   "Mount Kilimanjaro",
+   5895,
+   -197974,
+   342,
+   16,
+   "The highest mountain in Africa."
+  ],
+  [
+   "Mount Kenya",
+   "Mount Kenya",
+   5199,
+   -2597974,
+   17,
+   10,
+   "A stratovolcano in Kenya."
+  ],
+  [
+   "Mount Nyiragongo",
+   "Mount Nyiragongo",
+   3470,
+   2026,
+   169,
+   15,
+   "Holds one of the world’s largest lava lakes."
+  ],
+  [
+   "Nyamuragira",
+   "Nyamuragira",
+   3058,
+   2026,
+   157,
+   11,
+   "A shield volcano in DR Congo."
+  ],
+  [
+   "Ol Doinyo Lengai",
+   "Ol Doinyo Lengai",
+   2962,
+   2024,
+   307,
+   14,
+   "The only volcano that erupts cool, black lava."
+  ],
+  [
+   "Mount Cameroon",
+   "Mount Cameroon",
+   4040,
+   2012,
+   469,
+   13,
+   "A stratovolcano in Cameroon."
+  ],
+  [
+   "Erta Ale",
+   "Erta Ale",
+   613,
+   2026,
+   1513,
+   7,
+   "A shield volcano in Ethiopia."
+  ],
+  [
+   "Piton de la Fournaise",
+   "Piton de la Fournaise",
+   2621,
+   2026,
+   2362,
+   18,
+   "A shield volcano in Réunion."
+  ],
+  [
+   "Mount St. Helens",
+   "Mount St. Helens",
+   2549,
+   2008,
+   5136,
+   13,
+   "Blew off its own summit in 1980."
+  ],
+  [
+   "Mount Rainier",
+   "Mount Rainier",
+   4391,
+   1450,
+   5210,
+   12,
+   "A stratovolcano in the United States."
+  ],
+  [
+   "Mount Hood",
+   "Mount Hood",
+   3429,
+   1866,
+   5046,
+   9,
+   "A stratovolcano in the United States."
+  ],
+  [
+   "Mount Shasta",
+   "Mount Shasta",
+   4322,
+   1250,
+   4605,
+   11,
+   "A stratovolcano in the United States."
+  ],
+  [
+   "Lassen Peak",
+   "Lassen Peak",
+   3187,
+   1921,
+   4502,
+   10,
+   "A lava dome in the United States."
+  ],
+  [
+   "Mount Baker",
+   "Mount Baker",
+   3288,
+   1880,
+   5424,
+   10,
+   "A stratovolcano in the United States."
+  ],
+  [
+   "Mount Mazama",
+   "Mount Mazama",
+   2486,
+   -2850,
+   4774,
+   11,
+   "Its collapse formed Crater Lake."
+  ],
+  [
+   "Yellowstone Caldera",
+   "Yellowstone Caldera",
+   2805,
+   -67974,
+   4937,
+   18,
+   "A supervolcano under a national park."
+  ],
+  [
+   "Mauna Loa",
+   "Mauna Loa",
+   4169,
+   2022,
+   2166,
+   8,
+   "The largest active volcano on Earth."
+  ],
+  [
+   "Mauna Kea",
+   "Mauna Kea",
+   4207,
+   -2460,
+   2204,
+   8,
+   "Measured from the sea floor, it is taller than Everest."
+  ],
+  [
+   "Kīlauea",
+   "Kīlauea",
+   1247,
+   2026,
+   2160,
+   7,
+   "One of the most active volcanoes in the world."
+  ],
+  [
+   "Haleakalā",
+   "Haleakalā",
+   3055,
+   1600,
+   2303,
+   9,
+   "A shield volcano in Hawaii."
+  ],
+  [
+   "Mount Redoubt",
+   "Mount Redoubt",
+   3108,
+   2009,
+   6726,
+   12,
+   "A stratovolcano in Alaska."
+  ],
+  [
+   "Novarupta",
+   "Novarupta",
+   841,
+   1912,
+   6479,
+   9,
+   "Produced the largest eruption of the 20th century, in 1912."
+  ],
+  [
+   "Mount Katmai",
+   "Mount Katmai",
+   2047,
+   1912,
+   6481,
+   11,
+   "A stratovolcano in Alaska."
+  ],
+  [
+   "Mount Spurr",
+   "Mount Spurr",
+   3374,
+   1992,
+   6817,
+   10,
+   "A stratovolcano in Alaska."
+  ],
+  [
+   "Augustine Volcano",
+   "Augustine",
+   1260,
+   2006,
+   6601,
+   9,
+   "A volcano in Alaska."
+  ],
+  [
+   "Mount Pavlof",
+   "Mount Pavlof",
+   2515,
+   2022,
+   6163,
+   11,
+   "A stratovolcano in Alaska."
+  ],
+  [
+   "Mount Cleveland (Alaska)",
+   "Mount Cleveland",
+   1730,
+   2017,
+   5874,
+   14,
+   "A stratovolcano in Alaska."
+  ],
+  [
+   "Popocatépetl",
+   "Popocatépetl",
+   5393,
+   2024,
+   2115,
+   12,
+   "Its name means smoking mountain."
+  ],
+  [
+   "Pico de Orizaba",
+   "Pico de Orizaba",
+   5636,
+   1846,
+   2116,
+   13,
+   "A stratovolcano in Mexico."
+  ],
+  [
+   "Volcán de Colima",
+   "Volcán de Colima",
+   4260,
+   2023,
+   2170,
+   14,
+   "A stratovolcano in Mexico."
+  ],
+  [
+   "Parícutin",
+   "Parícutin",
+   2800,
+   1952,
+   2168,
+   9,
+   "Grew out of a farmer’s cornfield in 1943."
+  ],
+  [
+   "El Chichón",
+   "El Chichón",
+   1205,
+   1982,
+   1930,
+   9,
+   "A stratovolcano in Mexico."
+  ],
+  [
+   "Volcán de Fuego",
+   "Volcán de Fuego",
+   3768,
+   2026,
+   1610,
+   13,
+   "A stratovolcano in Guatemala."
+  ],
+  [
+   "Pacaya",
+   "Pacaya",
+   2552,
+   2026,
+   1599,
+   6,
+   "A complex volcano in Guatemala."
+  ],
+  [
+   "Santa María (volcano)",
+   "Santa María",
+   3772,
+   2026,
+   1641,
+   10,
+   "A stratovolcano in Guatemala."
+  ],
+  [
+   "Arenal Volcano",
+   "Arenal",
+   1633,
+   2010,
+   1163,
+   6,
+   "A stratovolcano in Costa Rica."
+  ],
+  [
+   "Poás Volcano",
+   "Poás",
+   2697,
+   2026,
+   1134,
+   4,
+   "A stratovolcano in Costa Rica."
+  ],
+  [
+   "Irazú Volcano",
+   "Irazú",
+   3432,
+   1994,
+   1110,
+   5,
+   "A complex stratovolcano in Costa Rica."
+  ],
+  [
+   "Masaya Volcano",
+   "Masaya",
+   635,
+   2026,
+   1332,
+   6,
+   "A caldera in Nicaragua."
+  ],
+  [
+   "Soufrière Hills",
+   "Soufrière Hills",
+   1050,
+   2013,
+   1859,
+   14,
+   "A stratovolcano in Montserrat."
+  ],
+  [
+   "Mount Pelée",
+   "Mount Pelée",
+   1397,
+   1932,
+   1648,
+   10,
+   "Destroyed the city of Saint-Pierre in 1902."
+  ],
+  [
+   "La Soufrière (Saint Vincent)",
+   "La Soufrière",
+   1235,
+   2021,
+   1483,
+   11,
+   "A stratovolcano in Saint Vincent."
+  ],
+  [
+   "Cotopaxi",
+   "Cotopaxi",
+   5897,
+   2023,
+   76,
+   8,
+   "One of the highest active volcanoes in the world."
+  ],
+  [
+   "Chimborazo",
+   "Chimborazo",
+   6263,
+   550,
+   163,
+   10,
+   "Its summit is the farthest point from the centre of the Earth."
+  ],
+  [
+   "Tungurahua",
+   "Tungurahua",
+   5023,
+   2017,
+   163,
+   10,
+   "A stratovolcano in Ecuador."
+  ],
+  [
+   "Nevado del Ruiz",
+   "Nevado del Ruiz",
+   5389,
+   2022,
+   544,
+   13,
+   "Its 1985 mudflows destroyed the town of Armero."
+  ],
+  [
+   "Galeras",
+   "Galeras",
+   4276,
+   2014,
+   136,
+   7,
+   "A complex volcano in Colombia."
+  ],
+  [
+   "Ojos del Salado",
+   "Ojos del Salado",
+   6893,
+   750,
+   3015,
+   13,
+   "The highest volcano on Earth."
+  ],
+  [
+   "Villarrica (volcano)",
+   "Villarrica",
+   2860,
+   2025,
+   4384,
+   10,
+   "A stratovolcano in Chile."
+  ],
+  [
+   "Llaima",
+   "Llaima",
+   3125,
+   2009,
+   4303,
+   6,
+   "A stratovolcano in Chile."
+  ],
+  [
+   "Osorno (volcano)",
+   "Osorno",
+   2652,
+   1869,
+   4571,
+   6,
+   "A stratovolcano in Chile."
+  ],
+  [
+   "Calbuco (volcano)",
+   "Calbuco",
+   2015,
+   2015,
+   4596,
+   7,
+   "A stratovolcano in Chile."
+  ],
+  [
+   "Chaitén (volcano)",
+   "Chaitén",
+   1122,
+   2011,
+   4763,
+   7,
+   "A caldera in Chile."
+  ],
+  [
+   "Mount Erebus",
+   "Mount Erebus",
+   3792,
+   2020,
+   8621,
+   11,
+   "The southernmost active volcano on Earth."
+  ],
+  [
+   "Mount Ruapehu",
+   "Mount Ruapehu",
+   2797,
+   2007,
+   4368,
+   12,
+   "A stratovolcano in New Zealand."
+  ],
+  [
+   "Mount Ngauruhoe",
+   "Mount Ngauruhoe",
+   2291,
+   1977,
+   4354,
+   14,
+   "Played Mount Doom in The Lord of the Rings."
+  ],
+  [
+   "Mount Taranaki",
+   "Mount Taranaki",
+   2518,
+   1854,
+   4370,
+   13,
+   "A stratovolcano in New Zealand."
+  ],
+  [
+   "Whakaari / White Island",
+   "White Island",
+   321,
+   2025,
+   4172,
+   11,
+   "A stratovolcano in New Zealand."
+  ],
+  [
+   "Mount Tarawera",
+   "Mount Tarawera",
+   1111,
+   1981,
+   4251,
+   13,
+   "A lava dome with fissure vent in New Zealand."
+  ],
+  [
+   "Klyuchevskaya Sopka",
+   "Klyuchevskaya Sopka",
+   4754,
+   2026,
+   6233,
+   18,
+   "A stratovolcano in Russia."
+  ],
+  [
+   "Shiveluch",
+   "Shiveluch",
+   3307,
+   2026,
+   6300,
+   9,
+   "A stratovolcano in Russia."
+  ],
+  [
+   "Bezymianny",
+   "Bezymianny",
+   3020,
+   2026,
+   6225,
+   10,
+   "A stratovolcano in Russia."
+  ],
+  [
+   "Avachinsky",
+   "Avachinsky",
+   2741,
+   2001,
+   5922,
+   10,
+   "A stratovolcano in Russia."
+  ],
+  [
+   "Mount Paektu",
+   "Mount Paektu",
+   2744,
+   1903,
+   4670,
+   11,
+   "Has a crater lake called Heaven Lake."
+  ],
+  [
+   "Hallasan",
+   "Hallasan",
+   1947,
+   1007,
+   3710,
+   8,
+   "A shield volcano in South Korea."
+  ],
+  [
+   "Mount Yasur",
+   "Mount Yasur",
+   361,
+   2026,
+   2172,
+   10,
+   "A stratovolcano in Vanuatu."
+  ],
+  [
+   "Hunga Tonga–Hunga Haʻapai",
+   "Hunga Tonga–Hunga Haʻapai",
+   114,
+   2022,
+   2285,
+   22,
+   "Its 2022 blast was the biggest of the century so far."
+  ],
+  [
+   "Tavurvur",
+   "Tavurvur",
+   688,
+   2014,
+   471,
+   8,
+   "A cinder cone volcano in Papua New Guinea."
+  ]
+ ]
+}

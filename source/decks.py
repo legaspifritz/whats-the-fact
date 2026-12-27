@@ -86,7 +86,7 @@ decks={
 ]},
 "space":{"name":"Space","color":"#e0812b","stats":[
   {"k":"Diameter","u":"km"},{"k":"Mass","u":"× Earth"},{"k":"Distance from Sun","u":"km"},{"k":"Age","u":"years"}],
- "note":"Best current estimates, rounded; star and galaxy figures carry wide margins. Distances to the Moon and moons use their planet's distance.",
+ "note":"Best current estimates, rounded; star, planet and galaxy figures carry wide margins. Distances to the Moon and moons use their planet's distance. Spacecraft show their widest part, their distance from the Sun in 2026 and their age since launch.",
  "cards":[
  ["Sun","Sun",1392700,333000,0,4.6e9,"Holds 99.8% of all the mass in our solar system."],
  ["Mercury (planet)","Mercury",4879,0.055,5.79e7,4.5e9,"A year on Mercury is only 88 Earth days."],
@@ -114,13 +114,16 @@ decks={
  ["Andromeda Galaxy","Andromeda Galaxy",2.08e18,3.3e17,2.37e19,1e10,"Will collide with the Milky Way in about 4.5 billion years."]
 ]}}
 from more_cards import EXTRA
-CAP={'elements':100}
-PICK={'space':{'Europa (moon)','Eris (dwarf planet)','67P/Churyumov–Gerasimenko','Rigel','Antares','Alpha Centauri','Crab Nebula','TRAPPIST-1'}}
+CAP={'elements':100,'space':100}
+PICK={}
 for k,rows in EXTRA.items():
     have={c[0] for c in decks[k]['cards']}
     pick=PICK.get(k)
     rows=[r for r in rows if r[0] not in have and (not pick or r[0] in pick)]
     decks[k]['cards']+=rows[:max(0,CAP.get(k,32)-len(decks[k]['cards']))]  # about 32 cards per deck, like a classic pack
+import os
+if os.path.exists('volcanoes.json'): decks['volcano']=json.load(open('volcanoes.json'))  # built by vol_deck.py from Wikipedia
+if os.path.exists('philippines.json'): decks['ph']=json.load(open('philippines.json'))  # built by ph_deck.py from Wikipedia
 decks['countries']=json.load(open('countries.json'))  # built by ct_deck.py from Wikipedia
 decks['history']=json.load(open('history.json'))  # built by hist_deck.py
 decks['stars']=json.load(open('hollywood.json'))  # built by hw_deck.py from Wikipedia
